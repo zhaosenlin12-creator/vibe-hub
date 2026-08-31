@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-material"
 title: "Material Design"
 language: en
 category: "style-material"
-fetched_at: 2026-07-27T10:05:55+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:26+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Flat DesignNeumorphism→

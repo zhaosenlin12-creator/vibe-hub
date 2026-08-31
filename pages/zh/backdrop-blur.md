@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/backdrop-blur"
 title: "毛玻璃 Backdrop Blur"
 language: zh
 category: "backdrop-blur"
-fetched_at: 2026-07-27T10:04:07+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:26+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←圆角的气质深色模式→
@@ -32,7 +31,7 @@ backdrop-filter: blur(12px)
 
 ### 什么时候用
 
-- **吸顶 navbar**：内容从底下滚过，若隐若现
+- **吸顶 [顶部导航栏 **Navbar**](/navbar)**：内容从底下滚过，若隐若现
 
   导航 · 毛玻璃
 - **浮层与对话框**：和下层保持联系，又分得清前后

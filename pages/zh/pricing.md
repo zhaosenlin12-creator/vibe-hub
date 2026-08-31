@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/pricing"
 title: "定价区 Pricing"
 language: zh
 category: "pricing"
-fetched_at: 2026-07-27T10:04:05+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:22+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←FAQ社会证明→
@@ -48,7 +47,7 @@ fetched_at: 2026-07-27T10:04:05+00:00
 - 同时写清**月付、年付总价与取消规则**，让用户比较实际成本
 
   月付价格年付总价
-- 每个可购买或可试用的档位都应有**清楚的下一步**：可以是 cta、联系销售或当前方案状态，不必机械放相同按钮
+- 每个可购买或可试用的档位都应有**清楚的下一步**：可以是 [CTA](/cta)、联系销售或当前方案状态，不必机械放相同按钮
 
   开始免费版升级专业版
 

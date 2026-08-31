@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/system-prompt"
 title: "System Prompt"
 language: en
 category: "system-prompt"
-fetched_at: 2026-07-27T10:05:49+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:21+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Context WindowConversation History→

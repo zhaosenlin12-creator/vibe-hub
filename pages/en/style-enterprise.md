@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-enterprise"
 title: "B2B Corporate Site"
 language: en
 category: "style-enterprise"
-fetched_at: 2026-07-27T10:05:56+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:27+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←SaaS Marketing SiteDTC E-commerce→
@@ -54,7 +53,15 @@ Design Principles
 
   **Time period**Support details
 - **Purchases involving several stakeholders**, where cases, security, and support need equal visibility
+
+  **Scope**Service area
+
+  **Methodology**Team metric
+
+  **Time period**Support details
 - **Brands operating across markets** that need a layout system able to scale across languages and business lines
+
+  Operating-information field**Verifiable details**Security · Scale · Support
 
 ### When NOT to use it
 
@@ -62,8 +69,14 @@ Design Principles
 
   **World-class synergy**Big words, no proof or next step
 - **Turn the homepage into an org chart**; internal departments are not the customer's problem-solving path
+
+  **World-class synergy**Big words, no proof or next step
 - **Put every section in a dark blue box**; order creates professionalism, not one color alone
+
+  **World-class synergy**Big words, no proof or next step
 - **Treat a logo wall as a complete case study**; explain the problem, work, and understandable outcome
+
+  **World-class synergy**Big words, no proof or next step
 
 Anatomy
 

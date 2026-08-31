@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/color-picker"
 title: "ColorPicker"
 language: en
 category: "color-picker"
-fetched_at: 2026-07-27T10:04:48+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:25+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←FormLabel→
@@ -24,7 +23,7 @@ HEX   #7257D8
 
 ColorPicker**≠**[Select](/en/select)
 
-color-picker shows a color preview and an exact color value. [Select](/en/select) chooses from fixed text options.
+[ColorPicker](/en/color-picker) shows a color preview and an exact color value. [Select](/en/select) chooses from fixed text options.
 
 ### When to use it
 
@@ -32,7 +31,11 @@ color-picker shows a color preview and an exact color value. [Select](/en/select
 
   Brand color
 - Drawing and annotation tools
+
+  Brand color
 - Chart-series colors
+
+  Brand color
 
 ### When NOT to use it
 
@@ -40,7 +43,11 @@ color-picker shows a color preview and an exact color value. [Select](/en/select
 
   Brand color
 - Color as the only meaning: add text or an icon
+
+  Brand color
 - Low-contrast text with no stated contrast requirement
+
+  Brand color
 
 Anatomy
 

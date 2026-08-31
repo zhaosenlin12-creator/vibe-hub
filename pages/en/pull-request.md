@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/pull-request"
 title: "Pull Request"
 language: en
 category: "pull-request"
-fetched_at: 2026-07-27T10:05:37+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:08+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←CloneWorktree→

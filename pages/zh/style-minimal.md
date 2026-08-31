@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/style-minimal"
 title: "现代简约 Minimalism"
 language: zh
 category: "style-minimal"
-fetched_at: 2026-07-27T10:04:32+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:02+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←日式侘寂苹果风→
+←装饰艺术苹果风→
 
 # 现代简约Minimalism
 

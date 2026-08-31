@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/card-grid-layout"
 title: "Card Grid"
 language: en
 category: "card-grid-layout"
-fetched_at: 2026-07-27T10:05:18+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:47+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Doc LayoutCentered Column→

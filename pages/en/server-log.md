@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/server-log"
 title: "Server Logs"
 language: en
 category: "server-log"
-fetched_at: 2026-07-27T10:05:42+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:13+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←ServerlessSEO→
+←ServerlessCache→
 
 # Server Logs
 
@@ -24,7 +23,11 @@ Know first
 
 [Backend](/en/backend)[Terminal](/en/terminal)
 
-12:08:31 **POST /api/orders** req\_8fa2INFO order created · 201 · 184msuser=u\_23 · order=o\_91
+**Server log**`req_8fa2`
+
+*12:08:31***Request received**`POST /api/orders`*12:08:31***Order written**`order=o_91`*184ms***Response sent**`201`
+
+One request id connects the whole request
 
 ### When to use it
 

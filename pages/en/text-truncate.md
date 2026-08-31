@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/text-truncate"
 title: "Text Truncate"
 language: en
 category: "text-truncate"
-fetched_at: 2026-07-27T10:05:15+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:45+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Serif & SansTypography→

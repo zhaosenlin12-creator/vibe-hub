@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-material"
 title: "材料设计 Material Design"
 language: zh
 category: "style-material"
-fetched_at: 2026-07-27T10:04:34+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:05+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←扁平化新拟态→

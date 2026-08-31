@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/space"
 title: "间距 Space"
 language: zh
 category: "space"
-fetched_at: 2026-07-27T10:03:46+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:03+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←内容溢出外边距→

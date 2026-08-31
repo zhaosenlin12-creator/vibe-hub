@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/gitignore"
 title: "忽略文件 .gitignore"
 language: zh
 category: "gitignore"
-fetched_at: 2026-07-27T10:04:21+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:49+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←贮藏差异对比→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:21+00:00
 
 有些文件我不想让 Git 管，比如密钥和依赖包，怎么排除掉？
 
-**告诉 Git 哪些本地文件不要加入版本记录的规则清单**·例如，node\_modules 可以重新安装，.env 可能包含密钥，所以通常会写进 .gitignore。它只对尚未被 Git 跟踪的文件生效；文件已经 Commit 过，补写规则不会删除旧记录，已经泄露的密钥也必须立即更换。
+**告诉 Git 哪些本地文件不要加入版本记录的规则清单**·例如可重新下载的工具文件和本机保存的密钥文件，通常会写进忽略规则。它只对还没被版本记录保存的文件生效；已经保存过的文件不会因此消失，已经泄露的密钥也必须立即更换。
 
 先知道
 

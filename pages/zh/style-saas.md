@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-saas"
 title: "SaaS 产品官网 SaaS Marketing Site"
 language: zh
 category: "style-saas"
-fetched_at: 2026-07-27T10:04:35+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:05+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←新拟态B2B 企业官网→
@@ -60,13 +59,19 @@ DECISION FEED
 - **SaaS、AI 工具和开发者产品官网**：需要同时解释能力和推动注册
 
   **One promise**Product proofStart free
-- **产品已有可展示界面**：让真实工作流成为页面视觉主角
+- **产品已有可展示界面**：把真实工作流作为页面的主要视觉内容
 
   客户标识（需授权）
 
   客户 A客户 B客户 C
 - **销售路径较长**：用客户证据和场景逐步降低决策风险
+
+  客户标识（需授权）
+
+  客户 A客户 B客户 C
 - **品牌需要持续扩展**：统一卡片、数据和内容模块，便于长期迭代
+
+  **One promise**Product proofStart free
 
 ### 什么时候不用
 
@@ -74,8 +79,14 @@ DECISION FEED
 
   **Everything. Everywhere.**12 equal feature cards compete at once
 - **用渐变代替产品证据**：视觉风格无法说明产品能力与使用方式
+
+  **Everything. Everywhere.**12 equal feature cards compete at once
 - **同时放多个主要 CTA**：免费试用、购买、咨询与下载并列，会削弱下一步的优先级
+
+  **Everything. Everywhere.**12 equal feature cards compete at once
 - **复制其他 SaaS 的话术和结构**：页面应以自身产品、用户与证据组织内容
+
+  **Everything. Everywhere.**12 equal feature cards compete at once
 
 组成结构 · Anatomy
 

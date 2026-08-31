@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/chart"
 title: "Chart"
 language: en
 category: "chart"
-fetched_at: 2026-07-27T10:05:26+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:56+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←FilterTable→
+←FilterApp Icon→
 
 # Chart
 

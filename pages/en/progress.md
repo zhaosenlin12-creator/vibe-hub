@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/progress"
 title: "Progress"
 language: en
 category: "progress"
-fetched_at: 2026-07-27T10:04:58+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:35+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←TooltipSkeleton→
@@ -24,7 +23,7 @@ Uploading...66%
 
 Progress**≠**[Spinner](/en/spinner)
 
-[Progress](/en/progress) uses a track to show overall completion and can show a percentage when it is measurable. spinner usually marks a brief local wait with no known completion ratio.
+[Progress](/en/progress) uses a track to show overall completion and can show a percentage when it is measurable. [Spinner](/en/spinner) usually marks a brief local wait with no known completion ratio.
 
 Progress**≠**[Steps](/en/steps)
 

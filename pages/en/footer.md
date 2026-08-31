@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/footer"
 title: "Footer"
 language: en
 category: "footer"
-fetched_at: 2026-07-27T10:05:09+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:41+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←NavbarFAQ→

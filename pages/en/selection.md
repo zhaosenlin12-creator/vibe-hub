@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/selection"
 title: "Selection"
 language: en
 category: "selection"
-fetched_at: 2026-07-27T10:05:16+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:46+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←CursorHover→
@@ -82,7 +81,7 @@ Brand
 
 Selection
 
-A low-cost, polished nod to your brand color
+Echoes your brand color without new components
 
 NoSelect
 

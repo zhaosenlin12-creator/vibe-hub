@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/vue"
 title: "Vue"
 language: en
 category: "vue"
-fetched_at: 2026-07-27T10:05:44+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:20+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←ReactNext.js→

@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/http"
 title: "HTTP"
 language: en
 category: "http"
-fetched_at: 2026-07-27T10:05:20+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:50+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←URLHTTPS→
+←URLCookie→
 
 # HTTP
 
@@ -82,7 +81,7 @@ Content-Type: application/json{ "email": "you@example.com", "pwd": "••••
 
 1MethodThe request method describes the action: GET, POST, PUT, PATCH, or DELETE.
 
-2URLThe url identifies the destination; the path and query narrow down the resource.
+2URLThe [URL](/en/url) identifies the destination; the path and query narrow down the resource.
 
 3HeadersHeaders carry metadata such as the content type, credentials, and request origin.
 

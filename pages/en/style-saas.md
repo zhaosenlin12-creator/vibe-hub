@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-saas"
 title: "SaaS Marketing Site"
 language: en
 category: "style-saas"
-fetched_at: 2026-07-27T10:05:56+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:27+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←NeumorphismB2B Corporate Site→
@@ -66,7 +65,13 @@ Design Principles
 
   Customer ACustomer BCustomer C
 - **Longer sales journeys** that need evidence and scenarios to reduce perceived risk
+
+  Customer logo (permission required)
+
+  Customer ACustomer BCustomer C
 - **Brands that will keep expanding** and benefit from reusable product, data, and content modules
+
+  **One promise**Product proofStart free
 
 ### When NOT to use it
 
@@ -74,8 +79,14 @@ Design Principles
 
   **Everything. Everywhere.**12 equal feature cards compete at once
 - **Use gradients instead of product proof**, leaving a technology mood but no concrete understanding
+
+  **Everything. Everywhere.**12 equal feature cards compete at once
 - **Present several competing primary actions** for trial, purchase, contact, and download
+
+  **Everything. Everywhere.**12 equal feature cards compete at once
 - **Copy another SaaS company's structure and language**; specificity builds more trust than familiarity
+
+  **Everything. Everywhere.**12 equal feature cards compete at once
 
 Anatomy
 

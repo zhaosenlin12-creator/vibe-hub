@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/selection"
 title: "选中高亮 Selection"
 language: zh
 category: "selection"
-fetched_at: 2026-07-27T10:04:08+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:26+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←鼠标指针悬停→
@@ -82,7 +81,7 @@ fetched_at: 2026-07-27T10:04:08+00:00
 
 选中高亮
 
-低成本呼应品牌色的精致感
+不用新增组件，选中状态就能呼应品牌色
 
 防误选NoSelect
 

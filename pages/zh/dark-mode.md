@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/dark-mode"
 title: "深色模式 Dark Mode"
 language: zh
 category: "dark-mode"
-fetched_at: 2026-07-27T10:04:13+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:36+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←毛玻璃设计令牌→

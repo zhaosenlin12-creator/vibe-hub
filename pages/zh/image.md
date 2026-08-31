@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/image"
 title: "图片 Image"
 language: zh
 category: "image"
-fetched_at: 2026-07-27T10:03:53+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:12+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←空状态文件项→
@@ -31,11 +30,11 @@ fetched_at: 2026-07-27T10:03:53+00:00
 
 图片Image**≠**[图标 **Icon**](/icon)
 
-[图片 **Image**](/image) 展示照片、插画或内容本身；icon 用简短、重复的小符号表达功能或状态。
+[图片 **Image**](/image) 展示照片、插画或内容本身；[图标 **Icon**](/icon) 用简短、重复的小符号表达功能或状态。
 
 图片Image**≠**[视频 **Video**](/video)
 
-[图片 **Image**](/image) 是一张静态画面；video 有播放、暂停、时长和声音等随时间变化的内容。
+[图片 **Image**](/image) 是一张静态画面；[视频 **Video**](/video) 有播放、暂停、时长和声音等随时间变化的内容。
 
 ### 什么时候用
 

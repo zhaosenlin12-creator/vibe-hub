@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-skeuomorphism"
 title: "拟物化 Skeuomorphism"
 language: zh
 category: "style-skeuomorphism"
-fetched_at: 2026-07-27T10:04:33+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:04+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←杂志编辑风扁平化→

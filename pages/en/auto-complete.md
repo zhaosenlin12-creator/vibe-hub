@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/auto-complete"
 title: "AutoComplete"
 language: en
 category: "auto-complete"
-fetched_at: 2026-07-27T10:04:46+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:22+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←SelectCascader→

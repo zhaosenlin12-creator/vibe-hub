@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/tech-stack"
 title: "Tech Stack"
 language: en
 category: "tech-stack"
-fetched_at: 2026-07-27T10:05:43+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:15+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 # Tech Stack

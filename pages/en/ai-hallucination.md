@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/ai-hallucination"
 title: "AI Hallucination"
 language: en
 category: "ai-hallucination"
-fetched_at: 2026-07-27T10:05:24+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:55+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Multimodal AIVibe Coding→

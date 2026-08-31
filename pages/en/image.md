@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/image"
 title: "Image"
 language: en
 category: "image"
-fetched_at: 2026-07-27T10:04:54+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:30+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←EmptyFile→
@@ -27,11 +26,11 @@ Loading failed
 
 Image**≠**[Icon](/en/icon)
 
-[Image](/en/image) shows a photo, illustration, or the content itself. icon is a small reusable symbol for an action or status.
+[Image](/en/image) shows a photo, illustration, or the content itself. [Icon](/en/icon) is a small reusable symbol for an action or status.
 
 Image**≠**[Video](/en/video)
 
-[Image](/en/image) is one static frame. video has time-based content such as play, pause, duration, and sound.
+[Image](/en/image) is one static frame. [Video](/en/video) has time-based content such as play, pause, duration, and sound.
 
 ### When to use it
 

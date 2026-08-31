@@ -4,21 +4,20 @@ source_url: "https://vibe-hub.org/context-engineering"
 title: "上下文工程 Context Engineering"
 language: zh
 category: "context-engineering"
-fetched_at: 2026-07-27T10:04:27+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:58+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←对话历史Token→
+←提示词Token→
 
 # 上下文工程Context Engineering
 
 你可能会说
 
-聊久了 AI 就开始忘事、跑偏，到底该给它喂什么信息？
+任务做久以后，AI 开始漏掉刚确认的要求。下一轮应该带上哪些资料？
 
-**上下文工程是为 AI 持续挑选当前任务真正需要的信息，常见于长对话、复杂代码和多步骤任务。**·例如让 Agent 修登录报错时，只给它报错、相关文件、已确认限制和最新测试结果，而不是把整个项目日志全塞进去。它不是把提示词写得更长，而是持续保留重点、移除噪声，并在需要时再取资料。
+**持续筛选和整理每一轮要交给 AI 的目标、规则、资料和最新结果**·例如修复登录故障时，下一轮要继续带上当前报错、相关文件和“不能修改公共组件”的限制；重复日志可以改成摘要，原文只保留文件位置供需要时读取。
 
 先知道
 
@@ -28,4 +27,4 @@ fetched_at: 2026-07-27T10:04:27+00:00
 
 延伸阅读 · 权威出处
 
-[面向 AI Agent 的有效上下文工程Anthropic ↗](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+[面向 AI Agent 的有效上下文工程Anthropic ↗](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)[Agent 的上下文OpenAI Agents SDK ↗](https://openai.github.io/openai-agents-js/guides/context/)[构建 Manus 的上下文工程经验Manus ↗](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)

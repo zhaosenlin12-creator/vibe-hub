@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/design-token"
 title: "设计令牌 Design Token"
 language: zh
 category: "design-token"
-fetched_at: 2026-07-27T10:04:14+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:36+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←深色模式分割线→
+←深色模式对比度→
 
 # 设计令牌Design Token
 

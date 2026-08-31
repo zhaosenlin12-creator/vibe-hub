@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/icon"
 title: "Icon"
 language: en
 category: "icon"
-fetched_at: 2026-07-27T10:04:54+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:31+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←FileQuote→
@@ -24,11 +23,11 @@ Add a small icon to the button so people can tell what it does without reading.
 
 Icon**≠**[Image](/en/image)
 
-icon is a small reusable symbol for a function or concept. [Image](/en/image) displays a photo, illustration, or content itself.
+[Icon](/en/icon) is a small reusable symbol for a function or concept. [Image](/en/image) displays a photo, illustration, or content itself.
 
 Icon**≠**[Button](/en/button)
 
-icon communicates meaning. It becomes an icon button only when placed in a [Button](/en/button) that runs an action.
+[Icon](/en/icon) communicates meaning. It becomes an icon button only when placed in a [Button](/en/button) that runs an action.
 
 ### When to use it
 

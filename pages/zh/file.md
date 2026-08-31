@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/file"
 title: "文件项 File"
 language: zh
 category: "file"
-fetched_at: 2026-07-27T10:03:54+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:12+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←图片图标→
@@ -30,7 +29,7 @@ fetched_at: 2026-07-27T10:03:54+00:00
 
 文件项File**≠**[上传 **Upload**](/upload)
 
-file 展示一个已经存在或待处理的文件；[上传 **Upload**](/upload) 包含选择、传输和处理文件的完整流程。
+[文件项 **File**](/file) 展示一个已经存在或待处理的文件；[上传 **Upload**](/upload) 包含选择、传输和处理文件的完整流程。
 
 ### 什么时候用
 
@@ -38,7 +37,11 @@ file 展示一个已经存在或待处理的文件；[上传 **Upload**](/upload
 
   📄项目计划.pdfPDF
 - **项目资料列表**：按类型和更新时间浏览文件
+
+  📄项目计划.pdfPDF
 - **聊天中的文件**：显示可下载的名称和大小
+
+  📄项目计划.pdfPDF
 
 ### 什么时候不用
 
@@ -46,7 +49,11 @@ file 展示一个已经存在或待处理的文件；[上传 **Upload**](/upload
 
   📄项目计划.pdfPDF
 - 只显示文件图标，未提供可读文件名
+
+  📄项目计划.pdfPDF
 - 将文件状态或删除操作隐藏得难以找到
+
+  📄项目计划.pdfPDF
 
 组成结构 · Anatomy
 

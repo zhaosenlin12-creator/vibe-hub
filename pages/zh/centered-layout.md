@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/centered-layout"
 title: "居中窄栏布局 Centered Column"
 language: zh
 category: "centered-layout"
-fetched_at: 2026-07-27T10:04:09+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:28+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←卡片网格布局响应式设计→
+←卡片网格布局瀑布流→
 
 # 居中窄栏布局Centered Column
 
@@ -42,7 +41,7 @@ fetched_at: 2026-07-27T10:04:09+00:00
 ### 什么时候不用
 
 - 宽屏正文**未限宽**：单行字符过多会影响阅读
-- 窄栏放入仪表盘：**网格空间不足**，数据界面可使用 sidebar-layout
+- 窄栏放入仪表盘：**网格空间不足**，数据界面可使用 [左侧栏布局 **Sidebar**](/sidebar-layout)
 - 登录卡片**未居中**：会造成两侧留白失衡
 
   登录卡片

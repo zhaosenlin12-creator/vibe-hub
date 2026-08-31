@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-apple"
 title: "苹果风 Apple HIG"
 language: zh
 category: "style-apple"
-fetched_at: 2026-07-27T10:04:32+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:02+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←现代简约Notion 风→
@@ -36,7 +35,7 @@ Brilliance +18Warmth −6Definition +12
 
 ### 什么时候用
 
-- 产品发布页，让少量核心优势和产品图成为主角
+- 产品发布页，重点展示少量核心优势和产品图
 
   全新的它，来了。
 - 强调工艺与体验，并有真实产品细节支撑
@@ -69,9 +68,9 @@ Brilliance +18Warmth −6Definition +12
 大圆角 16-28px
 毛玻璃材质
 分层软阴影
-渐变点睛
+渐变点缀
 **Aa**大字紧字距
-奢侈留白
+充足留白
 
 1连续圆角Corner示例使用较大圆角；实际半径要跟随卡片、按钮和图标尺寸
 
@@ -79,7 +78,7 @@ Brilliance +18Warmth −6Definition +12
 
 3分层软阴影Shadow近处边界与远处柔影共同表达悬浮关系，数值不是固定配方
 
-4渐变点睛Gradient用于强调或材质光感，范围应由内容和对比度决定
+4渐变点缀Gradient用于强调或材质光感，范围应由内容和对比度决定
 
 5大标题Type标题可以更大、更紧凑，但中英文应分别测试字距和换行
 

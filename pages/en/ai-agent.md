@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/ai-agent"
 title: "AI Agent"
 language: en
 category: "ai-agent"
-fetched_at: 2026-07-27T10:05:46+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:19+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←Agent LoopModel Context Protocol→
+←Agent LoopHarness Engineering→
 
 # AI Agent
 

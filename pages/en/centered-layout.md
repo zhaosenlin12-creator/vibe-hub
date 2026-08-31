@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/centered-layout"
 title: "Centered Column"
 language: en
 category: "centered-layout"
-fetched_at: 2026-07-27T10:05:18+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:48+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←Card GridResponsive Design→
+←Card GridMasonry→
 
 # Centered Column
 

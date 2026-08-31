@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/upload"
 title: "Upload"
 language: en
 category: "upload"
-fetched_at: 2026-07-27T10:04:47+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:24+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←TimePickerForm→
@@ -30,7 +29,7 @@ Know first
 
 Upload**≠**[File](/en/file)
 
-[Upload](/en/upload) handles choosing, transferring, and retrying a file. file displays a file that already exists or is being processed.
+[Upload](/en/upload) handles choosing, transferring, and retrying a file. [File](/en/file) displays a file that already exists or is being processed.
 
 ### When to use it
 

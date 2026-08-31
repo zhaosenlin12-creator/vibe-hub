@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/stash"
 title: "贮藏 Stash"
 language: zh
 category: "stash"
-fetched_at: 2026-07-27T10:04:21+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:48+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←工作树忽略文件→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:21+00:00
 
 改到一半要切去干别的，先把现在这些东西临时收起来。
 
-**把当前没做完的改动临时收起来，让工作区先恢复干净**·例如，首页改到一半却要切去修 Bug，可以先 Stash，处理完再恢复。刚新建且从未加入 Git 的文件默认不会被收起，操作前要看 git status；Stash 只适合短期中转，正式成果仍要commit。
+**把当前没做完的改动临时收起来，让工作区先恢复干净**·例如，首页改到一半却要切去修 Bug，可以先 Stash，处理完再恢复。刚新建且从未加入 Git 的文件默认不会被收起，操作前要看 git status；Stash 只适合短期中转，正式成果仍要[提交 **Commit**](/commit)。
 
 先知道
 

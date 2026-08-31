@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/backend-framework"
 title: "Backend Framework"
 language: en
 category: "backend-framework"
-fetched_at: 2026-07-27T10:05:39+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:10+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←BackendRoute & Endpoint→

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-neumorphism"
 title: "Neumorphism"
 language: en
 category: "style-neumorphism"
-fetched_at: 2026-07-27T10:05:56+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:27+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Material DesignSaaS Marketing Site→

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/multimodal"
 title: "Multimodal AI"
 language: en
 category: "multimodal"
-fetched_at: 2026-07-27T10:05:48+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:21+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←AI Application BasicsAI Hallucination→

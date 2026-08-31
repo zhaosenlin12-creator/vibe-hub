@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/env-var"
 title: "Env Var"
 language: en
 category: "env-var"
-fetched_at: 2026-07-27T10:05:29+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:01+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←SEODeployment→
+←Not Found PageDeployment→
 
 # Env Var
 

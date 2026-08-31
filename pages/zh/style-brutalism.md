@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-brutalism"
 title: "新粗野 Neo-Brutalism"
 language: zh
 category: "style-brutalism"
-fetched_at: 2026-07-27T10:04:33+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:03+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←玻璃拟态瑞士排版→

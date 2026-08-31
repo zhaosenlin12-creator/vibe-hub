@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-apple"
 title: "Apple HIG"
 language: en
 category: "style-apple"
-fetched_at: 2026-07-27T10:05:52+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:24+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←MinimalismNotion Style→
@@ -69,7 +68,7 @@ Anatomy
 Large rounded corner 16-28px
 Frosted glass
 Layered soft shadow
-Gradient finishing touch
+Gradient accent
 **Aa**Large fonts with tight kerning
 Generous whitespace
 

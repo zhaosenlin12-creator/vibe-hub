@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/domain"
 title: "Domain"
 language: en
 category: "domain"
-fetched_at: 2026-07-27T10:05:19+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:49+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←RedirectDNS→
@@ -18,7 +17,7 @@ You might say
 
 I want people to be able to type an easy-to-remember name to open my website.
 
-**Give a website a human-readable address**·A domain name is the address people type, such as example.com. It is registered separately from the server that hosts the site and points to that service through dns. Renew it on time, protect the account, and decide which subdomains each service uses.
+**Give a website a human-readable address**·A domain name is the address people type, such as example.com. It is registered separately from the server that hosts the site and points to that service through [DNS](/en/dns). Renew it on time, protect the account, and decide which subdomains each service uses.
 
 🔍 vibeuiSearch
 

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/sidebar-layout"
 title: "Sidebar"
 language: en
 category: "sidebar-layout"
-fetched_at: 2026-07-27T10:05:17+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:47+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Top NavSingle Page→

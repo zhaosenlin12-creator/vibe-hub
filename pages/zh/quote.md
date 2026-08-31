@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/quote"
 title: "引用 Quote"
 language: zh
 category: "quote"
-fetched_at: 2026-07-27T10:03:54+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:13+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←图标视频→
@@ -28,7 +27,7 @@ fetched_at: 2026-07-27T10:03:54+00:00
 
 引用Quote**≠**[排版 **Typography**](/typography)
 
-quote 是有来源或需要特别强调的一段原话；[排版 **Typography**](/typography) 是整套文字层级和样式规则。
+[引用 **Quote**](/quote) 是有来源或需要特别强调的一段原话；[排版 **Typography**](/typography) 是整套文字层级和样式规则。
 
 ### 什么时候用
 
@@ -36,7 +35,11 @@ quote 是有来源或需要特别强调的一段原话；[排版 **Typography**]
 
   先让用户看懂，再让用户行动。
 - **客户或用户评价**：保留授权、说话者和必要背景
+
+  先让用户看懂，再让用户行动。
 - **原则摘录**：链接原文或明确说明内部文档来源
+
+  先让用户看懂，再让用户行动。
 
 ### 什么时候不用
 
@@ -44,7 +47,11 @@ quote 是有来源或需要特别强调的一段原话；[排版 **Typography**]
 
   先让用户看懂，再让用户行动。
 - 引用别人观点却不给来源或上下文
+
+  先让用户看懂，再让用户行动。
 - 用虚构人物、媒体或评价填充引用块
+
+  先让用户看懂，再让用户行动。
 
 组成结构 · Anatomy
 

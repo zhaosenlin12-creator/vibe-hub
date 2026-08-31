@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/ai-basics"
 title: "AI Application Basics"
 language: en
 category: "ai-basics"
-fetched_at: 2026-07-27T10:05:48+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:20+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Vibe CodingMultimodal AI→

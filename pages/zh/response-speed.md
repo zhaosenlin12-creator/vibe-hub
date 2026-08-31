@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/response-speed"
 title: "TTFT / TPS"
 language: zh
 category: "response-speed"
-fetched_at: 2026-07-27T10:04:31+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:01+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←速率限制Token 用量与成本→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:31+00:00
 
 为什么有的 AI 半天才出第一个字，有的秒回？
 
-**TTFT 与 TPS 是分别衡量模型首段响应等待时间和后续生成速度的指标**·TTFT 是从发送请求到收到第一个输出 Token 的时间，TPS 表示开始生成后每秒产生的 Token 数。TTFT 短不代表整段回答很快，输出长度也会影响总时长。
+**TTFT 和 TPS 分别表示 AI 出现第一段回答前的等待时间，以及之后每秒生成多少内容。**·TTFT 是从发送问题到看到第一个字的等待时间，TPS 是开始回答后每秒出现多少文字片段。第一段出现得快，不代表整段回答一定很快，回答长度也会影响总时长。
 
 先知道
 

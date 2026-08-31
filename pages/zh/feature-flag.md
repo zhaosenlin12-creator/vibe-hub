@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/feature-flag"
 title: "功能开关 Feature Flag"
 language: zh
 category: "feature-flag"
-fetched_at: 2026-07-27T10:04:18+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:45+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←回滚Serverless→
+←回滚金丝雀发布→
 
 # 功能开关Feature Flag
 

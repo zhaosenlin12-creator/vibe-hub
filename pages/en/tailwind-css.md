@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/tailwind-css"
 title: "Tailwind CSS"
 language: en
 category: "tailwind-css"
-fetched_at: 2026-07-27T10:05:46+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:18+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←shadcn/uishadcn/ui→

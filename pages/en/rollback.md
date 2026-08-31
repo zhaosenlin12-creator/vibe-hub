@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/rollback"
 title: "Rollback"
 language: en
 category: "rollback"
-fetched_at: 2026-07-27T10:05:35+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:06+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←MonitoringFeature Flag→

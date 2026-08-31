@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/cta"
 title: "CTA"
 language: en
 category: "cta"
-fetched_at: 2026-07-27T10:05:08+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:40+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←HeroUserVoice→

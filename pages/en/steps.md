@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/steps"
 title: "Steps"
 language: en
 category: "steps"
-fetched_at: 2026-07-27T10:05:02+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:36+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←PaginationDropdown→
@@ -34,7 +33,7 @@ Steps**≠**[Progress](/en/progress)
 
 Steps**≠**[Spinner](/en/spinner)
 
-[Steps](/en/steps) helps someone complete a multistep task. spinner only says the system is processing; it does not move the person to a new step.
+[Steps](/en/steps) helps someone complete a multistep task. [Spinner](/en/spinner) only says the system is processing; it does not move the person to a new step.
 
 Steps**≠**[InputNumber](/en/input-number)
 

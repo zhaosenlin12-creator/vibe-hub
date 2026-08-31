@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-glass"
 title: "玻璃拟态 Glassmorphism"
 language: zh
 category: "style-glass"
-fetched_at: 2026-07-27T10:04:33+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:03+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←Bento 便当格新粗野→

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/breadcrumb"
 title: "Breadcrumb"
 language: en
 category: "breadcrumb"
-fetched_at: 2026-07-27T10:05:00+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:36+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←MenuPagination→
@@ -49,7 +48,7 @@ Breadcrumbs
   Enter information/Confirm order/Complete paymentThese are steps, not a path
 - Make the current item look like another link
 
-  Home/Product/Enterprise/Solutions/Retail/Customer stories/Case studySeven levels without truncation won’t fit on one line
+  Home/Product/Business/Solutions/Retail/Customer stories/Case studySeven levels without truncation won’t fit on one line
 - Replace the main page title with a breadcrumb
 
   Home/BreadcrumbsThe current page shouldn’t link to itself

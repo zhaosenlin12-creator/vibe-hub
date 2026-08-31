@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/centering"
 title: "居中 Centering"
 language: zh
 category: "centering"
-fetched_at: 2026-07-27T10:04:09+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:28+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←定位盒模型→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:09+00:00
 
 这个框帮我水平垂直都居中——怎么就那么难？
 
-**居中是把文字、元素或一组内容在容器的水平、垂直或两条轴上对齐到中间的布局方式**·按钮组可用flex居中，网格单元可用grid的 place-items。文字和定宽块有各自做法；absolute 加 transform 适合浮层，不应作为普通内容的默认方案。
+**居中是把文字、元素或一组内容在容器的水平、垂直或两条轴上对齐到中间的布局方式**·按钮组可用[弹性布局 **Flex**](/flex)居中，网格单元可用[网格布局 **Grid**](/grid)的 place-items。文字和定宽块有各自做法；absolute 加 transform 适合浮层，不应作为普通内容的默认方案。
 
 先知道
 
@@ -39,7 +38,7 @@ absolute
 - **文字水平居中**：text-align: center，只管水平方向
 
   标题水平居中
-- **定宽块级元素水平居中**：margin: 0 auto，见 margin
+- **定宽块级元素水平居中**：margin: 0 auto，见 [外边距 **Margin**](/margin)
 
 ### 什么时候不用
 

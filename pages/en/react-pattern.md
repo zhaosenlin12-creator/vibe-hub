@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/react-pattern"
 title: "ReAct"
 language: en
 category: "react-pattern"
-fetched_at: 2026-07-27T10:05:50+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:23+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Tool CallingAgent Loop→
@@ -16,9 +15,9 @@ Copy as MarkdownCopied
 
 You might say
 
-Can the AI work step by step instead of trying to do everything at once?
+Can the AI check the result after each step before deciding what to do next?
 
-**A task pattern where an agent decides, acts with a tool, observes the result, and decides again**·While researching competitors, an agent can decide what is missing, search, read the results, then choose whether to verify more or summarize. ReAct describes that cycle; it does not set tool permissions or retry limits.
+**A task pattern where an agent decides, acts with a tool, observes the result, and decides again**·When a login button does nothing, an agent can inspect the button first. If the click handler already exists, that observation changes the next action to inspecting the network request and its 401 response.
 
 Know first
 

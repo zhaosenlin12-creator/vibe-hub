@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/pagination"
 title: "Pagination"
 language: en
 category: "pagination"
-fetched_at: 2026-07-27T10:05:01+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:36+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←BreadcrumbSteps→

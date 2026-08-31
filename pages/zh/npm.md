@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/npm"
 title: "npm"
 language: zh
 category: "npm"
-fetched_at: 2026-07-27T10:04:15+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:40+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←终端命令行构建→
+←浏览器开发者工具构建→
 
 # npm
 
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:15+00:00
 
 AI 让我先“装依赖”，敲了一行命令就哗啦啦下载一堆东西，这是在干嘛？
 
-**npm 是安装、管理和运行 JavaScript 项目依赖与脚本的包管理工具**·npm 根据 package.json 和锁文件安装依赖，也能运行项目脚本。npm install 通常会创建 node\_modules，并可能更新锁文件；持续集成中常用 npm ci 严格按现有锁文件安装。运行前要确认项目目录，陌生依赖还可能执行安装脚本。
+**npm 是给 JavaScript 项目下载所需工具、运行项目命令的工具。**·项目会列出需要下载哪些工具和版本，npm 按这份清单下载到本机，也能启动项目或执行检查。下载时可能运行额外脚本，所以要先确认自己位于正确项目目录，并了解陌生依赖会做什么。
 
 先知道
 
@@ -47,7 +46,7 @@ node\_modules · 依赖目录
   package.json  
   **"dependencies"**: react, vite  
   **"scripts"**: dev, build清单：装了哪些包、能跑哪些命令
-- clone 项目后运行 **npm install**，按 package.json 和锁文件恢复声明的依赖
+- [克隆 **Clone**](/clone) 项目后运行 **npm install**，按 package.json 和锁文件恢复声明的依赖
 
   **$** **npm install**⸨░░░░░░⸩ idealTreeadded 42 packages in 6s
 - **npm run dev**：跑 scripts 里写好的快捷命令

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/sticky"
 title: "吸顶 Sticky"
 language: zh
 category: "sticky"
-fetched_at: 2026-07-27T10:04:08+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:26+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←层级定位→
@@ -50,7 +49,7 @@ fetched_at: 2026-07-27T10:04:08+00:00
 - **列表分组标题**：通讯录字母、日期分组依次接力
 
   A阿凯B白老师
-- **筛选栏、navbar**：滚到顶部才吸住
+- **筛选栏、[顶部导航栏 **Navbar**](/navbar)**：滚到顶部才吸住
 
   筛选栏 · sticky 吸顶
 - 在需要吸附的轴上设置偏移，例如 **top: 0**；没有对应偏移时不会进入吸附状态

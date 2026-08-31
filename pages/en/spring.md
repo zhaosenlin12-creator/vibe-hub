@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/spring"
 title: "Spring"
 language: en
 category: "spring"
-fetched_at: 2026-07-27T10:05:14+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:45+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←EasingFade In / Out→
@@ -23,6 +22,8 @@ Give the dialog a small springy bounce when it appears.
 Know first
 
 [Animation](/en/animation)[Easing](/en/easing)
+
+*Spring Animation*
 
 First cross the target value and then return to the stable position: overshoot (overshoot) and rebound
 

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/test-case"
 title: "测试用例 Test Case"
 language: zh
 category: "test-case"
-fetched_at: 2026-07-27T10:04:15+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:41+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←验收标准单元测试→

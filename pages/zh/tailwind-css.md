@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/tailwind-css"
 title: "Tailwind CSS"
 language: zh
 category: "tailwind-css"
-fetched_at: 2026-07-27T10:04:28+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:57+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←shadcn/uishadcn/ui→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:28+00:00
 
 调个样式还要专门开 CSS 文件，能不能在写结构的地方顺手就调了？
 
-**Tailwind CSS 是通过组合工具类名来编写网页样式的 CSS 框架**·例如，p-6、rounded-xl 和 border 分别控制留白、圆角和边框。类名很长时可按留白、文字、边框和布局分组阅读，重复组合应收进组件。
+**Tailwind CSS 是用一组现成短代码直接写网页外观的工具。**·例如 `p-6`、`rounded-xl` 和 `border` 分别表示留白、圆角和边框。短代码很多时，可按留白、文字、边框和布局分组阅读；重复组合应收进同一个可复用界面部分。
 
 先知道
 

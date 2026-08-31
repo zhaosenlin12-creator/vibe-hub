@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/doc-layout"
 title: "文档三栏布局 Doc Layout"
 language: zh
 category: "doc-layout"
-fetched_at: 2026-07-27T10:04:09+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:27+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←单页滚动布局卡片网格布局→

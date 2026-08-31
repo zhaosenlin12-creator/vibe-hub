@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/vibe-coding"
 title: "Vibe Coding"
 language: en
 category: "vibe-coding"
-fetched_at: 2026-07-27T10:05:45+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:18+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←AI HallucinationAI Application Basics→

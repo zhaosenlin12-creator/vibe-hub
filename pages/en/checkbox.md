@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/checkbox"
 title: "Checkbox"
 language: en
 category: "checkbox"
-fetched_at: 2026-07-27T10:04:44+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:21+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←RadioSwitch→

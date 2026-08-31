@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/transition"
 title: "过渡 Transition"
 language: zh
 category: "transition"
-fetched_at: 2026-07-27T10:04:08+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:24+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←渐入渐出动画→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:08+00:00
 
 按钮变色太突兀了，能不能慢慢变过去？
 
-**过渡是一种让 CSS 属性从一个状态平滑变化到另一个状态的动效方式**·按钮悬停变色、开关滑块移动等只有起点和终点的变化适合 transition。应明确变化属性、时长和easing；不要默认写 transition: all，宽高等可能触发布局计算的属性也要谨慎，并为减少动态效果的用户降低非必要运动。
+**过渡是一种让 CSS 属性从一个状态平滑变化到另一个状态的动效方式**·按钮悬停变色、开关滑块移动等只有起点和终点的变化适合 transition。应明确变化属性、时长和[缓动 **Easing**](/easing)；不要默认写 transition: all，宽高等可能触发布局计算的属性也要谨慎，并为减少动态效果的用户降低非必要运动。
 
 先知道
 
@@ -33,13 +32,13 @@ fetched_at: 2026-07-27T10:04:08+00:00
 - 让按钮和链接的悬停颜色平滑变化
 
   保存→保存
-- 明确写出变化属性、时长和easing
+- 明确写出变化属性、时长和[缓动 **Easing**](/easing)
 
   transition-property: backgroundtransition-duration: .25stransition-timing-function: ease-out
 - **按距离与任务设时长**：短反馈通常更快，较大的空间移动可能更久；不要套用固定时长
 
   短反馈按距离测试较大位移
-- 优先过渡 transform 和opacity等流畅属性
+- 优先过渡 transform 和[透明度 **Opacity**](/opacity)等流畅属性
 
 ### 什么时候不用
 

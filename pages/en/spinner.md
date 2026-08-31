@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/spinner"
 title: "Spinner"
 language: en
 category: "spinner"
-fetched_at: 2026-07-27T10:05:00+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:35+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←ResultAlert→
@@ -26,11 +25,11 @@ Show a loading spinner when things take a while, or people will think the page i
 
 Spinner**≠**[Progress](/en/progress)
 
-spinner only shows that work is still happening; it does not say how much is done. [Progress](/en/progress) shows overall completion and, when measurable, a percentage.
+[Spinner](/en/spinner) only shows that work is still happening; it does not say how much is done. [Progress](/en/progress) shows overall completion and, when measurable, a percentage.
 
 Spinner**≠**[Skeleton](/en/skeleton)
 
-spinner suits a brief local wait. [Skeleton](/en/skeleton) reserves the shape of a larger page or content area before it arrives.
+[Spinner](/en/spinner) suits a brief local wait. [Skeleton](/en/skeleton) reserves the shape of a larger page or content area before it arrives.
 
 ### When to use it
 
@@ -38,7 +37,11 @@ spinner suits a brief local wait. [Skeleton](/en/skeleton) reserves the shape of
 
   Saving settings…
 - Refreshing a local section
+
+  Saving settings…
 - Work with no measurable total
+
+  Saving settings…
 
 ### When NOT to use it
 
@@ -46,7 +49,11 @@ spinner suits a brief local wait. [Skeleton](/en/skeleton) reserves the shape of
 
   Saving settings…
 - A predictable full-page layout: use [Skeleton](/en/skeleton)
+
+  Saving settings…
 - A long wait with no cancel, error, or retry path
+
+  Saving settings…
 
 Anatomy
 

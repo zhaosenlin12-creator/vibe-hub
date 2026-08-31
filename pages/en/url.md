@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/url"
 title: "URL"
 language: en
 category: "url"
-fetched_at: 2026-07-27T10:05:19+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:49+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←DNSHTTP→
@@ -64,9 +63,9 @@ Anatomy
 
 https://vibeui.dev/components/button?tab=demo#anatomy
 
-1Protocolhttps:// identifies the protocol used to access the resource; see https.
+1Protocolhttps:// identifies the protocol used to access the resource; see [HTTPS](/en/https).
 
-2DomainThe domain identifies the host, and dns resolves it to an IP address.
+2DomainThe [Domain](/en/domain) identifies the host, and [DNS](/en/dns) resolves it to an IP address.
 
 3PathThe path identifies a resource on that host; /components/button points to one page.
 

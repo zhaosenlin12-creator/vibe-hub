@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/header"
 title: "Header"
 language: en
 category: "header"
-fetched_at: 2026-07-27T10:05:08+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:40+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←UserVoiceNavbar→
+←UserVoiceLogo→
 
 # Header
 
@@ -30,7 +29,7 @@ New version has been released · Check for updates
 
 Header**≠**[Navbar](/en/navbar)
 
-header is the complete top page area and can include brand, search, and sign-in. navbar is the portion dedicated to primary navigation.
+[Header](/en/header) is the complete top page area and can include brand, search, and sign-in. [Navbar](/en/navbar) is the portion dedicated to primary navigation.
 
 ### When to use it
 
@@ -60,7 +59,7 @@ header is the complete top page area and can include brand, search, and sign-in.
 - Omit both a brand marker and a link home, leaving users unsure which site they are on.
 
   ProductPricingHelpSign in
-- Treat the page header and navbar as the same thing. Distinguish them by the **top-level container** and their **navigation role**.
+- Treat the page header and [Navbar](/en/navbar) as the same thing. Distinguish them by the **top-level container** and their **navigation role**.
 
   ProductPricingDocs
 

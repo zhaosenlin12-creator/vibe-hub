@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/position"
 title: "定位 Position"
 language: zh
 category: "position"
-fetched_at: 2026-07-27T10:04:09+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:28+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←吸顶居中→
@@ -34,7 +33,7 @@ NEW
 - **右下角悬浮按钮**：fixed 钉在视口，滚动也不动
 
   ＋
-- **吸顶导航、筛选栏**：sticky 滚到点才吸住，见 sticky
+- **吸顶导航、筛选栏**：sticky 滚到点才吸住，见 [吸顶 **Sticky**](/sticky)
 
   筛选栏 · sticky 吸顶
 - 让下拉菜单和文字提示贴着触发元素出现
@@ -46,7 +45,7 @@ NEW
 - 绝对定位找错参照父级，元素会偏离预期位置
 
   角标飞到角落卡片没写 relative，absolute 参照了 body
-- 元素还是 static 就写 z-index：**普通块级元素上的 z-index 通常不参与排序**，但 flex/grid 子项是例外；还要检查层叠上下文
+- 元素还是 static 就写 [层级 **Z-Index**](/z-index)：**普通块级元素上的 z-index 通常不参与排序**，但 flex/grid 子项是例外；还要检查层叠上下文
 
   z-index: 99 但没设 position
 - 拿 **fixed 当吸顶**用：脱离文档流，不是盖住内容就是要手动补占位

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/data-validation"
 title: "Validation"
 language: en
 category: "data-validation"
-fetched_at: 2026-07-27T10:05:41+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:11+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←CORSAPI→

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/flaky-test"
 title: "不稳定测试 Flaky Test"
 language: zh
 category: "flaky-test"
-fetched_at: 2026-07-27T10:04:18+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:44+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←测试数据与 Fixture验收标准→

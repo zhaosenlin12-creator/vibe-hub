@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/tool-calling"
 title: "工具调用 Tool Calling"
 language: zh
 category: "tool-calling"
-fetched_at: 2026-07-27T10:04:32+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:01+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←Sub-agentReAct→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:32+00:00
 
 AI 光会说不会做，怎么让它真的去查数据库、发请求？
 
-**工具调用是模型请求产品执行指定工具并提供参数的输出方式**·例如，模型可请求查询日历，产品检查权限和参数后才实际读取日程，再把真实结果交回模型。删除、发送等操作仍须检查范围并确认。
+**工具调用是 AI 请求应用执行某项操作，再读取操作结果的方式。**·例如 AI 可以请求查询日历，应用确认权限和查询条件后才实际读取日程，再把真实结果交给 AI。删除、发送等操作仍须确认对象和范围。
 
 先知道
 

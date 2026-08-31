@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/date-picker"
 title: "DatePicker"
 language: en
 category: "date-picker"
-fetched_at: 2026-07-27T10:04:47+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:23+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←TreeSelectTimePicker→

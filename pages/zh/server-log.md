@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/server-log"
 title: "服务端日志 Server Logs"
 language: zh
 category: "server-log"
-fetched_at: 2026-07-27T10:04:25+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:51+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←ServerlessSEO→
+←Serverless缓存→
 
 # 服务端日志Server Logs
 
@@ -18,13 +17,17 @@ fetched_at: 2026-07-27T10:04:25+00:00
 
 线上报错了，我想知道服务器那边到底发生了什么，去哪看？
 
-**记录后端运行时发生了什么，主要用来查找失败原因**·例如，用户提交订单时出现 500 错误；如果记录了关键步骤，日志可以帮助判断问题发生在数据库连接还是权限检查。日志要保留时间和必要线索，但不能记录密码、Token、Cookie 或完整个人资料。
+**记录后端运行时发生了什么，主要用来查找失败原因**·例如用户提交订单时出现服务器错误；如果记录了关键步骤，日志可以帮助判断是保存数据还是检查权限出了问题。日志要保留时间和必要线索，但不能记录密码、登录凭证或完整个人资料。
 
 先知道
 
 [后端 **Backend**](/backend)[终端命令行 **Terminal**](/terminal)
 
-12:08:31 **POST /api/orders** req\_8fa2INFO order created · 201 · 184msuser=u\_23 · order=o\_91
+**服务端日志**`req_8fa2`
+
+*12:08:31***收到请求**`POST /api/orders`*12:08:31***订单已写入**`order=o_91`*184ms***返回成功**`201`
+
+同一个 request id 串起一次请求
 
 ### 什么时候用
 

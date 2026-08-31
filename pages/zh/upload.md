@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/upload"
 title: "上传 Upload"
 language: zh
 category: "upload"
-fetched_at: 2026-07-27T10:03:49+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:07+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←时间选择器表单→
@@ -34,7 +33,7 @@ fetched_at: 2026-07-27T10:03:49+00:00
 
 上传Upload**≠**[文件项 **File**](/file)
 
-[上传 **Upload**](/upload) 负责选择、传输和失败重试；file 展示一个已经存在或正在处理的文件。
+[上传 **Upload**](/upload) 负责选择、传输和失败重试；[文件项 **File**](/file) 展示一个已经存在或正在处理的文件。
 
 ### 什么时候用
 

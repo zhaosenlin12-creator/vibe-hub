@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/nextjs"
 title: "Next.js"
 language: zh
 category: "nextjs"
-fetched_at: 2026-07-27T10:04:26+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:56+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←VueReact→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:26+00:00
 
 我想用 React 做个完整网站，带路由和 SEO，有没有一站式的框架？
 
-**Next.js 是用 React 制作完整网站的框架，常见于官网、内容站和带登录的 Web 应用。**·例如用户打开 `/products/42` 时，Next.js 根据网址找到商品详情页面，并可先在服务器读取商品数据再显示。它不会自动提供商品数据库或后台权限。
+**Next.js 是基于 React 搭建完整网站的工具，常用于官网、内容站和带登录的网站。**·例如用户打开某个商品网址时，它会找到对应详情页，并可先读取商品资料再显示。它不会自动提供商品保存、账号权限等后端能力。
 
 先知道
 

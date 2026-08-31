@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/centering"
 title: "Centering"
 language: en
 category: "centering"
-fetched_at: 2026-07-27T10:05:19+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:49+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←PositionBox Model→
@@ -18,7 +17,7 @@ You might say
 
 Can you center this box both horizontally and vertically? Why is that always so hard?
 
-**Align an element to the middle of the available space**·Centering may mean horizontal alignment, vertical alignment, or both. Text can use text alignment, a fixed-width block can use automatic margins, and flexible layouts can use flex or grid. Start by identifying what should be centered inside which container.
+**Align an element to the middle of the available space**·Centering may mean horizontal alignment, vertical alignment, or both. Text can use text alignment, a fixed-width block can use automatic margins, and flexible layouts can use [Flex](/en/flex) or [Grid](/en/grid). Start by identifying what should be centered inside which container.
 
 Know first
 

@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/label"
 title: "表单标签 Label"
 language: zh
 category: "label"
-fetched_at: 2026-07-27T10:03:50+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:08+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←颜色选择器输入框→
+←颜色选择器占位文字→
 
 # 表单标签Label
 
@@ -28,11 +27,11 @@ fetched_at: 2026-07-27T10:03:50+00:00
 
 表单标签Label**≠**[标签 **Tag**](/tag)
 
-label 说明控件需要填写什么；[标签 **Tag**](/tag) 用来标记内容的类别、状态或筛选条件。
+[表单标签 **Label**](/label) 说明控件需要填写什么；[标签 **Tag**](/tag) 用来标记内容的类别、状态或筛选条件。
 
 表单标签Label**≠**[表单 **Form**](/form)
 
-label 只描述一个控件；[表单 **Form**](/form) 负责组织并提交整组字段。
+[表单标签 **Label**](/label) 只描述一个控件；[表单 **Form**](/form) 负责组织并提交整组字段。
 
 ### 什么时候用
 
@@ -40,7 +39,11 @@ label 只描述一个控件；[表单 **Form**](/form) 负责组织并提交整�
 
   邮箱 **\****you@example.com*
 - **必填或格式要求**：在标签附近说明规则
+
+  邮箱 **\****you@example.com*
 - **复杂控件**：为日期、上传和选择器补一个明确名称
+
+  邮箱 **\****you@example.com*
 
 ### 什么时候不用
 
@@ -48,7 +51,11 @@ label 只描述一个控件；[表单 **Form**](/form) 负责组织并提交整�
 
   邮箱 **\****you@example.com*
 - 把字段名写成模糊的“信息”或“内容”
+
+  邮箱 **\****you@example.com*
 - 将整段帮助文本放入标签，增加扫描难度
+
+  邮箱 **\****you@example.com*
 
 组成结构 · Anatomy
 

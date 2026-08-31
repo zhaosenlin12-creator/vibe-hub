@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/animation"
 title: "动画 Animation"
 language: zh
 category: "animation"
-fetched_at: 2026-07-27T10:04:06+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:24+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←过渡缓动→
@@ -18,11 +17,13 @@ fetched_at: 2026-07-27T10:04:06+00:00
 
 让这个图标一直循环动，比如轻轻上下浮动。
 
-**动画是一种用 @keyframes 定义多个阶段，并控制其播放方式的 CSS 动效**·加载指示、分步入场等连续变化可用 animation；简单的悬停和选中反馈通常用transition就够了。循环和大幅移动容易干扰阅读，必须尊重 prefers-reduced-motion；结束后是否停在最后一帧也应由实际界面状态决定。
+**动画是一种用 @keyframes 定义多个阶段，并控制其播放方式的 CSS 动效**·加载指示、分步入场等连续变化可用 animation；简单的悬停和选中反馈通常用[过渡 **Transition**](/transition)就够了。循环和大幅移动容易干扰阅读，必须尊重 prefers-reduced-motion；结束后是否停在最后一帧也应由实际界面状态决定。
 
 先知道
 
 [过渡 **Transition**](/transition)
+
+也常被叫作*动效**CSS 动画**关键帧动画*
 
 0%50%100%@keyframes 定义节点，浏览器补齐中间
 
@@ -37,7 +38,7 @@ fetched_at: 2026-07-27T10:04:06+00:00
 - **入场编排**：多个元素用 delay 依次出场，有节奏感
 
   123
-- 状态切换用transition，自主播放的多阶段动作再用动画
+- 状态切换用[过渡 **Transition**](/transition)，自主播放的多阶段动作再用动画
 
   悬停变色transition
 

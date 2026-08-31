@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-organic"
 title: "Organic Design"
 language: en
 category: "style-organic"
-fetched_at: 2026-07-27T10:05:58+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:28+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Playful IllustrationY2K→
@@ -57,7 +56,13 @@ Design Principles
 
   **Small-batch care**See the product page for current origin and batch details.
 - **Hospitality, restaurants, and slow travel** where real space and people create expectation
+
+  ⌁
+
+  **Small-batch care**See the product page for current origin and batch details.
 - **Personal services and studios** that need warmth and care alongside expertise
+
+  FIELD NOTE 04**Grown slowly, made simply.**Traceable ingredients
 
 ### When NOT to use it
 
@@ -65,8 +70,14 @@ Design Principles
 
   **Beige without a story**Texture cannot replace useful information
 - **Use natural and pure instead of facts**; explain material, source, and actual practice
+
+  **Beige without a story**Texture cannot replace useful information
 - **Place texture over body text**; paper and grain belong behind the reading layer
+
+  **Beige without a story**Texture cannot replace useful information
 - **Make the action disappear in the quiet mood**; purchase, booking, and contact still need clear affordance
+
+  **Beige without a story**Texture cannot replace useful information
 
 Anatomy
 

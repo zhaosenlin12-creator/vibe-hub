@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/margin"
 title: "外边距 Margin"
 language: zh
 category: "margin"
-fetched_at: 2026-07-27T10:03:59+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:18+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←间距内边距→
@@ -40,7 +39,7 @@ fetched_at: 2026-07-27T10:03:59+00:00
 - 普通块级元素的垂直 margin 可能**发生外边距折叠**，结果不一定是两者相加
 
   块 A · margin-bottom: 20↕ 合并成 20（不是 32）块 B · margin-top: 12
-- 内容与边框之间的留白使用 padding
+- 内容与边框之间的留白使用 [内边距 **Padding**](/padding)
 
   margin ↔ 拉开外部距离padding ↔ 增加内部留白**内容**
 - 滥用**负 margin**调整布局：意图不清，后续维护困难

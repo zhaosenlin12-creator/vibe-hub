@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/breadcrumb"
 title: "面包屑 Breadcrumb"
 language: zh
 category: "breadcrumb"
-fetched_at: 2026-07-27T10:03:56+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:16+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←导航菜单分页→

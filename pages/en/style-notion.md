@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-notion"
 title: "Notion Style"
 language: en
 category: "style-notion"
-fetched_at: 2026-07-27T10:05:52+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:24+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Apple HIGBento Grid→
@@ -85,7 +84,7 @@ Gray black text #37352F
 
 1Gray CanvasExample uses a warm gray canvas; specific color will be determined in conjunction with subject matter and text contrast
 
-2PageThe document lies on the gray table like a piece of manuscript paper, with vague borders.
+2PageThe document sits on the gray table like a sheet of manuscript paper, with faint borders.
 
 3Emoji IconCan be used for page decoration and lightweight classification; key functions should still have stable, recognizable names
 

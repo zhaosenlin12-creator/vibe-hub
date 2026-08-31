@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/flex"
 title: "弹性布局 Flex"
 language: zh
 category: "flex"
-fetched_at: 2026-07-27T10:03:59+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:19+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←内边距网格布局→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:03:59+00:00
 
 把这几个按钮排成一行，间距均匀，还能垂直居中。
 
-**弹性布局是一种用 Flexbox 沿一条主轴排列和对齐直接子元素的 CSS 布局方式**·导航链接横排、按钮组居中或图标与文字并排时，可在父元素上设置 display: flex。justify-content 控制主轴分布，align-items 控制交叉轴对齐；它适合一行或一列的关系，需要同时规划多行和多列时应先考虑grid。
+**弹性布局是一种用 Flexbox 沿一条主轴排列和对齐直接子元素的 CSS 布局方式**·导航链接横排、按钮组居中或图标与文字并排时，可在父元素上设置 display: flex。justify-content 控制主轴分布，align-items 控制交叉轴对齐；它适合一行或一列的关系，需要同时规划多行和多列时应先考虑[网格布局 **Grid**](/grid)。
 
 先知道
 
@@ -44,7 +43,7 @@ fetched_at: 2026-07-27T10:03:59+00:00
 - 用 **float + clearfix** 构建常规一维排列：需要额外清除浮动，Flex 通常更清晰
 
   左浮动右浮动
-- **多行多列对齐**的卡片墙通常使用 grid
+- **多行多列对齐**的卡片墙通常使用 [网格布局 **Grid**](/grid)
 
   需要同时控制行列关系时，Grid 通常更直接
 - 子元素宽度全写死还不换行，**直接溢出容器**

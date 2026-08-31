@@ -4,7 +4,8 @@ source_url: "https://vibe-hub.org/en/vibehub-skill"
 title: "Turn rough ideas into clear requests your Agent understands"
 language: en
 category: "vibehub-skill"
-fetched_at: 2026-07-27T10:04:37+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:15+00:00
 ---
 VibeHub Skill
 
@@ -12,7 +13,7 @@ VibeHub Skill
 
 Whenever a description could be misunderstood, VibeHub finds the most fitting technical terms, turns it into a request that is ready to send, and adds plain-English explanations and links.
 
-**234**visual term guides
+**292**visual term guides
 
 **2**core functions
 
@@ -38,7 +39,7 @@ Install in a minute
 
 Your Agent will open the GitHub repository and install the Skill.
 
-`https://github.com/oil-oil/vibe-hub-skillInstall the skills/vibehub Skill from this repository.`Copy install request
+`https://github.com/oil-oil/vibe-hub-skillInstall the skills/vibehub Skill from this repository.`Copy install requestCopied
 
 Function one · Rewrite
 
@@ -51,12 +52,6 @@ What you said
 Change the button color when I move the mouse over it, and make it react when I press it.
 
 Add a [Hover](/en/hover) state and an [Active](/en/active) state to the button, then use a [Transition](/en/transition) to make the visual change feel smooth.
-
-**The terms stay in the sentence, where they are useful**
-
-- [Hover](/en/hover)The state shown while the pointer is over an element.
-- [Active](/en/active)The feedback shown while a button or link is being pressed.
-- [Transition](/en/transition)A smooth visual change between two states.
 
 Function two · Proactive hints
 
@@ -73,41 +68,3 @@ A [Switch](/en/switch)is usually a good fit here: it works for a setting with tw
 - The first mention links straight to VibeHub
 - The explanation stays tied to the task at hand
 - Only one to three genuinely useful terms at a time
-
-Get started
-
-## After installing, say it the way you normally would
-
-There is no command format to memorize.
-
-Make a request precise
-
-> Rewrite this as a clear request I can send to my Agent: I want the card to lift a little when I move the mouse over it.
-
-Your intent stays intact, with the right term and a verified link added.
-
-Copy this request
-
-Surface terms proactively
-
-> As I describe what I want, proactively point out the one to three terms that would help me communicate it more clearly.
-
-The terms appear naturally in the answer, not as a long lesson.
-
-Copy this request
-
-Explain an Agent reply
-
-> My Agent says this needs an optimistic update and error rollback. Explain those in plain English for this task, then tell me what to ask next.
-
-The explanation focuses on the concepts that affect your next decision.
-
-Copy this request
-
-Add inline links
-
-> Mark the key terms in this request, link the first mention of each one to VibeHub, and add a one-sentence explanation in context.
-
-In Markdown-capable Agents, each term becomes directly clickable.
-
-Copy this request

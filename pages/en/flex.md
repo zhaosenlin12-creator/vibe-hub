@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/flex"
 title: "Flex"
 language: en
 category: "flex"
-fetched_at: 2026-07-27T10:05:06+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:38+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←PaddingGrid→
@@ -18,7 +17,7 @@ You might say
 
 Put these buttons in one row with even spacing and center them vertically.
 
-**Arrange items along one row or one column**·Flexbox lays items out on a single main axis and handles alignment, spacing, wrapping, and flexible size. It is a good fit for toolbars, form rows, and card content. Use grid when both rows and columns need a planned structure.
+**Arrange items along one row or one column**·Flexbox lays items out on a single main axis and handles alignment, spacing, wrapping, and flexible size. It is a good fit for toolbars, form rows, and card content. Use [Grid](/en/grid) when both rows and columns need a planned structure.
 
 Know first
 

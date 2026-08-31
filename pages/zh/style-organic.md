@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-organic"
 title: "有机设计 Organic Design"
 language: zh
 category: "style-organic"
-fetched_at: 2026-07-27T10:04:36+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:06+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←趣味插画Y2K→
@@ -57,7 +56,13 @@ FIELD BLEND · NO. 04**Forest Body Oil**Camellia · Pine · Oat*示例价格*
 
   **Small-batch care**产地与批次信息以实际页面为准
 - **民宿、餐厅和慢旅行**：真实空间与人物能自然建立期待
+
+  ⌁
+
+  **Small-batch care**产地与批次信息以实际页面为准
 - **个人服务和工作室**：需要表达专业之外的亲近与照顾
+
+  FIELD NOTE 04**Grown slowly, made simply.**Traceable ingredients
 
 ### 什么时候不用
 
@@ -65,8 +70,14 @@ FIELD BLEND · NO. 04**Forest Body Oil**Camellia · Pine · Oat*示例价格*
 
   **Beige without a story**Texture cannot replace useful information
 - **用“天然、纯净”代替事实**：应写清材料、来源和实际做法
+
+  **Beige without a story**Texture cannot replace useful information
 - **纹理覆盖正文**：纸张和颗粒感应待在阅读层后面
+
+  **Beige without a story**Texture cannot replace useful information
 - **视觉过于安静而弱化行动**：购买、预约和联系入口仍需清楚可见
+
+  **Beige without a story**Texture cannot replace useful information
 
 组成结构 · Anatomy
 

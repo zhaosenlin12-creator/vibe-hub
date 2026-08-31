@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/pricing"
 title: "Pricing"
 language: en
 category: "pricing"
-fetched_at: 2026-07-27T10:05:10+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:42+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←FAQSocialProof→

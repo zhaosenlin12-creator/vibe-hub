@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-brutalism"
 title: "Neo-Brutalism"
 language: en
 category: "style-brutalism"
-fetched_at: 2026-07-27T10:05:54+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:25+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←GlassmorphismSwiss Style→

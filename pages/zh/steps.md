@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/steps"
 title: "步骤条 Steps"
 language: zh
 category: "steps"
-fetched_at: 2026-07-27T10:03:57+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:17+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←分页下拉菜单→
@@ -36,7 +35,7 @@ fetched_at: 2026-07-27T10:03:57+00:00
 
 步骤条Steps**≠**[旋转加载指示器 **Spinner**](/spinner)
 
-[步骤条 **Steps**](/steps) 帮用户完成一段多步流程；spinner 只是告诉用户系统正在处理，不代表用户进入了下一步。
+[步骤条 **Steps**](/steps) 帮用户完成一段多步流程；[旋转加载指示器 **Spinner**](/spinner) 只是告诉用户系统正在处理，不代表用户进入了下一步。
 
 步骤条Steps**≠**[数字输入框 **InputNumber**](/input-number)
 

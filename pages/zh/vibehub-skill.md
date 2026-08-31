@@ -4,7 +4,8 @@ source_url: "https://vibe-hub.org/vibehub-skill"
 title: "让 Vibe Coding 表达更 准确"
 language: zh
 category: "vibehub-skill"
-fetched_at: 2026-07-27T10:03:44+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:00+00:00
 ---
 VibeHub Skill
 
@@ -12,7 +13,7 @@ VibeHub Skill
 
 每当你的描述可能产生歧义，VibeHub 都会找出更恰当的技术术语，把需求改成可以直接发给 Agent 的准确表达，并附上通俗解释和链接。
 
-**234**个可视化术语
+**292**个可视化术语
 
 **2**个核心功能
 
@@ -38,7 +39,7 @@ Agent 对话
 
 Agent 会打开 GitHub 仓库并完成安装。
 
-`https://github.com/oil-oil/vibe-hub-skill帮我安装这个仓库里的 skills/vibehub Skill。`复制安装指令
+`https://github.com/oil-oil/vibe-hub-skill帮我安装这个仓库里的 skills/vibehub Skill。`复制安装指令已复制
 
 功能一 · 规范表达
 
@@ -51,12 +52,6 @@ Skill 会保留你的原意，只补上真正有用的术语，不擅自增加�
 这个按钮鼠标放上去变个色，点下去也要有一下反馈。
 
 为按钮补充 [Hover](/hover) 状态和 [Active](/active) 状态，并使用 [Transition](/transition) 让状态变化更自然。
-
-**术语已经放回原句，不需要另外背**
-
-- [Hover](/hover)鼠标移到元素上时出现的状态。
-- [Active](/active)按住按钮或链接时出现的反馈状态。
-- [Transition](/transition)让两个视觉状态之间平滑变化。
 
 功能二 · 主动提示
 
@@ -73,41 +68,3 @@ Skill 会保留你的原意，只补上真正有用的术语，不擅自增加�
 - 术语第一次出现时直接链接到 VibeHub
 - 解释紧跟当前任务，不讲百科式定义
 - 每次最多提示 3 个真正相关的术语
-
-开始使用
-
-## 安装后可以直接这样说
-
-不需要学习指令格式，照平时说话就可以。
-
-把需求说准确
-
-> 把这句话改成更准确、可以直接发给 Agent 的需求：我想让这个卡片鼠标放上去浮起来一点。
-
-保留原意，用准确术语重写，并为术语附上链接。
-
-复制这句话
-
-主动提示术语
-
-> 听我描述需求时，主动告诉我最值得使用的 1–3 个术语，不要等我问“这叫什么”。
-
-术语会自然放进回答，不会变成一长串课程。
-
-复制这句话
-
-解释 Agent 的回复
-
-> Agent 说这里要做乐观更新和错误回滚。请结合当前任务用大白话解释，并告诉我接下来该怎么回复。
-
-只解释最影响下一步判断的概念和边界。
-
-复制这句话
-
-给术语加链接
-
-> 把下面这段需求里的关键术语标出来，给第一次出现的术语加上 VibeHub 链接，并在旁边用一句话解释。
-
-在支持 Markdown 的 Agent 中，术语可以直接点击。
-
-复制这句话

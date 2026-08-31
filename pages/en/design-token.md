@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/design-token"
 title: "Design Token"
 language: en
 category: "design-token"
-fetched_at: 2026-07-27T10:05:26+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:57+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←Dark ModeDivider→
+←Dark ModeContrast→
 
 # Design Token
 

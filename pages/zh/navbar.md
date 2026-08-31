@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/navbar"
 title: "顶部导航栏 Navbar"
 language: zh
 category: "navbar"
-fetched_at: 2026-07-27T10:04:02+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:21+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←页头页脚→
+←标志页脚→
 
 # 顶部导航栏Navbar
 
@@ -38,7 +37,7 @@ fetched_at: 2026-07-27T10:04:02+00:00
 
 顶部导航栏Navbar**≠**[页头 **Header**](/header)
 
-header 是页面顶部的完整区域，可以包含品牌、搜索、登录等内容；navbar 是其中专门放置主要导航入口的部分。
+[页头 **Header**](/header) 是页面顶部的完整区域，可以包含品牌、搜索、登录等内容；[顶部导航栏 **Navbar**](/navbar) 是其中专门放置主要导航入口的部分。
 
 ### 什么时候用
 

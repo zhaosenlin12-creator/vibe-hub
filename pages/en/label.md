@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/label"
 title: "Label"
 language: en
 category: "label"
-fetched_at: 2026-07-27T10:04:48+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:25+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←ColorPickerInput→
+←ColorPickerPlaceholder→
 
 # Label
 
@@ -24,11 +23,11 @@ Work email **\***Used for review notificationsEnter a complete email address
 
 Label**≠**[Tag](/en/tag)
 
-label explains what a control needs. [Tag](/en/tag) marks a content category, status, or filter.
+[Label](/en/label) explains what a control needs. [Tag](/en/tag) marks a content category, status, or filter.
 
 Label**≠**[Form](/en/form)
 
-label describes one control. [Form](/en/form) organizes and submits a set of fields.
+[Label](/en/label) describes one control. [Form](/en/form) organizes and submits a set of fields.
 
 ### When to use it
 
@@ -36,7 +35,11 @@ label describes one control. [Form](/en/form) organizes and submits a set of fie
 
   Email **\****you@example.com*
 - Required or format rules
+
+  Email **\****you@example.com*
 - A clear name for complex controls
+
+  Email **\****you@example.com*
 
 ### When NOT to use it
 
@@ -44,7 +47,11 @@ label describes one control. [Form](/en/form) organizes and submits a set of fie
 
   Email **\****you@example.com*
 - A vague name such as Information or Content
+
+  Email **\****you@example.com*
 - A full help paragraph inside the label
+
+  Email **\****you@example.com*
 
 Anatomy
 

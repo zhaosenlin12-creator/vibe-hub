@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/pull-request"
 title: "合并请求 Pull Request"
 language: zh
 category: "pull-request"
-fetched_at: 2026-07-27T10:04:21+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:47+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←克隆工作树→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:21+00:00
 
 我改完了，想请人看一眼没问题，再合进正式版本。
 
-**GitHub 或 GitLab 上查看分支改动、讨论并决定是否合并的页面**·例如，新导航分支push后创建 Pull Request，评审者可以逐行查看diff、留言并确认检查结果，再决定是否合入 main。它不是 Git 命令，也不表示改动已经进入主版本。
+**合并请求是在 GitHub 或 GitLab 上查看改动、讨论并决定是否合并的页面。**·例如把新导航的改动上传后，可以创建一个合并请求；其他人能逐行查看变化、留言并确认自动检查结果，再决定是否合进主版本。它不是终端命令，也不表示改动已经进入主版本。
 
 先知道
 

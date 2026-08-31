@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/progress"
 title: "进度条 Progress"
 language: zh
 category: "progress"
-fetched_at: 2026-07-27T10:03:55+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:15+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←文字提示骨架屏→
@@ -28,7 +27,7 @@ fetched_at: 2026-07-27T10:03:55+00:00
 
 进度条Progress**≠**[旋转加载指示器 **Spinner**](/spinner)
 
-[进度条 **Progress**](/progress) 用一条轨道表示任务的整体进展，能计算时还会显示比例；spinner 通常只用于短暂、局部、无法估算完成度的等待。
+[进度条 **Progress**](/progress) 用一条轨道表示任务的整体进展，能计算时还会显示比例；[旋转加载指示器 **Spinner**](/spinner) 通常只用于短暂、局部、无法估算完成度的等待。
 
 进度条Progress**≠**[步骤条 **Steps**](/steps)
 

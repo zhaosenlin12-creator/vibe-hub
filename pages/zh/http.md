@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/http"
 title: "HTTP"
 language: zh
 category: "http"
-fetched_at: 2026-07-27T10:04:11+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:32+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←URLHTTPS→
+←URLCookie→
 
 # HTTP
 
@@ -46,7 +45,7 @@ Content-Type: application/json{ "email": "you@example.com", "pwd": "••••
   you@example.com••••••••
 
   登录POST
-- 调 api 出问题，先开 **Network 面板**看请求长什么样
+- 调 [API](/api) 出问题，先开 **Network 面板**看请求长什么样
 
   NetworkFetch/XHR
 
@@ -84,7 +83,7 @@ Content-Type: application/json{ "email": "you@example.com", "pwd": "••••
 
 1请求方法Method这封信想干嘛：GET 拿、POST 交、PUT 改、DELETE 删
 
-2请求地址URL寄给谁，见 url；路径加参数
+2请求地址URL寄给谁，见 [URL](/url)；路径加参数
 
 3请求头Headers信封上的附加说明：内容类型、身份凭证、来源
 

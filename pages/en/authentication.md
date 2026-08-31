@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/authentication"
 title: "Authentication"
 language: en
 category: "authentication"
-fetched_at: 2026-07-27T10:05:41+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:12+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←AuthorizationAuthorization→
@@ -18,7 +17,7 @@ You might say
 
 How do I verify that someone is who they say they are? I need to add sign-in.
 
-**Verify who is making the request**·Authentication proves an identity through a password, passkey, one-time code, or trusted provider and then maintains a session. Store credentials safely, limit repeated attempts, and protect recovery paths. After identity is known, authorization still decides what that person may do.
+**Verify who is making the request**·Authentication proves an identity through a password, passkey, one-time code, or trusted provider and then maintains a session. Store credentials safely, limit repeated attempts, and protect recovery paths. After identity is known, [Authorization](/en/authorization) still decides what that person may do.
 
 Know first
 

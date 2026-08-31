@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/ai-hallucination"
 title: "AI 幻觉 AI Hallucination"
 language: zh
 category: "ai-hallucination"
-fetched_at: 2026-07-27T10:04:13+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:35+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←多模态Vibe Coding→

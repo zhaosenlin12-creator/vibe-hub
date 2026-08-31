@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/data-validation"
 title: "数据校验 Validation"
 language: zh
 category: "data-validation"
-fetched_at: 2026-07-27T10:04:23+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:50+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←CORSAPI→
@@ -74,9 +73,9 @@ fetched_at: 2026-07-27T10:04:23+00:00
   **PrismaClientKnownRequestError**at node\_modules/runtime/library.js:129:42
 
   页面应该显示：暂时无法保存，请稍后重试
-- 偷偷修正关键输入，例如把负价格自动变成正数
+- 在用户不知情时修正关键输入，例如把负价格自动改成正数
 
-  不要偷偷改关键数据
+  不要擅自修改关键数据
 
   用户输入**价格 -99**
   *→*

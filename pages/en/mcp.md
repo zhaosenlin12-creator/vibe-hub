@@ -4,21 +4,20 @@ source_url: "https://vibe-hub.org/en/mcp"
 title: "Model Context Protocol"
 language: en
 category: "mcp"
-fetched_at: 2026-07-27T10:05:47+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:35+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←AI AgentSkill→
+←PluginSkill→
 
 # Model Context Protocol
 
 You might say
 
-The AI needs to read my calendar and files. Isn't there a standard way to connect it to those?
+Can the AI connect to our issue tracker and tell me who owns #1024?
 
-**A protocol for connecting AI applications to external tools and sources such as calendars, files, and databases**·With a calendar MCP server connected, an agent can discover a schedule-search tool and request a lookup. The server returns the real schedule; MCP does not automatically grant calendar permission.
+**A connection protocol AI applications use to discover and call external tools, data, and prompts**·When a user asks who owns issue #1024, the application discovers get\_ticket from an MCP server and sends the lookup. The issue tracker checks read permission and returns Alex. MCP standardizes the connection; it does not replace the real system or its authorization.
 
 Know first
 

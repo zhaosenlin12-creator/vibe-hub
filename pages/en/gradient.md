@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/gradient"
 title: "Gradient"
 language: en
 category: "gradient"
-fetched_at: 2026-07-27T10:05:11+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:42+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←OpacityCorner Feel→

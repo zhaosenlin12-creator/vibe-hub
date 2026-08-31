@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/drawer"
 title: "Drawer"
 language: en
 category: "drawer"
-fetched_at: 2026-07-27T10:04:57+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:33+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←ModalPopconfirm→

@@ -4,21 +4,20 @@ source_url: "https://vibe-hub.org/en/context-engineering"
 title: "Context Engineering"
 language: en
 category: "context-engineering"
-fetched_at: 2026-07-27T10:05:47+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:19+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←Conversation HistoryToken→
+←PromptToken→
 
 # Context Engineering
 
 You might say
 
-After a long conversation, the AI starts forgetting things and going off track. What information should I give it?
+As the task gets longer, the AI starts missing a newly confirmed requirement. What should the next turn include?
 
-**Selecting, maintaining, and retrieving the information an AI agent needs for each turn**·For a long login-fix task, give the agent the error, relevant files, confirmed constraints, and latest test result—not every old log. Context engineering keeps the signal current and retrieves details when needed.
+**Organizing the goals, rules, source material, and latest results an AI receives for each turn**·For a long login fix, keep the current error, relevant files, and the rule that shared components cannot change. Repeated logs can become a summary with a path to the original.
 
 Know first
 
@@ -28,4 +27,4 @@ Know first
 
 Further reading
 
-[Effective context engineering for AI agentsAnthropic ↗](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+[Effective context engineering for AI agentsAnthropic ↗](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)[Context managementOpenAI Agents SDK ↗](https://openai.github.io/openai-agents-js/guides/context/)[Context Engineering for AI Agents: Lessons from Building ManusManus ↗](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)

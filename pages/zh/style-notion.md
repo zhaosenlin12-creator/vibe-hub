@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-notion"
 title: "Notion 风 Notion Style"
 language: zh
 category: "style-notion"
-fetched_at: 2026-07-27T10:04:32+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:03+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←苹果风Bento 便当格→
@@ -85,7 +84,7 @@ emoji 图标
 
 1浅灰底Gray Canvas示例使用暖灰画布；具体颜色要与主题和文字对比度一起确定
 
-2白色内容区Page文档像一张稿纸躺在灰桌上，边界若有若无
+2白色内容区Page文档像一张稿纸放在灰桌上，边界很浅
 
 3emoji 图标Emoji Icon可用于页面装饰和轻量分类；关键功能仍要有稳定、可识别的名称
 

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/carousel"
 title: "Carousel"
 language: en
 category: "carousel"
-fetched_at: 2026-07-27T10:04:53+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:29+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←TreeEmpty→

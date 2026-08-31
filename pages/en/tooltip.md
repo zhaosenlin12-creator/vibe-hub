@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/tooltip"
 title: "Tooltip"
 language: en
 category: "tooltip"
-fetched_at: 2026-07-27T10:04:58+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:34+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←PopoverProgress→

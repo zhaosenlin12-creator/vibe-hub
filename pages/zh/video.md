@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/video"
 title: "视频 Video"
 language: zh
 category: "video"
-fetched_at: 2026-07-27T10:03:54+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:13+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←引用聊天界面→
@@ -30,7 +29,7 @@ fetched_at: 2026-07-27T10:03:54+00:00
 
 视频Video**≠**[图片 **Image**](/image)
 
-video 有时间轴、播放控制和声音等持续内容；[图片 **Image**](/image) 只展示一个静态画面。
+[视频 **Video**](/video) 有时间轴、播放控制和声音等持续内容；[图片 **Image**](/image) 只展示一个静态画面。
 
 ### 什么时候用
 

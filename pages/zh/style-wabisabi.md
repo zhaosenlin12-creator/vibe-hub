@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/style-wabisabi"
 title: "日式侘寂 Wabi-sabi"
 language: zh
 category: "style-wabisabi"
-fetched_at: 2026-07-27T10:04:37+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:07+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←终端极客风现代简约→
+←终端极客风包豪斯→
 
 # 日式侘寂Wabi-sabi
 

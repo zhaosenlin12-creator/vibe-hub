@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/skip-link"
 title: "SkipLink"
 language: en
 category: "skip-link"
-fetched_at: 2026-07-27T10:05:03+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:37+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←BackTopSearch→
@@ -30,7 +29,7 @@ Main content starts here
 
 SkipLink**≠**[Anchor](/en/anchor)
 
-skip-link is a keyboard shortcut available when entering a page. [Anchor](/en/anchor) is an in-page table of contents that anyone can use.
+[SkipLink](/en/skip-link) is a keyboard shortcut available when entering a page. [Anchor](/en/anchor) is an in-page table of contents that anyone can use.
 
 ### When to use it
 
@@ -38,7 +37,11 @@ skip-link is a keyboard shortcut available when entering a page. [Anchor](/en/an
 
   Skip to main contentKeyboard users see this first after pressing Tab
 - Keyboard navigation
+
+  Skip to main contentKeyboard users see this first after pressing Tab
 - Pages with repeated controls
+
+  Skip to main contentKeyboard users see this first after pressing Tab
 
 ### When NOT to use it
 
@@ -46,7 +49,11 @@ skip-link is a keyboard shortcut available when entering a page. [Anchor](/en/an
 
   Skip to main contentKeyboard users see this first after pressing Tab
 - Linking to a missing or unclear target
+
+  Skip to main contentKeyboard users see this first after pressing Tab
 - Using it to hide essential navigation
+
+  Skip to main contentKeyboard users see this first after pressing Tab
 
 Anatomy
 

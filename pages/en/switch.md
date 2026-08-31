@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/switch"
 title: "Switch"
 language: en
 category: "switch"
-fetched_at: 2026-07-27T10:04:45+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:21+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←CheckboxSlider→
@@ -19,6 +18,8 @@ You might say
 Make this work like a phone setting: flip it on, then flip it off again.
 
 **Turn a setting on or off immediately**·A switch shows whether a feature is currently on or off, such as dark mode or autosave. The change should take effect and show feedback right away. If several settings are saved together at the end, use [Checkbox](/en/checkbox) controls with a save button.
+
+*Toggle*
 
 Message notification
 Dark mode

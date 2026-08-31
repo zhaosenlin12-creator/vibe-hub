@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/skip-link"
 title: "跳过导航链接 SkipLink"
 language: zh
 category: "skip-link"
-fetched_at: 2026-07-27T10:03:58+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:17+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←回到顶部搜索→
@@ -32,7 +31,7 @@ fetched_at: 2026-07-27T10:03:58+00:00
 
 跳过导航链接SkipLink**≠**[锚点 **Anchor**](/anchor)
 
-skip-link 是键盘用户进入页面后的快捷通道；[锚点 **Anchor**](/anchor) 是所有用户都能使用的页内章节目录。
+[跳过导航链接 **SkipLink**](/skip-link) 是键盘用户进入页面后的快捷通道；[锚点 **Anchor**](/anchor) 是所有用户都能使用的页内章节目录。
 
 ### 什么时候用
 
@@ -40,7 +39,11 @@ skip-link 是键盘用户进入页面后的快捷通道；[锚点 **Anchor**](/a
 
   跳到主要内容
 - **文档和后台**：长导航会增加键盘操作成本
+
+  跳到主要内容键盘用户按 Tab 后先看到它
 - **存在重复导航的独立页面**：跳转目标应是唯一的主内容区域
+
+  跳到主要内容键盘用户按 Tab 后先看到它
 
 ### 什么时候不用
 
@@ -48,7 +51,11 @@ skip-link 是键盘用户进入页面后的快捷通道；[锚点 **Anchor**](/a
 
   跳到主要内容键盘用户按 Tab 后先看到它
 - 跳转后未将焦点移到主内容
+
+  跳到主要内容键盘用户按 Tab 后先看到它
 - 用跳过链接代替页内目录或章节导航
+
+  跳到主要内容键盘用户按 Tab 后先看到它
 
 组成结构 · Anatomy
 

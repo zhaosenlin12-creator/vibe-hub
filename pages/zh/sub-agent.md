@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/sub-agent"
 title: "Sub-agent"
 language: zh
 category: "sub-agent"
-fetched_at: 2026-07-27T10:04:28+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:59+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←Skill工具调用→
+←人在回路工具调用→
 
 # Sub-agent
 
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:28+00:00
 
 大任务能不能拆给几个帮手同时干，最后汇总给我？
 
-**Sub-agent 是主 Agent 临时请来专门处理一部分工作的另一个 Agent，常见于并行研究、测试和审查。**·例如上线前，主 Agent 可以让一个 Sub-agent 检查页面文字，另一个检查手机布局，再汇总两边结果。它不会自动知道全部背景，任务范围、可用权限和返回内容要由主 Agent 说明。
+**主 AI 临时安排来处理特定子任务的另一个 AI**·例如上线前，主 AI 可以让一个帮手检查页面文字，另一个检查手机布局，再汇总两边结果。它不会自动知道全部背景，任务范围、可用权限和需要交回什么，都要提前说明。
 
 先知道
 

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-commerce"
 title: "DTC 品牌电商 DTC E-commerce"
 language: zh
 category: "style-commerce"
-fetched_at: 2026-07-27T10:04:35+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:06+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←B2B 企业官网深色界面→
@@ -54,7 +53,13 @@ A cushion of ceramides and oat lipids for skin that wants less noise.
 
   评价信息字段**评分来源**样本量 · 时间 · 平台
 - **需要解释材质、工艺或使用方法**：内容能降低选择成本
+
+  商品信息字段**产品名称***价格字段*
+
+  Add
 - **复购和组合购买重要**：推荐、套装和会员信息能自然融入路径
+
+  评价信息字段**评分来源**样本量 · 时间 · 平台
 
 ### 什么时候不用
 
@@ -62,8 +67,14 @@ A cushion of ceramides and oat lipids for skin that wants less noise.
 
   **SALE SALE SALE**Five popups before the product appears
 - **图片突出但缺少关键信息**：价格、规格和配送说明不易获取
+
+  **SALE SALE SALE**Five popups before the product appears
 - **商品只使用泛化促销词**：缺少差异信息，难以帮助用户选择
+
+  **SALE SALE SALE**Five popups before the product appears
 - **移动端购买入口距离决策信息过远**：长内容中仍应让关键行动容易返回
+
+  **SALE SALE SALE**Five popups before the product appears
 
 组成结构 · Anatomy
 

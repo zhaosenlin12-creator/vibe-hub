@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/chat-ui"
 title: "Chat UI"
 language: en
 category: "chat-ui"
-fetched_at: 2026-07-27T10:05:25+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:55+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←VideoFilter→

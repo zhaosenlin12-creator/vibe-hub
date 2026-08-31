@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/navbar"
 title: "Navbar"
 language: en
 category: "navbar"
-fetched_at: 2026-07-27T10:05:09+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:41+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←HeaderFooter→
+←LogoFooter→
 
 # Navbar
 
@@ -34,7 +33,7 @@ Start for free
 
 Navbar**≠**[Header](/en/header)
 
-header is the complete top page area and can include brand, search, and sign-in. navbar is the portion dedicated to primary navigation.
+[Header](/en/header) is the complete top page area and can include brand, search, and sign-in. [Navbar](/en/navbar) is the portion dedicated to primary navigation.
 
 ### When to use it
 

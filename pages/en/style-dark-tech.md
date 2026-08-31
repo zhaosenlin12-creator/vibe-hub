@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-dark-tech"
 title: "Dark UI"
 language: en
 category: "style-dark-tech"
-fetched_at: 2026-07-27T10:05:57+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:28+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←DTC E-commercePlayful Illustration→
@@ -56,7 +55,11 @@ Design Principles
 
   > deploy intelligence**Execution-status field**
 - **Interfaces that support sustained focus**, using layered grays to reduce irrelevant visual stimulation
+
+  > deploy intelligence**Execution-status field**
 - **Brands expressing precision or immersion**, where a dark base gives limited color and content more force
+
+  AGENT STATUS **Service-status field**Link-monitoring source
 
 ### When NOT to use it
 
@@ -64,8 +67,14 @@ Design Principles
 
   **NEON EVERYTHING**Glow, grids and particles bury the product
 - **Use random code as product proof**; technical visitors will recognize the emptiness quickly
+
+  **NEON EVERYTHING**Glow, grids and particles bury the product
 - **Set body text in thin, low-contrast gray**; dark design still needs comfortable reading
+
+  **NEON EVERYTHING**Glow, grids and particles bury the product
 - **Apply cyberpunk noise to a serious tool**; glitch and clutter can undermine reliability
+
+  **NEON EVERYTHING**Glow, grids and particles bury the product
 
 Anatomy
 

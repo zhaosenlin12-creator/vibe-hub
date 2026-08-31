@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/shadcn-ui"
 title: "shadcn/ui"
 language: zh
 category: "shadcn-ui"
-fetched_at: 2026-07-27T10:04:27+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:57+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←Tailwind CSSTailwind CSS→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:27+00:00
 
 有没有一套好看的现成组件，代码直接复制进项目就能改？
 
-**shadcn/ui 是一套可复制进 React 项目并直接修改的界面组件代码，常见于按钮、表单和弹窗。**·例如添加 Button 后，项目里会多出一个按钮组件文件；你改这份文件，网站里的按钮也会跟着变。它不是在线组件服务，后续维护要由项目自己负责。
+**shadcn/ui 是一套可复制到项目里、由项目自己维护的按钮、表单和弹窗代码。**·例如加入按钮后，项目里会多出一份按钮代码；修改这份代码，网站里的对应按钮也会改变。它不是在线组件服务，后续更新和修复都由项目自己负责。
 
 先知道
 

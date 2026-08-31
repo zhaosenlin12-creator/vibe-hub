@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/style-wabisabi"
 title: "Wabi-sabi"
 language: en
 category: "style-wabisabi"
-fetched_at: 2026-07-27T10:06:01+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:29+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←Terminal AestheticMinimalism→
+←Terminal AestheticBauhaus→
 
 # Wabi-sabi
 

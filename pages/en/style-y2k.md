@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-y2k"
 title: "Y2K"
 language: en
 category: "style-y2k"
-fetched_at: 2026-07-27T10:05:58+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:28+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Organic DesignMemphis→

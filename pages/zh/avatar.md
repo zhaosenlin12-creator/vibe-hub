@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/avatar"
 title: "头像 Avatar"
 language: zh
 category: "avatar"
-fetched_at: 2026-07-27T10:03:52+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:09+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←徽标描述列表→

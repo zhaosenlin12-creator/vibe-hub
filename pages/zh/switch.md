@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/switch"
 title: "开关 Switch"
 language: zh
 category: "switch"
-fetched_at: 2026-07-27T10:03:46+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:05+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←复选框滑块→
@@ -19,6 +18,8 @@ fetched_at: 2026-07-27T10:03:46+00:00
 像手机设置里那样，这个功能一拨就开、再拨就关。
 
 **开关是表示并立即切换一项功能开启或关闭状态的表单控件**·深色模式或自动保存适合用开关，并应在切换后反馈成功或失败。若多个设置需要统一保存，应改用 [复选框 **Checkbox**](/checkbox) 配合按钮。
+
+也常被叫作*Toggle**拨动开关**切换开关*
 
 消息通知
 深色模式

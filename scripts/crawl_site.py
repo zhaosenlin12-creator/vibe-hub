@@ -11,10 +11,20 @@ fails or returns too-little content, Firecrawl is used as a fallback when
 its credentials are configured.
 """
 from __future__ import annotations
-import argparse, csv, os, re, sys, time, urllib.parse, urllib.request, urllib.robotparser, xml.etree.ElementTree as ET
+
+import argparse
+import csv
+import os
+import re
+import time
+import urllib.parse
+import urllib.request
+import urllib.robotparser
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
+
 from bs4 import BeautifulSoup
 from markdownify import markdownify
 from scrapling.fetchers import Fetcher
@@ -210,7 +220,11 @@ def main():
         f"- Failed pages: {len(fails)}\n\n"
         f"Open `index.csv` for filtering, or search `pages/` with Obsidian or ripgrep.\n"
     )
-    (args.output / "README.md").write_text(readme, encoding="utf-8")
+    readme_path = args.output / "README.md"
+    if not readme_path.exists():
+        readme_path.write_text(readme, encoding="utf-8")
+    else:
+        (args.output / "crawl-report.md").write_text(readme, encoding="utf-8")
     return 1 if fails else 0
 
 

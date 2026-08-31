@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/streaming-response"
 title: "流式响应 Streaming Response"
 language: zh
 category: "streaming-response"
-fetched_at: 2026-07-27T10:04:30+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:00+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←结构化输出无状态请求→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:30+00:00
 
 别让我干等，像打字机一样一个字一个字往外蹦。
 
-**流式响应是服务器把生成结果分成连续片段发送、界面逐段显示的传输方式**·例如，聊天回答会像打字一样逐段出现。首段更早可见不代表整份回答更早完成，总时长仍受后续生成和传输影响。
+**流式响应是 AI 一边生成内容，界面一边逐段显示内容的方式。**·例如，聊天回答会像打字一样逐段出现。首段更早可见不代表整份回答更早完成，总时长仍受后续生成和传输影响。
 
 先知道
 

@@ -11,11 +11,15 @@ Improvements over v2:
             -> webpack chunks -> catalog JSON
 """
 from __future__ import annotations
-import argparse, re, urllib.parse
+
+import argparse
+import re
+import urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from scrapling.fetchers import Fetcher
+
 from bs4 import BeautifulSoup
+from scrapling.fetchers import Fetcher
 
 UA = "SenlinSiteMirror/3.0"
 
@@ -197,7 +201,8 @@ def main():
     p.add_argument("--max-pages", type=int, default=0)
     p.add_argument("--workers", type=int, default=6)
     args = p.parse_args()
-    import urllib.request, xml.etree.ElementTree as ET
+    import urllib.request
+    import xml.etree.ElementTree as ET
     sitemap = args.sitemap or args.site.rstrip("/") + "/sitemap.xml"
     print(f"[INFO] fetching sitemap {sitemap}")
     sm = ET.fromstring(urllib.request.urlopen(sitemap, timeout=30).read().decode("utf-8"))
@@ -213,7 +218,7 @@ def main():
 
     # Phase 1: pages
     page_failures = []
-    print(f"[INFO] Phase 1: pages")
+    print("[INFO] Phase 1: pages")
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futs = {pool.submit(save_page, u, args.output): u for u in page_urls}
         for i, f in enumerate(as_completed(futs), 1):
@@ -242,7 +247,7 @@ def main():
             for u in collect_assets_from_css(css_text, args.site, css_url):
                 if urllib.parse.urlparse(u).netloc == host:
                     css_assets.add(u)
-        except Exception:
+        except Exception:  # noqa: BLE001,S110  best-effort: one bad CSS file should not abort the whole scan
             pass
 
     # Phase 4: download CSS-referenced assets
@@ -250,7 +255,7 @@ def main():
     asset_failures.extend(run_phase("css-assets", css_assets, save_asset, args, log_every=20))
 
     # Phase 5: favicon
-    print(f"[INFO] Phase 5: favicon")
+    print("[INFO] Phase 5: favicon")
     saved = False
     for candidate in ("icon.png", "icon.svg", "icon.jpg"):
         src = args.output / candidate
@@ -267,7 +272,7 @@ def main():
                     (args.output / "favicon.ico").write_text(body, encoding="utf-8")
                 else:
                     (args.output / "favicon.ico").write_bytes(body)
-                print(f"  saved /favicon.ico")
+                print("  saved /favicon.ico")
         except Exception as exc:  # noqa: BLE001
             print(f"  [WARN] favicon: {exc}")
 
@@ -281,7 +286,7 @@ def main():
         for rel in js_chunks + css_chunks:
             extra_urls.append(args.site.rstrip("/") + "/" + rel)
     else:
-        print(f"[INFO] Phase 6: no webpack runtime found, skipping")
+        print("[INFO] Phase 6: no webpack runtime found, skipping")
     asset_failures.extend(run_phase("webpack-chunks", extra_urls, save_asset, args, log_every=10))
 
     # Phase 7: catalog JSON for each sitemap slug
@@ -310,7 +315,7 @@ def main():
         m = re.search(r'"scriptSrc":"([^"]+/script\.js)"', text)
         if m:
             analytics_urls.append(args.site.rstrip("/") + "/" + m.group(1))
-            print(f"[INFO] Phase 9: Vercel Analytics script detected")
+            print("[INFO] Phase 9: Vercel Analytics script detected")
     asset_failures.extend(run_phase("analytics", analytics_urls, save_asset, args, log_every=5))
     print(f"[DONE] pages ok={len(page_urls) - len(page_failures)}; "
           f"page failures={len(page_failures)}; "

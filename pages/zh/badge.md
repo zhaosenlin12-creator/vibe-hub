@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/badge"
 title: "徽标 Badge"
 language: zh
 category: "badge"
-fetched_at: 2026-07-27T10:03:51+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:09+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←标签头像→

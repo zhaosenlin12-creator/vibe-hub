@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/file"
 title: "File"
 language: en
 category: "file"
-fetched_at: 2026-07-27T10:04:55+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:31+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←ImageIcon→
@@ -26,7 +25,7 @@ For uploaded attachments, show the filename and size and let people remove them.
 
 File**≠**[Upload](/en/upload)
 
-file displays a file that exists or is being processed. [Upload](/en/upload) covers the full flow of choosing, transferring, and processing a file.
+[File](/en/file) displays a file that exists or is being processed. [Upload](/en/upload) covers the full flow of choosing, transferring, and processing a file.
 
 ### When to use it
 
@@ -34,7 +33,11 @@ file displays a file that exists or is being processed. [Upload](/en/upload) cov
 
   📄Project Plan.pdfPDF
 - Project-file browsing
+
+  📄Project Plan.pdfPDF
 - Chat attachments
+
+  📄Project Plan.pdfPDF
 
 ### When NOT to use it
 
@@ -42,7 +45,11 @@ file displays a file that exists or is being processed. [Upload](/en/upload) cov
 
   📄Project Plan.pdfPDF
 - An icon with no readable filename
+
+  📄Project Plan.pdfPDF
 - A hidden status or delete action
+
+  📄Project Plan.pdfPDF
 
 Anatomy
 

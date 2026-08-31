@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/structured-output"
 title: "Structured Output"
 language: en
 category: "structured-output"
-fetched_at: 2026-07-27T10:05:50+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:22+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Stateless RequestStreaming Response→

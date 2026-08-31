@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-playful"
 title: "Playful Illustration"
 language: en
 category: "style-playful"
-fetched_at: 2026-07-27T10:05:57+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:28+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Dark UIOrganic Design→
@@ -65,7 +64,15 @@ Design Principles
 
   ✦**Friendly, not childish**Clear action first
 - **Products with a mascot or illustration system** that can support onboarding, empty states, and feedback
+
+  ✦**Friendly, not childish**Clear action first
 - **Tasks that commonly create anxiety**, where gentle language and positive response can reduce pressure
+
+  ◡
+
+  TODAY**Three tiny wins!**
+
+  *+3*
 
 ### When NOT to use it
 
@@ -73,8 +80,14 @@ Design Principles
 
   **BOUNCE! POP! WOW!**Every element shouts at the same volume
 - **Confuse childish treatment with friendliness**; adults enjoy lightness without being spoken down to
+
+  **BOUNCE! POP! WOW!**Every element shouts at the same volume
 - **Use bright text with weak contrast**; vivid surfaces still need a stable reading layer
+
+  **BOUNCE! POP! WOW!**Every element shouts at the same volume
 - **Answer serious outcomes only with emoji**; payment, access, and errors still require precise explanation
+
+  **BOUNCE! POP! WOW!**Every element shouts at the same volume
 
 Anatomy
 

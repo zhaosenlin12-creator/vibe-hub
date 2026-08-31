@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/tree-select"
 title: "树选择 TreeSelect"
 language: zh
 category: "tree-select"
-fetched_at: 2026-07-27T10:03:48+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:07+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←级联选择器日期选择器→

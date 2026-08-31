@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/footer"
 title: "页脚 Footer"
 language: zh
 category: "footer"
-fetched_at: 2026-07-27T10:04:04+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:21+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←顶部导航栏FAQ→
@@ -43,7 +42,7 @@ fetched_at: 2026-07-27T10:04:04+00:00
 - 外部 [链接 **Link**](/link) 应有可理解的名称；是否加外链图标取决于产品规范
 
   部署遇到问题？去看官方文档 ↗，回来接着操作。
-- 当阅读结尾仍有明确下一步时，可在页脚上方再次提供 cta
+- 当阅读结尾仍有明确下一步时，可在页脚上方再次提供 [CTA](/cta)
 
   开始使用
 

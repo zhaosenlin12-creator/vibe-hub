@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/tabs"
 title: "Tabs"
 language: en
 category: "tabs"
-fetched_at: 2026-07-27T10:04:52+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:28+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←StatisticSegmented→

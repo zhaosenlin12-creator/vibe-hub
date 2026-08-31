@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/multimodal"
 title: "多模态 Multimodal AI"
 language: zh
 category: "multimodal"
-fetched_at: 2026-07-27T10:04:29+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:59+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←AI 应用基础AI 幻觉→

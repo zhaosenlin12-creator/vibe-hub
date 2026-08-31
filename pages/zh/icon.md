@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/icon"
 title: "图标 Icon"
 language: zh
 category: "icon"
-fetched_at: 2026-07-27T10:03:54+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:13+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←文件项引用→
@@ -28,11 +27,11 @@ fetched_at: 2026-07-27T10:03:54+00:00
 
 图标Icon**≠**[图片 **Image**](/image)
 
-icon 是小而可复用的功能或概念符号；[图片 **Image**](/image) 用来展示照片、插画或内容本身。
+[图标 **Icon**](/icon) 是小而可复用的功能或概念符号；[图片 **Image**](/image) 用来展示照片、插画或内容本身。
 
 图标Icon**≠**[按钮 **Button**](/button)
 
-icon 只负责表达含义；把图标放进 [按钮 **Button**](/button) 并让它执行动作，才组成图标按钮。
+[图标 **Icon**](/icon) 只负责表达含义；把图标放进 [按钮 **Button**](/button) 并让它执行动作，才组成图标按钮。
 
 ### 什么时候用
 

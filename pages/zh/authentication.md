@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/authentication"
 title: "身份认证 Authentication"
 language: zh
 category: "authentication"
-fetched_at: 2026-07-27T10:04:23+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:51+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←权限控制权限控制→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:23+00:00
 
 怎么证明“你是你”？我要加登录功能。
 
-**身份认证是验证用户所声明身份的机制**·用户用密码、验证码或第三方身份结果证明身份；验证通过后，应用通常另用 Cookie 携带 session ID，或让客户端携带 Token 延续登录状态。密码不能明文保存；登录后仍要由authorization判断用户能做什么。
+**确认当前用户身份的检查过程**·用户可以用密码、验证码或第三方登录证明身份；成功后，网站会保存一份登录凭证，让用户不必每个页面重新登录。密码不能直接保存为可读文字；确认身份后还要继续判断这个用户能做什么。
 
 先知道
 

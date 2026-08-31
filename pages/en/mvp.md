@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/mvp"
 title: "MVP"
 language: en
 category: "mvp"
-fetched_at: 2026-07-27T10:05:43+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:14+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←PRDUser Flow→
+←PRDProduct Backlog→
 
 # MVP
 

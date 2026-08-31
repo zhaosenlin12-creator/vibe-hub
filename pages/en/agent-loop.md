@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/agent-loop"
 title: "Agent Loop"
 language: en
 category: "agent-loop"
-fetched_at: 2026-07-27T10:05:51+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:23+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←ReActAI Agent→
@@ -16,9 +15,9 @@ Copy as MarkdownCopied
 
 You might say
 
-The AI stops halfway through. Can it keep working on its own and only ask me when it gets stuck?
+After a check fails, should the AI continue editing, stop to ask me, or end the task?
 
-**The runtime mechanism that repeatedly calls a model and tools, then decides whether to continue, pause, or stop**·While fixing a page button, a product feeds each read, edit, and check result back to the model and stops after a passing check, a limit, or a request for confirmation. It does not treat “done” in model text as proof.
+**A runtime mechanism that repeatedly calls AI and tools, then uses check results to continue, pause, or stop**·While fixing horizontal overflow in mobile navigation, the first failed check can start another round. A second identical failure or a change to shared styles pauses for confirmation. The task ends only after the build and 390px page check both pass.
 
 Know first
 

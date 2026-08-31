@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/faq"
 title: "FAQ"
 language: zh
 category: "faq"
-fetched_at: 2026-07-27T10:04:04+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:22+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←页脚定价区→
@@ -55,7 +54,7 @@ fetched_at: 2026-07-27T10:04:04+00:00
 - 答案**第一句给结论**，细节往后放
 
   如何取消订阅？先给结论，再说明入口、生效时间和费用处理。
-- 答案末尾放下一步 [链接 **Link**](/link)：指向文档或 cta
+- 答案末尾放下一步 [链接 **Link**](/link)：指向文档或 [CTA](/cta)
 
   查看详情 →
 

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/border-radius"
 title: "圆角 BorderRadius"
 language: zh
 category: "border-radius"
-fetched_at: 2026-07-27T10:03:58+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:18+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←分割线阴影→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:03:58+00:00
 
 把卡片的尖角磨圆一点，看着柔和些。
 
-**圆角是通过 border-radius 把元素直角改为圆弧的 CSS 样式**·卡片、按钮和头像常用 border-radius 控制四个角的弧度；正方形设为 50% 可得到圆形，长条设为很大的值可得到胶囊形。项目里应建立少量可复用的圆角档位，避免任意混用数值；圆角会影响观感，但“越圆越亲和”只是设计经验。
+**将元素直角改为圆弧的 CSS 样式**·卡片、按钮和头像常用 border-radius 控制四个角的弧度；正方形设为 50% 可得到圆形，长条设为很大的值可得到胶囊形。项目里应建立少量可复用的圆角档位，避免任意混用数值；圆角会影响观感，但“越圆越亲和”只是设计经验。
 
 ### 什么时候用
 

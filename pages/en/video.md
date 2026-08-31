@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/video"
 title: "Video"
 language: en
 category: "video"
-fetched_at: 2026-07-27T10:04:56+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:32+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←QuoteChat UI→
@@ -26,7 +25,7 @@ Set up a project in two minutes02:18 · English captions
 
 Video**≠**[Image](/en/image)
 
-video has time-based content, playback controls, and often sound. [Image](/en/image) shows a single static frame.
+[Video](/en/video) has time-based content, playback controls, and often sound. [Image](/en/image) shows a single static frame.
 
 ### When to use it
 

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/quote"
 title: "Quote"
 language: en
 category: "quote"
-fetched_at: 2026-07-27T10:04:55+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:31+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←IconVideo→
@@ -24,7 +23,7 @@ Pull out this person's exact words and make it stand out, with their name attach
 
 Quote**≠**[Typography](/en/typography)
 
-quote is sourced or deliberately highlighted original wording. [Typography](/en/typography) is the overall system of text hierarchy and style.
+[Quote](/en/quote) is sourced or deliberately highlighted original wording. [Typography](/en/typography) is the overall system of text hierarchy and style.
 
 ### When to use it
 
@@ -32,7 +31,11 @@ quote is sourced or deliberately highlighted original wording. [Typography](/en/
 
   Help people understand first, then take action.
 - Authorized customer feedback
+
+  Help people understand first, then take action.
 - A sourced principle excerpt
+
+  Help people understand first, then take action.
 
 ### When NOT to use it
 
@@ -40,7 +43,11 @@ quote is sourced or deliberately highlighted original wording. [Typography](/en/
 
   Help people understand first, then take action.
 - Someone else’s view with no source or context
+
+  Help people understand first, then take action.
 - A fictional person, publication, or review
+
+  Help people understand first, then take action.
 
 Anatomy
 

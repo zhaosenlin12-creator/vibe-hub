@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/spinner"
 title: "旋转加载指示器 Spinner"
 language: zh
 category: "spinner"
-fetched_at: 2026-07-27T10:03:57+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:16+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←结果页警告提示→
@@ -28,11 +27,11 @@ fetched_at: 2026-07-27T10:03:57+00:00
 
 旋转加载指示器Spinner**≠**[进度条 **Progress**](/progress)
 
-spinner 只说明系统仍在处理，不会显示完成了多少；[进度条 **Progress**](/progress) 用一条轨道展示任务的整体进展，能计算时还会显示比例。
+[旋转加载指示器 **Spinner**](/spinner) 只说明系统仍在处理，不会显示完成了多少；[进度条 **Progress**](/progress) 用一条轨道展示任务的整体进展，能计算时还会显示比例。
 
 旋转加载指示器Spinner**≠**[骨架屏 **Skeleton**](/skeleton)
 
-spinner 适合短暂、局部的等待；[骨架屏 **Skeleton**](/skeleton) 会用内容轮廓提前占好整块页面的位置。
+[旋转加载指示器 **Spinner**](/spinner) 适合短暂、局部的等待；[骨架屏 **Skeleton**](/skeleton) 会用内容轮廓提前占好整块页面的位置。
 
 ### 什么时候用
 
@@ -40,7 +39,11 @@ spinner 适合短暂、局部的等待；[骨架屏 **Skeleton**](/skeleton) 会
 
   正在保存设置…
 - **局部内容刷新**：不打断用户浏览页面
+
+  正在保存设置…
 - **无法计算总量的处理**：同时说明当前任务
+
+  正在保存设置…
 
 ### 什么时候不用
 
@@ -48,7 +51,11 @@ spinner 适合短暂、局部的等待；[骨架屏 **Skeleton**](/skeleton) 会
 
   正在保存设置…
 - 整页内容轮廓可预测：使用 [骨架屏 **Skeleton**](/skeleton)
+
+  正在保存设置…
 - 长时间等待却没有取消、失败或重试入口
+
+  正在保存设置…
 
 组成结构 · Anatomy
 

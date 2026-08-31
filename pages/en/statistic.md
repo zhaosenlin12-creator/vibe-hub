@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/statistic"
 title: "Statistic"
 language: en
 category: "statistic"
-fetched_at: 2026-07-27T10:04:51+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:28+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←DescriptionsTabs→

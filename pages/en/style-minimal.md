@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/style-minimal"
 title: "Minimalism"
 language: en
 category: "style-minimal"
-fetched_at: 2026-07-27T10:05:52+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:24+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←Wabi-sabiApple HIG→
+←Art DecoApple HIG→
 
 # Minimalism
 

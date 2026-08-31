@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/color-picker"
 title: "颜色选择器 ColorPicker"
 language: zh
 category: "color-picker"
-fetched_at: 2026-07-27T10:03:49+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:08+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←表单表单标签→
@@ -28,7 +27,7 @@ HEX   #7257D8
 
 颜色选择器ColorPicker**≠**[选择器 **Select**](/select)
 
-color-picker 会同时显示颜色预览和精确色值；[选择器 **Select**](/select) 只从固定的文字选项中选择一个值。
+[颜色选择器 **ColorPicker**](/color-picker) 会同时显示颜色预览和精确色值；[选择器 **Select**](/select) 只从固定的文字选项中选择一个值。
 
 ### 什么时候用
 
@@ -36,7 +35,11 @@ color-picker 会同时显示颜色预览和精确色值；[选择器 **Select**]
 
   品牌色
 - **画板和标注工具**：直接预览笔刷、填充或描边
+
+  品牌色
 - **图表系列颜色**：给每组数据一个可辨认的色彩
+
+  品牌色
 
 ### 什么时候不用
 
@@ -44,7 +47,11 @@ color-picker 会同时显示颜色预览和精确色值；[选择器 **Select**]
 
   品牌色
 - 只用颜色表达信息：同时提供文字或图标
+
+  品牌色
 - 未说明对比度要求，导致浅色文字难以阅读
+
+  品牌色
 
 组成结构 · Anatomy
 

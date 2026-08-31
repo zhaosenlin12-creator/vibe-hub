@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/responsive-design"
 title: "响应式设计 Responsive Design"
 language: zh
 category: "responsive-design"
-fetched_at: 2026-07-27T10:04:13+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:35+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←居中窄栏布局顶部导航布局→
+←分屏布局顶部导航布局→
 
 # 响应式设计Responsive Design
 
@@ -24,7 +23,7 @@ fetched_at: 2026-07-27T10:04:13+00:00
 
 [弹性布局 **Flex**](/flex)[网格布局 **Grid**](/grid)
 
-也常被叫作*响应式网页设计**自适应设计**Responsive Web Design*
+也常被叫作*响应式网页设计**自适应设计**Responsive Web Design**断点**Breakpoint**像素断点*
 
 延伸阅读 · 权威出处
 

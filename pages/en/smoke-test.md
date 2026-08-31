@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/smoke-test"
 title: "Smoke Test"
 language: en
 category: "smoke-test"
-fetched_at: 2026-07-27T10:05:31+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:03+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←End-to-End TestRegression Test→

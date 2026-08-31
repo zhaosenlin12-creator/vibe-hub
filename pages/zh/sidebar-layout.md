@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/sidebar-layout"
 title: "左侧栏布局 Sidebar"
 language: zh
 category: "sidebar-layout"
-fetched_at: 2026-07-27T10:04:09+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:27+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←顶部导航布局单页滚动布局→

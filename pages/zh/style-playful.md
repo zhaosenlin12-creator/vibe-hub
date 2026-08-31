@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-playful"
 title: "趣味插画 Playful Illustration"
 language: zh
 category: "style-playful"
-fetched_at: 2026-07-27T10:04:35+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:06+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←深色界面有机设计→
@@ -65,7 +64,15 @@ IT REAL
 
   ✦**Friendly, not childish**Clear action first
 - **产品拥有吉祥物或插画体系**：角色可以贯穿空状态、反馈和引导
+
+  ✦**Friendly, not childish**Clear action first
 - **任务容易让人焦虑**：温和语言和积极反馈能减轻压力
+
+  ◡
+
+  TODAY**Three tiny wins!**
+
+  *+3*
 
 ### 什么时候不用
 
@@ -73,8 +80,14 @@ IT REAL
 
   **BOUNCE! POP! WOW!**Every element shouts at the same volume
 - **将儿童化等同于友好**：面向成年人的产品也应保持内容与语气的尊重
+
+  **BOUNCE! POP! WOW!**Every element shouts at the same volume
 - **亮色文字缺少对比**：鲜艳背景上仍需要稳定可读的文字层
+
+  **BOUNCE! POP! WOW!**Every element shouts at the same volume
 - **严肃结果只用表情回应**：支付、权限和错误仍要准确说明
+
+  **BOUNCE! POP! WOW!**Every element shouts at the same volume
 
 组成结构 · Anatomy
 

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/url"
 title: "URL"
 language: zh
 category: "url"
-fetched_at: 2026-07-27T10:04:10+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:29+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←DNSHTTP→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:10+00:00
 
 地址栏里那一长串是什么？我想让每个页面都有自己固定的地址。
 
-**浏览器地址栏和链接里，用来找到具体页面或文件的地址**·例如，https://vibe-hub.org/api 指向 VibeHub 的 API 词条页；站内的相对 URL 可以只写 /api，它会从当前网站继续定位。URL 还可以带筛选条件或页内位置，分享前要检查其中是否含有 Token、密码或个人信息。
+**URL 是浏览器用来打开某个页面、文件或位置的完整地址。**·例如 https://vibe-hub.org/api 会打开 VibeHub 的一个页面；站内的相对 URL 也可以只写 /api，让浏览器从当前网站继续寻找。地址还可能带筛选条件或私密凭证，分享前要检查其中有没有密码或个人信息。
 
 先知道
 
@@ -66,9 +65,9 @@ https://vibeui.dev/components/button?tab=demo#anatomy
 
 https://vibeui.dev/components/button?tab=demo#anatomy
 
-1协议Protocolhttps://，送信方式；现在是 https 的天下
+1协议Protocolhttps://，送信方式；现在是 [HTTPS](/https) 的天下
 
-2域名Domain寄到哪个小区，见 domain；靠 dns 翻译成 IP
+2域名Domain寄到哪个小区，见 [域名 **Domain**](/domain)；靠 [DNS](/dns) 翻译成 IP
 
 3路径Path小区里哪栋哪室：/components/button 就是某个页面
 

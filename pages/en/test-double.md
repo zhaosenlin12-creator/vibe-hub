@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/test-double"
 title: "Test Double"
 language: en
 category: "test-double"
-fetched_at: 2026-07-27T10:05:33+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:05+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←Test CoverageTest Data and Fixture→

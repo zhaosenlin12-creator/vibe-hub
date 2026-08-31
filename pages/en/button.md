@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/button"
 title: "Button"
 language: en
 category: "button"
-fetched_at: 2026-07-27T10:04:41+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:18+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←LinkLink→

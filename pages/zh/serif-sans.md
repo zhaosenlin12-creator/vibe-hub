@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/serif-sans"
 title: "衬线与非衬线 Serif & Sans"
 language: zh
 category: "serif-sans"
-fetched_at: 2026-07-27T10:04:05+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:22+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←排版文本截断→

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/authorization"
 title: "Authorization"
 language: en
 category: "authorization"
-fetched_at: 2026-07-27T10:05:42+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:12+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←AuthenticationAuthentication→

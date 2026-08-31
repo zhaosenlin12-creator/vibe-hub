@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/easing"
 title: "Easing"
 language: en
 category: "easing"
-fetched_at: 2026-07-27T10:05:14+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:44+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←AnimationSpring→
@@ -23,6 +22,8 @@ This animation feels choppy. Can it speed up and slow down more naturally?
 Know first
 
 [Transition](/en/transition)
+
+*Easing Curve*
 
 ease-out entryease-in exitlinear machinery
 

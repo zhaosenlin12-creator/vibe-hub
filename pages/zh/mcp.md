@@ -4,21 +4,20 @@ source_url: "https://vibe-hub.org/mcp"
 title: "MCP Model Context Protocol"
 language: zh
 category: "mcp"
-fetched_at: 2026-07-27T10:04:27+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:14+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←AI AgentSkill→
+←插件Skill→
 
 # MCPModel Context Protocol
 
 你可能会说
 
-AI 想读我的日历和文件，总得有个统一的接法吧？
+能不能让 AI 接上工单系统，帮我查 #1024 是谁负责的？
 
-**MCP 是让 AI 应用连接日历、文件、数据库等外部工具和资料的一套通用协议。**·例如接入日历 MCP 服务器后，Agent 可以发现“查询日程”工具并提出查询请求；服务器返回真实日程，应用再显示结果。MCP 只规定连接和通信方式，不会自动授予日历权限。
+**AI 应用用于发现和调用外部工具、数据源与提示词的标准化连接协议**·例如用户问“工单 #1024 谁负责”，应用通过 MCP 找到工单服务公开的 get\_ticket 工具并发出查询，工单系统检查当前账号的只读权限后返回“小林”。MCP 统一连接方式，但不代替真实系统或授权。
 
 先知道
 

@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/git"
 title: "Git"
 language: zh
 category: "git"
-fetched_at: 2026-07-27T10:04:14+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:39+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←差异对比提交→
@@ -18,7 +17,7 @@ fetched_at: 2026-07-27T10:04:14+00:00
 
 AI 把我的代码改崩了，我想回到上一个能用的版本。
 
-**Git 是在本地记录文件版本历史、比较改动并协作同步的版本控制工具**·例如，完成并检查首页导航后，可以用commit把相关改动保存成一个本地版本，以后查看或恢复；只有push后 GitHub 才有副本。未 Commit 的改动不会自动进入历史。
+**Git 是在本地记录文件版本历史、比较改动并协作同步的版本控制工具**·例如，完成并检查首页导航后，可以用[提交 **Commit**](/commit)把相关改动保存成一个本地版本，以后查看或恢复；只有[推送 **Push**](/push)后 GitHub 才有副本。未 Commit 的改动不会自动进入历史。
 
 先知道
 

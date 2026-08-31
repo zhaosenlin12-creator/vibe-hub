@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/style-dark-tech"
 title: "深色界面 Dark UI"
 language: zh
 category: "style-dark-tech"
-fetched_at: 2026-07-27T10:04:35+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:06+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←DTC 品牌电商趣味插画→
@@ -56,7 +55,11 @@ CONFIDENCE**示例值**Human approval required
 
   > deploy intelligence**执行状态字段**
 - **需要长时间聚焦的界面**：通过分层灰度减少无关视觉刺激
+
+  > deploy intelligence**执行状态字段**
 - **品牌强调精确和沉浸感**：深色基底能让少量颜色与内容更有力量
+
+  AGENT STATUS **服务状态字段**链接监控来源
 
 ### 什么时候不用
 
@@ -64,8 +67,14 @@ CONFIDENCE**示例值**Human approval required
 
   **NEON EVERYTHING**Glow, grids and particles bury the product
 - **用无关代码充当产品展示**：无法说明产品的真实能力、状态或工作流
+
+  **NEON EVERYTHING**Glow, grids and particles bury the product
 - **正文使用过细低对比灰**：深色并不意味着可以牺牲可读性
+
+  **NEON EVERYTHING**Glow, grids and particles bury the product
 - **为严肃工具加入过多赛博元素**：噪声和故障效果可能削弱可靠感
+
+  **NEON EVERYTHING**Glow, grids and particles bury the product
 
 组成结构 · Anatomy
 

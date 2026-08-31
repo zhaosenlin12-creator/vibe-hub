@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/component"
 title: "组件 Component"
 language: zh
 category: "component"
-fetched_at: 2026-07-27T10:04:11+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:32+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
-←前端状态→
+←无障碍状态→
 
 # 组件Component
 

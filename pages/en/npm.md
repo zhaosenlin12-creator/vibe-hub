@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/npm"
 title: "npm"
 language: en
 category: "npm"
-fetched_at: 2026-07-27T10:05:28+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:01+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←TerminalBuild→
+←Browser DevToolsBuild→
 
 # npm
 

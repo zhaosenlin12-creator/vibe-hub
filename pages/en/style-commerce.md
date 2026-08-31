@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/en/style-commerce"
 title: "DTC E-commerce"
 language: en
 category: "style-commerce"
-fetched_at: 2026-07-27T10:05:57+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:56:27+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
 ←B2B Corporate SiteDark UI→
@@ -54,7 +53,13 @@ Design Principles
 
   Review-information field**Rating source**Sample size · Date · Platform
 - **Products that benefit from material, process, or usage guidance** to reduce uncertainty
+
+  Product-information field**Product name***Price field*
+
+  Add
 - **Businesses driven by repeat and bundle purchases**, where recommendations and sets belong naturally in the journey
+
+  Review-information field**Rating source**Sample size · Date · Platform
 
 ### When NOT to use it
 
@@ -62,8 +67,14 @@ Design Principles
 
   **SALE SALE SALE**Five popups before the product appears
 - **Use beautiful images without buying facts**, leaving price, options, and delivery hard to find
+
+  **SALE SALE SALE**Five popups before the product appears
 - **Label every item a must-have bestseller**; without difference, the language cannot help anyone choose
+
+  **SALE SALE SALE**Five popups before the product appears
 - **Place the mobile purchase action far away**; it should remain easy to reach through longer content
+
+  **SALE SALE SALE**Five popups before the product appears
 
 Anatomy
 

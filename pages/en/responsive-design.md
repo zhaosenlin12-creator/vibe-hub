@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/responsive-design"
 title: "Responsive Design"
 language: en
 category: "responsive-design"
-fetched_at: 2026-07-27T10:05:25+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:55+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←Centered ColumnTop Nav→
+←Split-screenTop Nav→
 
 # Responsive Design
 
@@ -24,7 +23,7 @@ Know first
 
 [Flex](/en/flex)[Grid](/en/grid)
 
-*Responsive Web Design*
+*Responsive Web Design**Breakpoint*
 
 Further reading
 

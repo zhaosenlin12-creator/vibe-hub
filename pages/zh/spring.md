@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/spring"
 title: "弹性 Spring"
 language: zh
 category: "spring"
-fetched_at: 2026-07-27T10:04:07+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:25+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←缓动渐入渐出→
@@ -18,11 +17,13 @@ fetched_at: 2026-07-27T10:04:07+00:00
 
 弹窗出现时带一点回弹，像弹簧那样轻轻晃一下。
 
-**弹性动画是一种用刚度、阻尼和质量等物理参数计算运动的动效方式**·拖拽卡片松手后的回弹可使用 spring，通过参数控制速度、过冲和停止方式。CSS transition 没有通用原生 spring 类型，通常需要动画库或经过设计的easing近似；它不适合严肃确认、持续阅读或让所有元素同时弹动。
+**弹性动画是一种用刚度、阻尼和质量等物理参数计算运动的动效方式**·拖拽卡片松手后的回弹可使用 spring，通过参数控制速度、过冲和停止方式。CSS transition 没有通用原生 spring 类型，通常需要动画库或经过设计的[缓动 **Easing**](/easing)近似；它不适合严肃确认、持续阅读或让所有元素同时弹动。
 
 先知道
 
 [动画 **Animation**](/animation)[缓动 **Easing**](/easing)
+
+也常被叫作*弹簧动画**回弹动效**Spring Animation*
 
 先越过目标值再回到稳定位置：过冲（overshoot）与回弹
 

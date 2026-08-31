@@ -4,10 +4,9 @@ source_url: "https://vibe-hub.org/acceptance-criteria"
 title: "验收标准 Acceptance Criteria"
 language: zh
 category: "acceptance-criteria"
-fetched_at: 2026-07-27T10:04:16+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:54:41+00:00
 ---
-前端后端产品技术栈AIGit设计风格
-
 复制为 Markdown已复制
 
 ←不稳定测试测试用例→

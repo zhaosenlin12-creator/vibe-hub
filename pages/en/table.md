@@ -4,13 +4,12 @@ source_url: "https://vibe-hub.org/en/table"
 title: "Table"
 language: en
 category: "table"
-fetched_at: 2026-07-27T10:04:49+00:00
+engine: scrapling
+fetched_at: 2026-08-31T06:55:25+00:00
 ---
-FrontendBackendProductTech StackAIGitDesign Styles
-
 Copy as MarkdownCopied
 
-←ChartList→
+←SortList→
 
 # Table
 
