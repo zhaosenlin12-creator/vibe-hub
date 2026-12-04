@@ -6,7 +6,6 @@ import { ArrowLeftIcon, CheckIcon, CloseIcon, CopyIcon } from "../detail/detail-
 import type { FlavorEntry, FlavorPageCopy } from "./anti-ai-flavor-types";
 import { buildEntryMarkdown } from "./build-entry-markdown";
 import { DetailVisual } from "./detail-visual";
-import { RecommendedSkill } from "./recommended-skill";
 import { useCopyFeedback } from "./use-copy-feedback";
 
 export function EntryDetail({
@@ -170,8 +169,6 @@ export function EntryDetail({
             </button>
           </div>
         </section>
-
-        <RecommendedSkill category={entry.category} locale={locale} />
 
         <section className="aif-detail-related">
           <h2 className="section-title">{copy.related}</h2>

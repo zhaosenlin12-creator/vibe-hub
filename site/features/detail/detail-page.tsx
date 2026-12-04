@@ -1,4 +1,4 @@
-import { lazy, memo, Suspense, type RefObject } from "react";
+import { memo, Suspense, type RefObject } from "react";
 import type {
   AppEntry,
   AppLocale,
@@ -17,12 +17,6 @@ import { FlowDetails, LessonExtras, SpecialDetails } from "./detail-resources.ts
 import { renderDemo, richText } from "./detail-render-helpers.ts";
 import { StandardDetailSections } from "./standard-detail-sections.tsx";
 import { TermComparisonSection } from "./term-comparison-section.tsx";
-
-const OilUiProRecommendation = lazy(() =>
-  import("./oil-ui-pro-recommendation.tsx").then((module) => ({
-    default: module.OilUiProRecommendation,
-  })),
-);
 
 interface DetailPageProps {
   readonly aliasesLabel: string | undefined;
@@ -330,12 +324,6 @@ export const DetailPage = memo(function DetailPage({
             entryName={entryName}
             locale={locale}
           />
-        )}
-
-        {!embedded && (
-          <Suspense fallback={null}>
-            <OilUiProRecommendation locale={locale} />
-          </Suspense>
         )}
 
         {current.references?.length > 0 && (

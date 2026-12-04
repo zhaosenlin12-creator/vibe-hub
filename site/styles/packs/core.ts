@@ -12,6 +12,5 @@ import "../lesson-extras.css";
 import "../practice.css";
 import "../../readability.css";
 import "../favorites.css";
-import "../oil-ui-pro-recommendation.css";
 import "../term-comparison.css";
 import "../changelog.css";

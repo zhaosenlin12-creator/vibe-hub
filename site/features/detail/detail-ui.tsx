@@ -74,7 +74,6 @@ const MARKDOWN_SKIP_SELECTOR = [
   ".agent-prompt-skill-bar",
   ".agent-prompt-pane.is-avoid",
   ".pronunciation-button",
-  ".oil-ui-pro-recommendation",
   ".oss-banner",
   "[aria-hidden='true']",
 ].join(",");

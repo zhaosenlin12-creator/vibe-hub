@@ -335,6 +335,103 @@ button {
   }
 }
 
+/* ============ 页脚：品牌说明 + 学习交流群 ============ */
+.site-footer {
+  padding: clamp(32px, 5vw, 56px) 32px 28px;
+}
+
+.site-footer-content {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 36px;
+  padding: 0 20px;
+}
+
+.footer-brand {
+  min-width: 0;
+}
+
+.site-footer .footer-wordmark {
+  height: auto;
+  display: block;
+  color: color-mix(in srgb, var(--text) 14%, var(--bg));
+  font-size: clamp(56px, 7vw, 92px);
+  line-height: 0.9;
+  letter-spacing: -0.055em;
+  transform: none;
+}
+
+.footer-tagline {
+  max-width: 34rem;
+  margin: 18px 0 0;
+  color: var(--text-2);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-group {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+}
+
+.footer-group img {
+  width: 132px;
+  height: 132px;
+  padding: 7px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  object-fit: contain;
+}
+
+.footer-group figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.footer-group strong {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.footer-group span {
+  color: var(--text-3);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .site-footer {
+    padding: 32px 16px 24px;
+  }
+
+  .site-footer-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+    padding: 0 14px;
+  }
+
+  .site-footer .footer-wordmark {
+    font-size: clamp(52px, 17vw, 72px);
+  }
+
+  .footer-tagline {
+    margin-top: 12px;
+  }
+
+  .footer-group img {
+    width: 112px;
+    height: 112px;
+  }
+}
+
 /* ============ 真实 Toast（可交互演示用） ============ */
 #toast-root {
   position: fixed;

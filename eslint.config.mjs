@@ -13,6 +13,7 @@ export default defineConfig([
     ".next-*/**",
     "node_modules/**",
     "out/**",
+    "tmp/**",
     "public/**",
     "site/catalog/generated/**",
     "next-env.d.ts",

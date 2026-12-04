@@ -9,6 +9,7 @@ import {
   macroZhFromPathname,
   practicePath,
   skillPath,
+  stripBasePath,
 } from "../../routes.ts";
 
 export type RouteView =
@@ -138,11 +139,12 @@ export function routeViewFromLocation({
   entryIdFromPathname,
   isEntryId,
 }: RouteLocationInput): RouteView {
-  const locale = localeFromPathname(pathname);
+  const appPathname = stripBasePath(pathname);
+  const locale = localeFromPathname(appPathname);
   const searchParams = new URLSearchParams(search);
   const query = searchParams.get("q") || "";
   const state = routeHistoryState(historyState);
-  const detailId = entryIdFromPathname(pathname);
+  const detailId = entryIdFromPathname(appPathname);
   const specialPage =
     pathname === practicePath(locale)
       ? "practice"
@@ -159,7 +161,7 @@ export function routeViewFromLocation({
                 : null;
   const stateMacro = typeof state.listTab === "string" ? macroZhFromId(state.listTab) : null;
   const activeMacro =
-    (detailId || specialPage ? stateMacro : macroZhFromPathname(pathname)) || fallbackMacro;
+    (detailId || specialPage ? stateMacro : macroZhFromPathname(appPathname)) || fallbackMacro;
 
   if (detailId) {
     const detailFrom = typeof state.detailFrom === "string" ? state.detailFrom : null;

@@ -13,3 +13,5 @@ scratch/
 next-env.d.ts
 *.tsbuildinfo
 outputs/
+push.log
+__pycache__/

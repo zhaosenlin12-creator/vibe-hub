@@ -6,7 +6,7 @@
  */
 import { MACRO_GROUPS } from "./catalog/config.ts";
 import type { MacroId } from "../src/content/model/types.ts";
-import { DEFAULT_LOCALE, localePath, stripLocalePrefix } from "./locale.ts";
+import { DEFAULT_LOCALE, localePath, normalizeLocale, stripLocalePrefix } from "./locale.ts";
 
 interface MacroGroup {
   id: MacroId;
@@ -22,6 +22,31 @@ if (!DEFAULT_MACRO) {
 
 export const DEFAULT_MACRO_ID = DEFAULT_MACRO.id;
 const MACRO_ID_SET: ReadonlySet<string> = new Set(MACRO_GROUPS_TYPED.map((group) => group.id));
+
+export const SITE_BASE_PATH = (process.env.NEXT_PUBLIC_SITE_BASE_PATH || "").replace(/\/+$/, "");
+
+export function withBasePath(pathname: string): string {
+  if (!SITE_BASE_PATH || pathname === SITE_BASE_PATH || pathname.startsWith(`${SITE_BASE_PATH}/`)) {
+    return pathname;
+  }
+  return `${SITE_BASE_PATH}${pathname.startsWith("/") ? pathname : `/${pathname}`}`;
+}
+
+export function stripBasePath(pathname: string): string {
+  if (!SITE_BASE_PATH) return pathname;
+  if (pathname === SITE_BASE_PATH) return "/";
+  return pathname.startsWith(`${SITE_BASE_PATH}/`)
+    ? pathname.slice(SITE_BASE_PATH.length)
+    : pathname;
+}
+
+function contentLocalePath(pathname: string, locale: unknown): string {
+  const localized = localePath(pathname, locale);
+  if (!SITE_BASE_PATH || localized === "/" || normalizeLocale(locale) !== DEFAULT_LOCALE) {
+    return withBasePath(localized);
+  }
+  return withBasePath(`/${DEFAULT_LOCALE}${localized}`);
+}
 
 /** First path segments that are product pages, not catalog entry slugs. */
 export const SPECIAL_ROOT_SEGMENTS = [
@@ -47,45 +72,45 @@ export function macroIdFromZh(zh: string): string {
 /** Canonical list path for a macro id or zh label. */
 export function listPathForMacro(macroIdOrZh: string, locale: unknown = DEFAULT_LOCALE): string {
   const id = isMacroId(macroIdOrZh) ? macroIdOrZh : macroIdFromZh(macroIdOrZh);
-  return localePath(id === DEFAULT_MACRO_ID ? "/" : `/topics/${id}`, locale);
+  return contentLocalePath(id === DEFAULT_MACRO_ID ? "/" : `/topics/${id}`, locale);
 }
 
 export function entryPath(id: string, locale: unknown = DEFAULT_LOCALE): string {
-  return localePath(`/${id}`, locale);
+  return contentLocalePath(`/${id}`, locale);
 }
 
 /** Apply the public locale policy to any internal content path. */
 export function withLocale(pathname: string, locale: unknown = DEFAULT_LOCALE): string {
-  return localePath(pathname, locale);
+  return withBasePath(localePath(pathname, locale));
 }
 
 export function skillPath(locale: unknown = DEFAULT_LOCALE): string {
-  return localePath("/vibehub-skill", locale);
+  return contentLocalePath("/vibehub-skill", locale);
 }
 
 export function labPath(locale: unknown = DEFAULT_LOCALE): string {
-  return localePath("/vibehub-skill/lab", locale);
+  return contentLocalePath("/vibehub-skill/lab", locale);
 }
 
 export function practicePath(locale: unknown = DEFAULT_LOCALE): string {
-  return localePath("/practice", locale);
+  return contentLocalePath("/practice", locale);
 }
 
 export function antiAiFlavorPath(locale: unknown = DEFAULT_LOCALE): string {
-  return localePath("/anti-ai-flavor", locale);
+  return contentLocalePath("/anti-ai-flavor", locale);
 }
 
 export function favoritesPath(locale: unknown = DEFAULT_LOCALE): string {
-  return localePath("/favorites", locale);
+  return contentLocalePath("/favorites", locale);
 }
 
 export function changelogPath(locale: unknown = DEFAULT_LOCALE): string {
-  return localePath("/changelog", locale);
+  return contentLocalePath("/changelog", locale);
 }
 
 /** Macro zh from pathname, or null if not a list URL. */
 export function macroZhFromPathname(pathname: string): string | null {
-  const { pathname: unprefixed } = stripLocalePrefix(pathname);
+  const { pathname: unprefixed } = stripLocalePrefix(stripBasePath(pathname));
   const segments = String(unprefixed || "")
     .split("/")
     .filter(Boolean);

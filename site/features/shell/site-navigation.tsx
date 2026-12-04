@@ -5,7 +5,6 @@ import { antiAiFlavorPath, changelogPath, practicePath, skillPath, withLocale } 
 import { THEMES } from "../../themes.ts";
 import { NavColorModeToggle } from "./nav-color-mode-toggle.tsx";
 import { NavLanguagePicker, NavSearch, NavThemePicker } from "./nav-controls.tsx";
-import { NavGithubLink } from "./nav-github-link.tsx";
 
 interface SiteNavigationProps {
   readonly isEn: boolean;
@@ -106,24 +105,6 @@ export function SiteNavigation({
           >
             {isEn ? "Practice" : "练习"}
           </a>
-          {!isEn ? (
-            <a
-              className="nav-primary-item"
-              href="https://book.oiloil.org/?utm_source=vibehub&utm_medium=topnav"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                className="nav-course-icon"
-                src="/assets/oil-book/64.png"
-                alt=""
-                width="18"
-                height="18"
-              />
-              课程
-            </a>
-          ) : null}
           <a
             className={`nav-primary-item${specialPage === "anti-ai-flavor" ? " is-current" : ""}`}
             href={antiAiFlavorPath(locale)}
@@ -168,7 +149,6 @@ export function SiteNavigation({
       </div>
       <div className="nav-right">
         <NavSearch isEn={isEn} query={query} onSearch={onSearch} onClear={onClearSearch} />
-        <NavGithubLink strings={strings} />
         <NavLanguagePicker locale={locale} onSelect={onSelectLocale} />
         <NavThemePicker theme={theme} onPick={onThemePick} isEn={isEn} />
         <NavColorModeToggle isEn={isEn} />

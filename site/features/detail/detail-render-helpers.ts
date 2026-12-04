@@ -2,13 +2,13 @@ import type { AppEntry, AppLocale } from "../../app-types";
 import { getClientEntry, hasClientEntry } from "../../catalog/client-catalog.ts";
 import type { UsageItem } from "../../../src/content/model/types.ts";
 import { renderMockSource } from "../../catalog/render-mock-source.ts";
-import { entryPath } from "../../routes";
+import { entryPath, stripBasePath } from "../../routes";
 import { styleIconify } from "../../style-icons.ts";
 
 const DEMO_HTML_CACHE = new Map<string, string>();
 
 export function entryIdFromPathname(pathname: string): string | null {
-  const segments = String(pathname || "")
+  const segments = String(stripBasePath(pathname) || "")
     .split("/")
     .filter(Boolean);
   if (segments[0] === "topics" || segments[0] === "vibehub-skill") return null;

@@ -2,13 +2,6 @@
 
 import { useEffect, useState } from "react";
 import type { Toast, ToastHostProps } from "../../app-types";
-import {
-  getGithubIssuesUrl,
-  getGithubRepoSlug,
-  getGithubRepoUrl,
-  getTermSuggestionUrl,
-  getXUrl,
-} from "../../site-config.ts";
 
 export function ToastHost({ apiRef }: ToastHostProps) {
   const [toasts, setToasts] = useState<Toast[]>([]);
@@ -45,134 +38,39 @@ export function ToastHost({ apiRef }: ToastHostProps) {
   );
 }
 
-interface FooterLink {
-  readonly id: string;
-  readonly label: string;
-  readonly value: string;
-  readonly href: string;
-  readonly icon?: string;
-  readonly image?: string;
-}
-
-function formatXHandle(url: string): string {
-  try {
-    const parsed = new URL(url);
-    return `${parsed.hostname.replace(/^www\./, "")}${parsed.pathname}`.replace(/\/+$/, "");
-  } catch {
-    return url;
-  }
-}
-
 export interface SiteFooterProps {
   readonly isEn: boolean;
 }
 
 export function SiteFooter({ isEn }: SiteFooterProps) {
-  const xUrl = getXUrl();
-  const termSuggestionUrl = getTermSuggestionUrl();
-
-  const footerLinks: FooterLink[] = [
-    {
-      id: "oil-book",
-      label: "Oil Book",
-      value: "book.oiloil.org",
-      href: "https://book.oiloil.org/?utm_source=vibehub&utm_medium=footer",
-      image: "/assets/oil-book/64.png",
-    },
-    {
-      id: "github",
-      label: "GitHub",
-      value: getGithubRepoSlug(),
-      href: getGithubRepoUrl(),
-      icon: "ti-brand-github",
-    },
-    {
-      id: "issues",
-      label: isEn ? "Issues" : "问题反馈",
-      value: isEn ? "Bug & content fixes" : "勘误与问题反馈",
-      href: getGithubIssuesUrl(),
-      icon: "ti-message-circle",
-    },
-    ...(xUrl
-      ? [
-          {
-            id: "x",
-            label: "X",
-            value: formatXHandle(xUrl),
-            href: xUrl,
-            icon: "ti-brand-x",
-          },
-        ]
-      : []),
-  ];
-
   return (
     <footer className="site-footer" id="contact">
       <div className="site-footer-shell">
         <div className="site-footer-content">
-          <div
-            className="footer-wordmark"
-            aria-hidden="true"
-            style={{
-              fontSize: "clamp(48px, 4vw, 68px)",
-              height: "auto",
-              lineHeight: 0.9,
-              letterSpacing: "-0.05em",
-              transform: "none",
-            }}
-          >
-            VibeHub
+          <div className="footer-brand">
+            <div className="footer-wordmark" aria-hidden="true">
+              VibeHub
+            </div>
+            <p className="footer-tagline">
+              {isEn
+                ? "A visual glossary for learning AI-assisted coding."
+                : "面向 AI 编程初学者的可视化术语学习站。"}
+            </p>
           </div>
-
-          <nav
-            className="footer-socials"
-            aria-label={isEn ? "Repository and contributions" : "开源仓库与贡献"}
-          >
-            {footerLinks.map((link, index) => (
-              <a
-                className="footer-social-link"
-                data-social={link.id}
-                href={link.href}
-                target="_blank"
-                rel="noreferrer"
-                key={link.id}
-              >
-                <span className="footer-social-index" aria-hidden="true">
-                  0{index + 1}
-                </span>
-                <span className="footer-social-icon" aria-hidden="true">
-                  {link.image ? (
-                    <>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={link.image} alt="" width="20" height="20" />
-                    </>
-                  ) : (
-                    <i className={`ti ${link.icon}`} />
-                  )}
-                </span>
-                <span className="footer-social-copy">
-                  <strong>{link.label}</strong>
-                  <small>{link.value}</small>
-                </span>
-                <i className="ti ti-arrow-up-right footer-social-arrow" aria-hidden="true" />
-              </a>
-            ))}
-            <a
-              className="footer-social-link footer-contribute-card"
-              href={termSuggestionUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span className="footer-social-icon" aria-hidden="true">
-                <i className="ti ti-pencil-plus" />
-              </span>
-              <span className="footer-social-copy">
-                <strong>{isEn ? "Term suggestions" : "术语投稿"}</strong>
-                <small>{isEn ? "Suggest a term" : "提交新术语建议"}</small>
-              </span>
-              <i className="ti ti-arrow-up-right footer-social-arrow" aria-hidden="true" />
-            </a>
-          </nav>
+          <figure className="footer-group">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/assets/community/douyin-group-qr.png"
+              alt={isEn ? "VibeHub study group QR code" : "VibeHub 学习交流群二维码"}
+              width="160"
+              height="160"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>{isEn ? "Study group" : "学习交流群"}</strong>
+              <span>{isEn ? "Scan in Douyin" : "抖音扫码加入"}</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </footer>

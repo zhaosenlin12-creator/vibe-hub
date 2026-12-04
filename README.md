@@ -115,25 +115,6 @@ pnpm run check:pr
 
 </details>
 
-## 关联仓库
-
-- [**oil-oil/vibe-hub-skill**](https://github.com/oil-oil/vibe-hub-skill) — 配套 VibeHub Agent Skill 的独立分发仓库（支持 `npx skills add oil-oil/vibe-hub-skill`）。其源文件维护在本仓库的 `skills/vibehub/` 与 `open-source/vibehub-skill/` 中，通过 `pnpm run export:skill` 导出同步。
-
-## 延伸阅读：Oil Book
-
-<p align="center">
-  <a href="https://book.oiloil.org/?utm_source=github&utm_medium=readme-zh&utm_campaign=vibe-hub">
-    <img src="./assets/readme/case-oil-book.svg" width="100%" alt="Oil Book — AI 实战课程与精译专栏，包含免费基石长文与 Pro 体系化实战">
-  </a>
-</p>
-
-查完术语、想把完整项目跑通时，可以继续阅读同作者维护的 [**Oil Book**](https://book.oiloil.org/?utm_source=github&utm_medium=readme-zh&utm_campaign=vibe-hub)（含免费基石长文与 Pro 体系化实战专栏）。以下几篇与 VibeHub 读者最直接相关：
-
-- [《如何从 0 到 1 Vibe Coding 一个个人网站》](https://book.oiloil.org/articles/vibe-coding-website-from-scratch?utm_source=github&utm_medium=readme-zh&utm_campaign=vibe-hub) — 从需求拆解到上线部署的完整建站实操。
-- [《从 0 到 1 学会使用 Git 与 GitHub》](https://book.oiloil.org/articles/git-from-scratch?utm_source=github&utm_medium=readme-zh&utm_campaign=vibe-hub) — 面向初学者的分支、提交、PR 与协作主线。
-- [《如何使用 AI 做出有高级感的设计》](https://book.oiloil.org/articles/ai-ui-design?utm_source=github&utm_medium=readme-zh&utm_campaign=vibe-hub) — 搭配「防止 AI 味儿」模块，建立界面审美与修改判断标准。
-- [《怎样用好子 Agent》](https://book.oiloil.org/articles/subagent-workflow?utm_source=github&utm_medium=readme-zh&utm_campaign=vibe-hub) — 拆解多 Agent 分工、上下文隔离与验收流程。
-
 ## 规范、安全与许可
 
 - [项目协作规范（AGENTS.md）](./AGENTS.md) · [贡献指南](./CONTRIBUTING.md) · [术语编写规范（SOP）](./site/catalog/TERM-COMMUNICATION-SOP.md)
