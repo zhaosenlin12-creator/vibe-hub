@@ -4,7 +4,9 @@ import { CAT_MACRO, MACRO_GROUPS } from "./catalog/config.ts";
 import { DEFAULT_LOCALE, normalizeLocale } from "./locale";
 import {
   antiAiFlavorPath,
+  alternateLocalePaths,
   changelogPath,
+  contentLocalePath,
   entryPath,
   favoritesPath,
   labPath,
@@ -52,8 +54,7 @@ function macroName(group: (typeof MACRO_GROUPS)[number], locale: Locale): string
 }
 
 function localeAlternates(path: string, locale: Locale) {
-  const zh = path === "/" ? "/" : path;
-  const en = path === "/" ? "/en" : `/en${path}`;
+  const { zh, en } = alternateLocalePaths(path);
   return {
     canonical: normalizeLocale(locale) === "en" ? en : zh,
     languages: { "zh-CN": zh, "en-US": en, "x-default": en },
@@ -131,7 +132,7 @@ export function buildRootMetadata(locale: unknown = DEFAULT_LOCALE) {
   const normalized = normalizeLocale(locale);
   const title = documentTitleHome(normalized);
   const description = homeDescription(normalized);
-  const path = normalized === "en" ? "/en" : "/";
+  const path = contentLocalePath("/", normalized);
   return {
     metadataBase: new URL(getSiteUrl()),
     title: { default: title, template: `%s · ${SITE_NAME}` },
@@ -163,7 +164,7 @@ export function buildHomeMetadata(locale: unknown = DEFAULT_LOCALE) {
   const normalized = normalizeLocale(locale);
   const title = documentTitleHome(normalized);
   const description = homeDescription(normalized);
-  const path = normalized === "en" ? "/en" : "/";
+  const path = contentLocalePath("/", normalized);
   return {
     title: { absolute: title },
     description,
@@ -353,7 +354,7 @@ export function buildNotFoundMetadata(
     normalized === "en"
       ? "The page you requested does not exist. Return to the VibeHub glossary to keep exploring."
       : "你要找的页面不存在。回到 VibeHub 术语图鉴继续浏览。";
-  const canonicalPath = path || (normalized === "en" ? "/en" : "/");
+  const canonicalPath = path || contentLocalePath("/", normalized);
   return {
     metadataBase: new URL(getSiteUrl()),
     title: { absolute: title },

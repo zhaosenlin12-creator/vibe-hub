@@ -40,12 +40,27 @@ export function stripBasePath(pathname: string): string {
     : pathname;
 }
 
-function contentLocalePath(pathname: string, locale: unknown): string {
+export function contentLocalePath(pathname: string, locale: unknown): string {
   const localized = localePath(pathname, locale);
   if (!SITE_BASE_PATH || localized === "/" || normalizeLocale(locale) !== DEFAULT_LOCALE) {
     return withBasePath(localized);
   }
   return withBasePath(`/${DEFAULT_LOCALE}${localized}`);
+}
+
+/**
+ * Public zh/en paths for one logical content path.
+ *
+ * Accepts a path that already carries the base path and a locale prefix and
+ * rebuilds both language versions from it, so a site mounted under a
+ * subpath still points each language at a URL that exists.
+ */
+export function alternateLocalePaths(pathname: string): { zh: string; en: string } {
+  const bare = stripLocalePrefix(stripBasePath(pathname)).pathname;
+  return {
+    zh: contentLocalePath(bare, DEFAULT_LOCALE),
+    en: contentLocalePath(bare, "en"),
+  };
 }
 
 /** First path segments that are product pages, not catalog entry slugs. */

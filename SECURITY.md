@@ -4,7 +4,7 @@
 
 Please do **not** report unpatched security vulnerabilities in public GitHub issues or pull requests.
 
-Instead, submit a private report through [GitHub Security Advisories](https://github.com/oil-oil/vibe-hub/security/advisories/new) with:
+Instead, submit a private report through [GitHub Security Advisories](https://github.com/zhaosenlin12-creator/vibe-hub/security/advisories/new) with:
 
 - Affected route, file path, or API endpoint
 - Reproduction steps or proof of concept
@@ -25,7 +25,7 @@ Maintainers will review the report, confirm reproduction, and coordinate a fix a
 
 请**不要**在公开的 GitHub Issue 或 Pull Request 中披露尚未修复的安全问题。
 
-请通过仓库的 [GitHub Security Advisories](https://github.com/oil-oil/vibe-hub/security/advisories/new) 私下提交报告，并尽量提供：
+请通过仓库的 [GitHub Security Advisories](https://github.com/zhaosenlin12-creator/vibe-hub/security/advisories/new) 私下提交报告，并尽量提供：
 
 - 受影响的路由、文件路径或接口地址
 - 复现步骤或验证方式

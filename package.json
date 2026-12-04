@@ -3,13 +3,13 @@
   "version": "0.2.0",
   "private": true,
   "license": "MIT",
-  "homepage": "https://vibe-hub.org",
+  "homepage": "https://codebn.cn/vibe/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/oil-oil/vibe-hub.git"
+    "url": "https://github.com/zhaosenlin12-creator/vibe-hub.git"
   },
   "bugs": {
-    "url": "https://github.com/oil-oil/vibe-hub/issues"
+    "url": "https://github.com/zhaosenlin12-creator/vibe-hub/issues"
   },
   "type": "module",
   "sideEffects": [

@@ -47,7 +47,7 @@ Copy `.env.example` to `.env.local` (or set variables in your hosting provider) 
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID` | unset (disabled) | Optional Google Analytics 4 measurement ID (`G-XXXXXXXXXX`). |
 | `NEXT_PUBLIC_ENABLE_VERCEL_ANALYTICS` | `false` | Set to `true` to enable `@vercel/analytics`. Disabled by default for self-hosted deployments. |
 | `INDEXNOW_KEY` | unset (`404`) | Optional IndexNow verification key (8–128 ASCII alphanumeric/hyphen chars) served at `/indexnow-key.txt`. |
-| `NEXT_PUBLIC_GITHUB_REPO_URL` | `https://github.com/oil-oil/vibe-hub` | Overrides repository links in the footer and default issue links. |
+| `NEXT_PUBLIC_GITHUB_REPO_URL` | `https://github.com/zhaosenlin12-creator/vibe-hub` | Overrides repository links in the footer and default issue links. |
 | `NEXT_PUBLIC_TERM_SUGGESTION_URL` | `${NEXT_PUBLIC_GITHUB_REPO_URL}/issues/new?template=new-term.yml` | Optional custom URL for the "Suggest a term" action. |
 | `NEXT_PUBLIC_X_URL` | unset (hidden) | Optional X (Twitter) profile URL shown in the footer only when explicitly configured. |
 
@@ -117,7 +117,7 @@ Do not hand-edit generated files (`src/content/generated-registry.ts`, `site/cat
 
 ## Related Repo
 
-- [**oil-oil/vibe-hub-skill**](https://github.com/oil-oil/vibe-hub-skill) — Standalone distribution repository for the companion VibeHub Agent Skill (`npx skills add oil-oil/vibe-hub-skill`). Its source lives in `skills/vibehub/` and `open-source/vibehub-skill/` in this repository and is exported via `pnpm run export:skill`.
+- [**zhaosenlin12-creator/vibe-hub**](https://github.com/zhaosenlin12-creator/vibe-hub) — Distribution repository for the companion VibeHub Agent Skill (`npx skills add zhaosenlin12-creator/vibe-hub`). Its source lives in `skills/vibehub/` and `open-source/vibehub-skill/` in this repository and is exported via `pnpm run export:skill`.
 
 ## Further Reading: Oil Book
 

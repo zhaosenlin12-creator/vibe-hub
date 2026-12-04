@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import type { Toast, ToastHostProps } from "../../app-types";
+import { getGithubRepoUrl } from "../../site-config.ts";
+import { CommunityQr } from "./community-qr.tsx";
 
 export function ToastHost({ apiRef }: ToastHostProps) {
   const [toasts, setToasts] = useState<Toast[]>([]);
@@ -43,6 +45,7 @@ export interface SiteFooterProps {
 }
 
 export function SiteFooter({ isEn }: SiteFooterProps) {
+  const repoUrl = getGithubRepoUrl();
   return (
     <footer className="site-footer" id="contact">
       <div className="site-footer-shell">
@@ -56,16 +59,19 @@ export function SiteFooter({ isEn }: SiteFooterProps) {
                 ? "A visual glossary for learning AI-assisted coding."
                 : "面向 AI 编程初学者的可视化术语学习站。"}
             </p>
+            <a
+              className="footer-repo-link"
+              href={repoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i className="ti ti-brand-github" aria-hidden="true" />
+              <span>{isEn ? "Open source on GitHub" : "GitHub 开源仓库"}</span>
+              <i className="ti ti-arrow-up-right" aria-hidden="true" />
+            </a>
           </div>
           <figure className="footer-group">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/assets/community/douyin-group-qr.png"
-              alt={isEn ? "VibeHub study group QR code" : "VibeHub 学习交流群二维码"}
-              width="160"
-              height="160"
-              loading="lazy"
-            />
+            <CommunityQr isEn={isEn} />
             <figcaption>
               <strong>{isEn ? "Study group" : "学习交流群"}</strong>
               <span>{isEn ? "Scan in Douyin" : "抖音扫码加入"}</span>

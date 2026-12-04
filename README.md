@@ -47,7 +47,7 @@ pnpm run dev
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID` | 未设置（关闭） | 可选的 Google Analytics 4 衡量 ID（如 `G-XXXXXXXXXX`）。 |
 | `NEXT_PUBLIC_ENABLE_VERCEL_ANALYTICS` | `false` | 设为 `true` 时启用 `@vercel/analytics`，自部署默认关闭。 |
 | `INDEXNOW_KEY` | 未设置（返回 `404`） | 可选的 IndexNow 校验密钥（8–128 位 ASCII 字母、数字或连字符），暴露在 `/indexnow-key.txt`。 |
-| `NEXT_PUBLIC_GITHUB_REPO_URL` | `https://github.com/oil-oil/vibe-hub` | 覆盖页脚仓库链接与默认 Issue 跳转地址。 |
+| `NEXT_PUBLIC_GITHUB_REPO_URL` | `https://github.com/zhaosenlin12-creator/vibe-hub` | 覆盖页脚仓库链接与默认 Issue 跳转地址。 |
 | `NEXT_PUBLIC_TERM_SUGGESTION_URL` | `${NEXT_PUBLIC_GITHUB_REPO_URL}/issues/new?template=new-term.yml` | 可选的「建议新术语」自定义链接。 |
 | `NEXT_PUBLIC_X_URL` | 未设置（隐藏） | 可选的 X（Twitter）主页链接，仅在显式配置时显示于页脚。 |
 

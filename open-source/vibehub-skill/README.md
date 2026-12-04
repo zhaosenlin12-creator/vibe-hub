@@ -11,7 +11,7 @@
 把下面这段话完整发给你的 Agent：
 
 ```text
-https://github.com/oil-oil/vibe-hub-skill
+https://github.com/zhaosenlin12-creator/vibe-hub
 
 帮我安装这个仓库里的 skills/vibehub Skill。
 ```
@@ -140,10 +140,10 @@ skills/vibehub/
 
 ## GitHub 安装
 
-把 [仓库地址](https://github.com/oil-oil/vibe-hub-skill) 交给 Agent，要求按 README 安装；也可运行：
+把 [仓库地址](https://github.com/zhaosenlin12-creator/vibe-hub) 交给 Agent，要求按 README 安装；也可运行：
 
 ```bash
-npx skills add oil-oil/vibe-hub-skill
+npx skills add zhaosenlin12-creator/vibe-hub
 ```
 
 安装后由宿主重新加载 Skill。

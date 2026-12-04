@@ -1,6 +1,6 @@
 export const SITE_NAME = "VibeHub";
 export const DEFAULT_SITE_URL = "https://vibe-hub.org";
-export const DEFAULT_GITHUB_REPO_URL = "https://github.com/oil-oil/vibe-hub";
+export const DEFAULT_GITHUB_REPO_URL = "https://github.com/zhaosenlin12-creator/vibe-hub";
 
 export function normalizeSiteOrigin(
   value: string | undefined,
@@ -46,7 +46,7 @@ export function getGithubRepoSlug(): string {
   } catch {
     // Use default slug when repo URL cannot be parsed.
   }
-  return "oil-oil/vibe-hub";
+  return "zhaosenlin12-creator/vibe-hub";
 }
 
 export function getGithubIssuesUrl(): string {
