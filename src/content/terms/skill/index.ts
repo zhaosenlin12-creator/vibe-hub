@@ -111,7 +111,7 @@ export default defineTerm({
         title: "Skill 怎么安装",
         lead: "把仓库地址和 Skill 所在路径一起发给 Agent，让它完成下载、安装和检查。",
         prompt:
-          "https://github.com/oil-oil/vibe-hub-skill\n帮我安装这个仓库里的 skills/vibehub Skill。",
+          "https://github.com/zhaosenlin12-creator/vibe-hub\n帮我安装这个仓库里的 skills/vibehub Skill。",
         sources: ["GitHub", "SkillHub", "别人发来的本地文件夹"],
         usagePrompt: "使用 VibeHub，帮我学懂 Git Branch。",
         usageNote: "你可以直接点名 Skill，也可以只描述任务，让 Agent 判断是否需要使用。",
@@ -213,7 +213,7 @@ export default defineTerm({
           title: "How to install a Skill",
           lead: "Send the repository address and the Skill path to your agent so it can download, install, and check it.",
           prompt:
-            "https://github.com/oil-oil/vibe-hub-skill\nInstall the skills/vibehub Skill from this repository.",
+            "https://github.com/zhaosenlin12-creator/vibe-hub\nInstall the skills/vibehub Skill from this repository.",
           sources: ["GitHub", "SkillHub", "A local folder shared by someone else"],
           usagePrompt: "Use VibeHub to help me understand Git Branch.",
           usageNote:
@@ -295,7 +295,7 @@ export default defineTerm({
         title: "How to install a Skill",
         lead: "Send the repository address and the Skill path to your agent so it can download, install, and check it.",
         prompt:
-          "https://github.com/oil-oil/vibe-hub-skill\nInstall the skills/vibehub Skill from this repository.",
+          "https://github.com/zhaosenlin12-creator/vibe-hub\nInstall the skills/vibehub Skill from this repository.",
         sources: ["GitHub", "SkillHub", "A local folder shared by someone else"],
         usagePrompt: "Use VibeHub to help me understand Git Branch.",
         usageNote:

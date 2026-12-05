@@ -7,7 +7,7 @@ export default defineTerm({
   cat: "网络与地址",
   aliases: ["网址", "网页地址"],
   tagline: "URL 是浏览器用来打开某个页面、文件或位置的完整地址。",
-  desc: "例如 https://vibe-hub.org/api 会打开 VibeHub 的一个页面；站内的相对 URL 也可以只写 /api，让浏览器从当前网站继续寻找。地址还可能带筛选条件或私密凭证，分享前要检查其中有没有密码或个人信息。",
+  desc: "例如 https://codebn.cn/vibe/zh/api 会打开 VibeHub 的一个页面；站内的相对 URL 也可以只写 /api，让浏览器从当前网站继续寻找。地址还可能带筛选条件或私密凭证，分享前要检查其中有没有密码或个人信息。",
   quote: "地址栏里那一长串是什么？我想让每个页面都有自己固定的地址。",
   lessonPractice: {
     title: "用户想把“未付款订单第 3 页”发给同事，对方打开后要看到相同结果。网址应该怎样设计？",

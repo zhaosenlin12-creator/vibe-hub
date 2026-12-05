@@ -106,7 +106,7 @@ const server = createServer((request, response) => {
         results: [{
           ...entry,
           tagline: `${entry.title} definition`,
-          url: `https://vibe-hub.org/${entry.id}`,
+          url: `https://codebn.cn/vibe/zh/${entry.id}`,
           score: 500,
           matchedFields: ["id"],
         }],

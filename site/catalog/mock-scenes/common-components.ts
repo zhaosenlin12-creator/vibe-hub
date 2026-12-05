@@ -12,11 +12,11 @@ export const commonComponentScenes = {
   "btn-multi":
     '<div class="mk-win"><i class="mk-line" style="width:70%"></i><i class="mk-line" style="width:50%"></i><div class="mk-row "><span class="mk-btn primary">保存</span><span class="mk-btn primary">提交</span><span class="mk-btn primary">发布</span></div></div>',
   "btn-inline":
-    '<div class="mk-win"><span style="font-size:12px;color:var(--text-2)">项目由 oil-oil 创建于 3 天前，<span class="mk-btn text">重命名</span>或<span class="mk-btn text">转移所有权</span>。</span></div>',
+    '<div class="mk-win"><span style="font-size:12px;color:var(--text-2)">项目由 demo-user 创建于 3 天前，<span class="mk-btn text">重命名</span>或<span class="mk-btn text">转移所有权</span>。</span></div>',
   "btn-vague":
     '<div class="mk-win"><i class="mk-line" style="width:70%"></i><i class="mk-line" style="width:50%"></i><div class="mk-row "><span class="mk-btn primary">点我</span><span class="mk-btn outline">按钮</span></div></div>',
   "in-login":
-    '<div class="mk-win"><span class="mk-input ">oil-oil</span><span class="mk-input ">••••••••</span><div class="mk-row "><span class="mk-btn primary">登录</span></div></div>',
+    '<div class="mk-win"><span class="mk-input ">demo-user</span><span class="mk-input ">••••••••</span><div class="mk-row "><span class="mk-btn primary">登录</span></div></div>',
   "in-search":
     '<div class="mk-win"><div class="mk-row "><span class="mk-input focus"><em>🔍 搜索你感兴趣的内容…</em></span></div><i class="mk-line" style="width:80%"></i><i class="mk-line" style="width:55%"></i></div>',
   "in-form":

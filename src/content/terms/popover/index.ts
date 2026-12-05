@@ -77,7 +77,7 @@ export default defineTerm({
       url: "https://developer.mozilla.org/en-US/docs/Web/API/Popover_API",
     },
   ],
-  demo: '<div class="popover-demo"><div class="popover-card"><div class="popover-user"><span class="popover-avatar">林</span><div><div class="popover-title">oil-oil</div><div class="popover-sub">产品经理 · 深圳</div></div></div><span class="popover-link">查看主页 →</span></div><div class="popover-arrow"></div><span class="popover-avatar popover-trigger">林</span></div>',
+  demo: '<div class="popover-demo"><div class="popover-card"><div class="popover-user"><span class="popover-avatar">林</span><div><div class="popover-title">demo-user</div><div class="popover-sub">产品经理 · 深圳</div></div></div><span class="popover-link">查看主页 →</span></div><div class="popover-arrow"></div><span class="popover-avatar popover-trigger">林</span></div>',
   use: [
     {
       t: "<b>点头像看人</b>：用户信息卡，带主页入口",
@@ -162,11 +162,11 @@ export default defineTerm({
     {
       cn: "用户卡片",
       en: "User Card",
-      demo: '<div class="popover-card"><div class="popover-user"><span class="popover-avatar">林</span><div><div class="popover-title">oil-oil</div><div class="popover-sub">产品经理</div></div></div></div>',
+      demo: '<div class="popover-card"><div class="popover-user"><span class="popover-avatar">林</span><div><div class="popover-title">demo-user</div><div class="popover-sub">产品经理</div></div></div></div>',
       when: "点击头像或姓名查看身份信息",
       when_en: "Click on the avatar or name to view identity information",
       demo_en:
-        '<div class="popover-card"><div class="popover-user"><span class="popover-avatar">Lin</span><div><div class="popover-title">maya-lee</div><div class="popover-sub">Product Manager</div></div></div></div>',
+        '<div class="popover-card"><div class="popover-user"><span class="popover-avatar">Lin</span><div><div class="popover-title">demo-user</div><div class="popover-sub">Product Manager</div></div></div></div>',
     },
     {
       cn: "筛选面板",
@@ -192,7 +192,7 @@ export default defineTerm({
     tagline: "Open a small panel with extra information or controls",
     desc: "A popover is anchored to a trigger and can contain richer content than a tooltip, such as a preview, explanation, or a few controls. It should not carry a long workflow, and its opening and closing behavior must work with keyboard and touch input.",
     scenes: ["Profile preview", "Chart details", "Formatting controls", "Context help"],
-    demo: '<div class="popover-demo"><div class="popover-card"><div class="popover-user"><span class="popover-avatar">Lin</span><div><div class="popover-title">maya-lee</div><div class="popover-sub">Product Manager · Shenzhen</div></div></div><span class="popover-link">View homepage →</span></div><div class="popover-arrow"></div><span class="popover-avatar popover-trigger">Lin</span></div>',
+    demo: '<div class="popover-demo"><div class="popover-card"><div class="popover-user"><span class="popover-avatar">Lin</span><div><div class="popover-title">demo-user</div><div class="popover-sub">Product Manager · Shenzhen</div></div></div><span class="popover-link">View homepage →</span></div><div class="popover-arrow"></div><span class="popover-avatar popover-trigger">Lin</span></div>',
     sceneUI: [
       '<div class="popover-scene">\n      <div style="display:flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--border-light);border-radius:8px;padding:7px 12px">\n        <b style="font-size:13px;color:var(--text);flex:1">Project workspace</b>\n        <span class="icon-btn">🔔</span>\n        <img src="/assets/avatar-fox.png" style="width:26px;height:26px;border-radius:50%" alt="">\n      </div>\n      <div style="align-self:flex-end;display:flex;flex-direction:column;align-items:center;margin:6px 8px 0">\n        <div class="popover-arrow-up"></div>\n        <div class="popover-card" style="width:200px">\n          <div class="popover-user"><img src="/assets/avatar-fox.png" style="width:30px;height:30px;border-radius:50%" alt=""><div><div class="popover-title">Alex Chen</div><div class="popover-sub">Product Manager · Shenzhen</div></div></div>\n          <span class="popover-link">View profile →</span>\n        </div>\n      </div>\n    </div>',
       '<div class="popover-scene">\n      <div style="display:flex;gap:22px;background:var(--bg);border:1px solid var(--border-light);border-radius:8px 8px 0 0;padding:8px 12px;font-size:12px;color:var(--text-3)">\n        <span style="flex:1">Name</span><span>Owner</span><span style="color:var(--brand);font-weight:600">Status ▾</span>\n      </div>\n      <div style="align-self:flex-end;display:flex;flex-direction:column;align-items:center;margin-right:6px">\n        <div class="popover-arrow-up"></div>\n        <div class="popover-card" style="width:150px;padding:10px 12px;gap:5px">\n          <div class="popover-title" style="font-size:12px">Filter status</div>\n          <span class="popover-check">☑ In progress</span>\n          <span class="popover-check">☐ Completed</span>\n          <span class="popover-check">☐ Archived</span>\n        </div>\n      </div>\n    </div>',
@@ -202,7 +202,7 @@ export default defineTerm({
     variants: [
       {
         when: "Click on the avatar or name to view identity information",
-        demo: '<div class="popover-card"><div class="popover-user"><span class="popover-avatar">Lin</span><div><div class="popover-title">maya-lee</div><div class="popover-sub">Product Manager</div></div></div></div>',
+        demo: '<div class="popover-card"><div class="popover-user"><span class="popover-avatar">Lin</span><div><div class="popover-title">demo-user</div><div class="popover-sub">Product Manager</div></div></div></div>',
       },
       {
         when: "When several filters can expand in place without taking up page space",

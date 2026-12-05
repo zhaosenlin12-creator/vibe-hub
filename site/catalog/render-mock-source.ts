@@ -166,7 +166,7 @@ const CORE_MOCK_EN_COPY = {
   重命名项目: "Rename project",
   重新支付: "Try payment again",
   限量: "Limited",
-  "项目由 oil-oil 创建于 3 天前，": "Created by oil-oil 3 days ago; ",
+  "项目由 demo-user 创建于 3 天前，": "Created by demo-user 3 days ago; ",
   高级设置: "Advanced settings",
   "🎉 限时 5 折！！": "🎉 50% off for a limited time!",
   "📎 设计稿.sketch": "📎 design-file.sketch",

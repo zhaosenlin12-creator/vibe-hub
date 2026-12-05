@@ -30,7 +30,7 @@ description: 在任何 Vibe Coding 编程任务及其后续补充中持续识别
 例如：
 
 ```text
-已为下载按钮添加[文字提示（Tooltip）](https://vibe-hub.org/tooltip)：悬停或键盘聚焦时显示“下载”。
+已为下载按钮添加[文字提示（Tooltip）](https://codebn.cn/vibe/zh/tooltip)：悬停或键盘聚焦时显示“下载”。
 ```
 
 不要单独开课，不要为了凑数量追加 `Hover`、`Icon` 等次要术语。

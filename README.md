@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>简体中文</strong> · <a href="./README.en.md">English</a> ·
-  <a href="https://vibe-hub.org">在线访问</a> ·
+  <a href="https://codebn.cn/vibe">在线访问</a> ·
   <a href="./CONTRIBUTING.md">贡献指南</a> ·
   <a href="./AGENTS.md">协作规范</a>
 </p>
@@ -43,7 +43,7 @@ pnpm run dev
 
 | 变量名 | 默认值 | 说明 |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | `https://vibe-hub.org` | 用于 Sitemap、Open Graph、JSON-LD、`llms.txt` 与域名重定向的规范站点地址。自部署时建议改为自己的域名。 |
+| `NEXT_PUBLIC_SITE_URL` | `https://codebn.cn/vibe` | 用于 Sitemap、Open Graph、JSON-LD、`llms.txt` 与域名重定向的规范站点地址。自部署时建议改为自己的域名。 |
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID` | 未设置（关闭） | 可选的 Google Analytics 4 衡量 ID（如 `G-XXXXXXXXXX`）。 |
 | `NEXT_PUBLIC_ENABLE_VERCEL_ANALYTICS` | `false` | 设为 `true` 时启用 `@vercel/analytics`，自部署默认关闭。 |
 | `INDEXNOW_KEY` | 未设置（返回 `404`） | 可选的 IndexNow 校验密钥（8–128 位 ASCII 字母、数字或连字符），暴露在 `/indexnow-key.txt`。 |

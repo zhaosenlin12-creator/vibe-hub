@@ -101,7 +101,7 @@ function svgFor(locale: Locale, logoDataUrl: string): string {
     <g transform="translate(70 484)">
       <rect width="164" height="48" rx="12" fill="#18181b"/>
       <circle cx="25" cy="24" r="5" fill="#7b93ea"/>
-      <text x="42" y="31" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="650" fill="#ffffff">vibe-hub.org</text>
+      <text x="42" y="31" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="650" fill="#ffffff">codebn.cn/vibe</text>
     </g>
 
     <g filter="url(#shadow)">

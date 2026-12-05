@@ -38,7 +38,7 @@ export const UI_MOCK_COPY = {
   "已签收 · 今天 14:32": "Delivered · Today, 14:32",
   "运输中 · 昨天 09:15": "In transit · Yesterday, 09:15",
   "已下单 · 前天 20:02": "Order placed · 2 days ago, 20:02",
-  "oil-oil 通过了审批": "oil-oil approved the request",
+  "demo-user 通过了审批": "demo-user approved the request",
   "林小hu 提交了审批": "Alex Chen submitted the request",
   创建了审批单: "Created the approval request",
   "v2.4 新增暗色模式": "v2.4 added dark mode",

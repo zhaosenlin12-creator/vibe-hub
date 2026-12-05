@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="./README.md">简体中文</a> · <strong>English</strong> ·
-  <a href="https://vibe-hub.org/en">Live Site</a> ·
+  <a href="https://codebn.cn/vibe/en">Live Site</a> ·
   <a href="./CONTRIBUTING.md">Contributing</a> ·
   <a href="./AGENTS.md">Collaboration Rules</a>
 </p>
@@ -43,7 +43,7 @@ Copy `.env.example` to `.env.local` (or set variables in your hosting provider) 
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | `https://vibe-hub.org` | Canonical origin for sitemap, Open Graph, JSON-LD, `llms.txt`, and host redirects. Set this to your own domain when self-hosting. |
+| `NEXT_PUBLIC_SITE_URL` | `https://codebn.cn/vibe` | Canonical origin for sitemap, Open Graph, JSON-LD, `llms.txt`, and host redirects. Set this to your own domain when self-hosting. |
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID` | unset (disabled) | Optional Google Analytics 4 measurement ID (`G-XXXXXXXXXX`). |
 | `NEXT_PUBLIC_ENABLE_VERCEL_ANALYTICS` | `false` | Set to `true` to enable `@vercel/analytics`. Disabled by default for self-hosted deployments. |
 | `INDEXNOW_KEY` | unset (`404`) | Optional IndexNow verification key (8–128 ASCII alphanumeric/hyphen chars) served at `/indexnow-key.txt`. |
@@ -114,19 +114,6 @@ pnpm run check:pr
 Do not hand-edit generated files (`src/content/generated-registry.ts`, `site/catalog/generated/**`, `public/catalog/**`, `site/styles/generated-pack-manifest.ts`, `public/styles/packs/*.css`); regenerate them via `pnpm run generate:client`.
 
 </details>
-
-## Related Repo
-
-- [**zhaosenlin12-creator/vibe-hub**](https://github.com/zhaosenlin12-creator/vibe-hub) — Distribution repository for the companion VibeHub Agent Skill (`npx skills add zhaosenlin12-creator/vibe-hub`). Its source lives in `skills/vibehub/` and `open-source/vibehub-skill/` in this repository and is exported via `pnpm run export:skill`.
-
-## Further Reading: Oil Book
-
-Ready to move from individual terms to shipping complete projects? [**Oil Book**](https://book.oiloil.org/?utm_source=github&utm_medium=readme-en&utm_campaign=vibe-hub) is a companion collection of hands-on AI field guides and structured courses by the same author (published in Chinese, with free foundational guides):
-
-- [**Vibe Coding a Personal Website from Scratch**](https://book.oiloil.org/articles/vibe-coding-website-from-scratch?utm_source=github&utm_medium=readme-en&utm_campaign=vibe-hub) (*如何从 0 到 1 Vibe Coding 一个个人网站*) — End-to-end walkthrough from scoping requirements to deploying a live site.
-- [**Learn Git & GitHub from Scratch**](https://book.oiloil.org/articles/git-from-scratch?utm_source=github&utm_medium=readme-en&utm_campaign=vibe-hub) (*从 0 到 1 学会使用 Git 与 GitHub*) — Practical branching, commits, pull requests, and collaboration basics.
-- [**Designing High-Craft UI with AI**](https://book.oiloil.org/articles/ai-ui-design?utm_source=github&utm_medium=readme-en&utm_campaign=vibe-hub) (*如何使用 AI 做出有高级感的设计*) — Pairs with VibeHub's *Avoid AI Slop* guide to move past generic templates.
-- [**Working Effectively with Sub-Agents**](https://book.oiloil.org/articles/subagent-workflow?utm_source=github&utm_medium=readme-en&utm_campaign=vibe-hub) (*怎样用好子 Agent*) — Task decomposition, context isolation, and verification loops for multi-agent workflows.
 
 ## Governance & License
 

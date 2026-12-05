@@ -120,7 +120,7 @@ skills/vibehub/
 
 </details>
 
-术语内容由 [VibeHub](https://vibe-hub.org/) 网站维护；这个仓库只保留表达规则和术语解析器。
+术语内容由 [VibeHub](https://codebn.cn/vibe/) 网站维护；这个仓库只保留表达规则和术语解析器。
 
 ## 许可
 

@@ -1,5 +1,5 @@
 export const SITE_NAME = "VibeHub";
-export const DEFAULT_SITE_URL = "https://vibe-hub.org";
+export const DEFAULT_SITE_URL = "https://codebn.cn/vibe";
 export const DEFAULT_GITHUB_REPO_URL = "https://github.com/zhaosenlin12-creator/vibe-hub";
 
 export function normalizeSiteOrigin(

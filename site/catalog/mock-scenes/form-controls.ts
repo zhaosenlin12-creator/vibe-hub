@@ -86,7 +86,7 @@ export const formControlScenes = {
   "ac-suggest":
     '<div class="mk-row"><span class="mk-input focus">vibe</span><div class="mk-drop"><span class="mk-opt on"><b style="color:var(--brand)">vibe</b> coding 入门</span><span class="mk-opt"><b style="color:var(--brand)">vibe</b>-ui-guide</span><span class="mk-opt"><b style="color:var(--brand)">vibe</b> 设计规范</span></div></div>',
   "ac-email":
-    '<div class="mk-row"><span class="mk-input focus">oil-oil@</span><div class="mk-drop"><span class="mk-opt on">oil-oil@<b style="color:var(--brand)">gmail.com</b></span><span class="mk-opt">oil-oil@<b style="color:var(--brand)">qq.com</b></span><span class="mk-opt">oil-oil@<b style="color:var(--brand)">163.com</b></span></div></div>',
+    '<div class="mk-row"><span class="mk-input focus">demo-user@</span><div class="mk-drop"><span class="mk-opt on">demo-user@<b style="color:var(--brand)">gmail.com</b></span><span class="mk-opt">demo-user@<b style="color:var(--brand)">qq.com</b></span><span class="mk-opt">demo-user@<b style="color:var(--brand)">163.com</b></span></div></div>',
   "ac-history":
     '<div class="mk-win"><span class="mk-input focus"><em>🔍 搜索组件…</em></span><div class="mk-row" style="gap:6px"><span style="font-size:12px;color:var(--text-3)">最近搜索</span><span class="mk-tag gray">日期选择器</span><span class="mk-tag gray">表单校验</span></div></div>',
   "ac-command":
@@ -160,7 +160,7 @@ export const formControlScenes = {
   "ul-big":
     '<div class="mk-win"><div class="mk-row between"><span style="color:var(--text)">🎬 成片-4K.mp4（1.8GB）</span><span style="color:var(--text-3)">99%</span></div><span class="mk-progress" style="width:100%"><i style="width:99%"></i></span><span style="font-size:12px;color:var(--red)">传到 99% 才提示超出大小限制</span></div>',
   "form-validate":
-    '<div class="mk-win"><div class="mk-row"><span style="width:34px;color:var(--text-3)">邮箱</span><span class="mk-input" style="border-color:var(--red)">oil-oil@abc</span></div><span style="font-size:12px;color:var(--red);padding-left:40px">✕ 邮箱格式不正确</span></div>',
+    '<div class="mk-win"><div class="mk-row"><span style="width:34px;color:var(--text-3)">邮箱</span><span class="mk-input" style="border-color:var(--red)">demo-user@abc</span></div><span style="font-size:12px;color:var(--red);padding-left:40px">✕ 邮箱格式不正确</span></div>',
   "form-mix":
     '<div class="mk-win"><div class="mk-row"><span style="width:34px;color:var(--text-3)">姓名</span><span class="mk-input" style="min-width:80px">林小hu</span></div><div class="mk-row"><span style="width:34px;color:var(--text-3)">城市</span><span class="mk-select">深圳<i class="mk-caret"></i></span></div><div class="mk-row"><span style="width:34px;color:var(--text-3)">通知</span><span class="mk-switch on"><i></i></span></div><div class="mk-row" style="justify-content:flex-end"><span class="mk-btn primary">保存</span></div></div>',
   "form-single":
@@ -170,7 +170,7 @@ export const formControlScenes = {
   "form-hidden":
     '<div class="mk-win"><div class="mk-row"><span style="width:34px;color:var(--text-3)">密码</span><span class="mk-input" style="min-width:90px">123</span></div><span class="mk-toast"><i class="mk-dot red"></i>提交失败：密码至少 8 位</span><span style="font-size:12px;color:var(--red)">规则提前不说，提交才报错</span></div>',
   "form-readonly":
-    '<div class="mk-win"><div class="mk-row"><span style="width:34px;color:var(--text-3)">版本</span><span class="mk-input" style="background:var(--bg-hover);color:var(--text-3)">v2.4.0</span></div><div class="mk-row"><span style="width:34px;color:var(--text-3)">作者</span><span class="mk-input" style="background:var(--bg-hover);color:var(--text-3)">oil-oil</span></div><span style="font-size:12px;color:var(--red)">只读信息塞输入框，用户以为能改</span></div>',
+    '<div class="mk-win"><div class="mk-row"><span style="width:34px;color:var(--text-3)">版本</span><span class="mk-input" style="background:var(--bg-hover);color:var(--text-3)">v2.4.0</span></div><div class="mk-row"><span style="width:34px;color:var(--text-3)">作者</span><span class="mk-input" style="background:var(--bg-hover);color:var(--text-3)">demo-user</span></div><span style="font-size:12px;color:var(--red)">只读信息塞输入框，用户以为能改</span></div>',
   "cp-brand":
     '<div class="mk-win"><span style="font-size:12px;color:var(--text-2)">品牌色</span><span style="display:flex;gap:7px"><i style="width:24px;height:24px;border-radius:50%;background:#7257d8"></i><i style="width:24px;height:24px;border-radius:50%;background:#ff7a59"></i><i style="width:24px;height:24px;border-radius:50%;background:#2ca37a"></i></span></div>',
   "label-form":

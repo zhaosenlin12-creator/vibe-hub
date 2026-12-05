@@ -118,7 +118,7 @@ export const gitWorkflowScenes = {
   "push-secret-bad":
     '<div class="mk-win"><div class="mk-row" style="width:100%"><span class="mk-tag red">.env</span><span style="font-size:12px;color:var(--text-2)">已在 GitHub 上公开可见</span></div><span style="font-size:12px;color:var(--red)">密钥一旦推送到远程仓库，即使删除提交也要按泄露处理</span></div>',
   "clone-url":
-    '<div class="mk-win"><span class="clone-code-btn">&lt;&gt; Code ▾</span><span class="clone-url-row" style="padding:6px 0 0"><span class="clone-url">https://github.com/oil-oil/my-first-page.git</span><span class="clone-copy">📋</span></span><span style="font-size:12px;color:var(--text-3)">绿色 Code 按钮，复制 HTTPS 地址</span></div>',
+    '<div class="mk-win"><span class="clone-code-btn">&lt;&gt; Code ▾</span><span class="clone-url-row" style="padding:6px 0 0"><span class="clone-url">https://github.com/demo-user/my-first-page.git</span><span class="clone-copy">📋</span></span><span style="font-size:12px;color:var(--text-3)">绿色 Code 按钮，复制 HTTPS 地址</span></div>',
   "clone-history":
     '<div class="terminal-win"><div class="terminal-body"><span><b class="terminal-p">$</b> <b class="terminal-c">git log --oneline</b></span><span><span class="terminal-a">e7b2d48</span> 修复按钮在手机上错位</span><span><span class="terminal-a">a3f9c21</span> 完成首页导航栏</span><span><span class="terminal-a">0f1e2d3</span> 初始化项目</span></div></div><span style="font-size:12px;color:var(--text-3)">clone 默认获取可达的提交历史</span>',
   "clone-update":
@@ -128,7 +128,7 @@ export const gitWorkflowScenes = {
   "clone-zip-bad":
     '<div class="mk-win"><div class="mk-row" style="width:100%"><span class="mk-tag gray">Download ZIP</span><span style="color:var(--text-3)">→</span><span style="font-size:12px;color:var(--text-2)">git log 无法运行</span></div><span style="font-size:12px;color:var(--red)">ZIP 包含工作文件，但不包含 .git 目录和提交历史</span></div>',
   "clone-fork-bad":
-    '<div class="terminal-win"><div class="terminal-body"><span><b class="terminal-p">$</b> <b class="terminal-c">git push</b></span><span class="terminal-r">remote: Permission to oil-oil/my-first-page.git denied.</span></div></div><span style="font-size:12px;color:var(--red)">没有原仓库写入权限时，应 fork 到自己的账号后推送</span>',
+    '<div class="terminal-win"><div class="terminal-body"><span><b class="terminal-p">$</b> <b class="terminal-c">git push</b></span><span class="terminal-r">remote: Permission to demo-user/my-first-page.git denied.</span></div></div><span style="font-size:12px;color:var(--red)">没有原仓库写入权限时，应 fork 到自己的账号后推送</span>',
   "clone-dup-bad":
     '<div class="mk-win"><span style="display:block;width:100%;text-align:left;font-size:12px;color:var(--text-2)">📁 my-first-page<br>📁 my-first-page-2<br>📁 my-first-page-最新</span><span style="font-size:12px;color:var(--red)">clone 三份后，难以确认哪个目录最新</span></div>',
   "clone-noinstall-bad":
