@@ -5,6 +5,7 @@
 import { DETAIL_ENTRY_REVISIONS, LIST_ENTRIES } from "./generated/list-entries.ts";
 import { DETAIL_PAYLOAD_FORMAT_VERSION } from "../../src/content/model/payload.ts";
 import type { CatalogDetail, CatalogListItem } from "../../src/content/model/types.ts";
+import { withBasePath } from "../routes.ts";
 
 function isPlainRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -150,7 +151,9 @@ function fetchEntryDetailPayload(id: string): Promise<CatalogDetail> {
   if (pendingRequest) return pendingRequest;
 
   const attempt = detailFetchAttempts.get(id) || 0;
-  const url = `/catalog/details/${encodeURIComponent(id)}.json?v=${encodeURIComponent(revision)}`;
+  const url = withBasePath(
+    `/catalog/details/${encodeURIComponent(id)}.json?v=${encodeURIComponent(revision)}`,
+  );
   const cache = attempt > 0 ? "reload" : "force-cache";
   detailFetchAttempts.set(id, attempt + 1);
   const request = fetch(url, {

@@ -1,4 +1,5 @@
 import type { PracticeQuestion } from "../../catalog/practice-model.ts";
+import { withBasePath } from "../../routes.ts";
 
 interface PracticePayload {
   readonly __formatVersion: 1;
@@ -15,7 +16,7 @@ function isPracticePayload(value: unknown): value is PracticePayload {
 
 export function loadPracticeQuestions(): Promise<readonly PracticeQuestion[]> {
   if (practiceQuestionsPromise) return practiceQuestionsPromise;
-  practiceQuestionsPromise = fetch("/catalog/practice.json")
+  practiceQuestionsPromise = fetch(withBasePath("/catalog/practice.json"))
     .then(async (response) => {
       if (!response.ok) throw new Error(`Practice payload request failed: ${response.status}`);
       const payload: unknown = await response.json();
