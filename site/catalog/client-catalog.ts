@@ -3,7 +3,29 @@
  * Hydrated details are published through an immutable external-store snapshot.
  */
 import { DETAIL_ENTRY_REVISIONS, LIST_ENTRIES } from "./generated/list-entries.ts";
+import { DETAIL_PAYLOAD_FORMAT_VERSION } from "../../src/content/model/payload.ts";
 import type { CatalogDetail, CatalogListItem } from "../../src/content/model/types.ts";
+
+function isPlainRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+/**
+ * Lightweight runtime envelope guard for build-validated static detail JSON.
+ * Full Zod schema validation runs at build/CI time (`validate:schemas` + `validate:artifacts`);
+ * avoiding a runtime Zod import eliminates a ~91 kB serial waterfall on the first card click.
+ */
+function parseClientDetailPayload(payload: unknown, expectedId: string): CatalogDetail | null {
+  if (!isPlainRecord(payload)) return null;
+  if (payload.__formatVersion !== DETAIL_PAYLOAD_FORMAT_VERSION) return null;
+  if (typeof payload.__revision !== "string" || payload.__revision.trim().length === 0) return null;
+  if (payload.__entryId !== expectedId) return null;
+  const entry = payload.entry;
+  if (!isPlainRecord(entry) || Object.keys(entry).length === 0) return null;
+  if (entry.en !== undefined && !isPlainRecord(entry.en)) return null;
+  if (entry.usageMocks !== undefined && !isPlainRecord(entry.usageMocks)) return null;
+  return entry as CatalogDetail;
+}
 
 export type ClientCatalogEntry = Readonly<
   Omit<CatalogListItem & CatalogDetail, "en"> & {
@@ -42,7 +64,9 @@ export const CLIENT_ENTRIES: readonly ClientCatalogEntry[] = initialEntries;
 
 let snapshot = initialSnapshot;
 const entriesById = new Map(initialEntries.map((entry) => [entry.id, entry]));
+const initialEntriesById = new Map(initialEntries.map((entry) => [entry.id, entry]));
 const listeners = new Set<ClientCatalogListener>();
+const entryListeners = new Map<string, Set<ClientCatalogListener>>();
 const detailFetchPromises = new Map<string, Promise<CatalogDetail>>();
 const detailFetchAttempts = new Map<string, number>();
 const hydratedEntryIds = new Set<string>();
@@ -50,6 +74,38 @@ const hydratedEntryIds = new Set<string>();
 export function subscribe(listener: ClientCatalogListener): () => void {
   listeners.add(listener);
   return () => listeners.delete(listener);
+}
+
+/**
+ * Subscribe only to hydration updates for a single entry ID so hydrating a
+ * detail page never forces the catalog list to re-render or re-filter.
+ */
+export function subscribeClientEntry(
+  id: string | null,
+  listener: ClientCatalogListener,
+): () => void {
+  if (!id) return () => {};
+  let bucket = entryListeners.get(id);
+  if (!bucket) {
+    bucket = new Set<ClientCatalogListener>();
+    entryListeners.set(id, bucket);
+  }
+  bucket.add(listener);
+  return () => {
+    const currentBucket = entryListeners.get(id);
+    if (!currentBucket) return;
+    currentBucket.delete(listener);
+    if (currentBucket.size === 0) entryListeners.delete(id);
+  };
+}
+
+export function getServerClientEntry(id: string | null): ClientCatalogEntry | null {
+  if (!id) return null;
+  return initialEntriesById.get(id) ?? null;
+}
+
+export function isClientEntryHydrated(id: string | null | undefined): boolean {
+  return Boolean(id && hydratedEntryIds.has(id));
 }
 
 export function getSnapshot(): ClientCatalogSnapshot {
@@ -82,6 +138,7 @@ function publishEntry(
   });
   entriesById.set(id, nextEntry);
   listeners.forEach((listener) => listener());
+  entryListeners.get(id)?.forEach((listener) => listener());
   return nextEntry;
 }
 
@@ -104,17 +161,14 @@ function fetchEntryDetailPayload(id: string): Promise<CatalogDetail> {
       if (!response.ok) {
         throw new Error(`Failed to load catalog details (${response.status})`);
       }
-      const [{ DetailPayloadSchema }, payload] = await Promise.all([
-        import("../../src/content/model/schemas.ts"),
-        response.json(),
-      ]);
-      const parsed = DetailPayloadSchema.safeParse(payload);
-      if (!parsed.success || parsed.data.__entryId !== id) {
+      const payload: unknown = await response.json();
+      const entry = parseClientDetailPayload(payload, id);
+      if (!entry) {
         throw new Error(`Incompatible catalog detail payload (${id})`);
       }
       /* A new deployment may answer an older bundle's cache-busted URL.
        * Compatible format versions intentionally roll forward across revisions. */
-      return parsed.data.entry;
+      return entry;
     })
     .catch((error: unknown) => {
       /* A transient request or deployment-edge failure must be retryable. */

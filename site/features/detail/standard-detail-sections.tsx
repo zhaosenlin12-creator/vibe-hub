@@ -8,7 +8,18 @@ import type {
 import { entryPath } from "../../routes";
 import { styleIconify } from "../../style-icons.ts";
 import { CheckIcon, CloseIcon, ConceptPractice, PromptSection } from "./detail-ui.tsx";
-import { richText, usageItems } from "./detail-render-helpers.ts";
+import { richText } from "./detail-render-helpers.ts";
+import { usageItems } from "./detail-usage-items.ts";
+
+function deferBelowFoldImages(html: string): string {
+  if (!html.includes("<img")) return html;
+  return html.replace(/<img\b([^>]*)>/gi, (_match, attrs: string) => {
+    let nextAttrs = attrs;
+    if (!/\bloading\s*=/i.test(nextAttrs)) nextAttrs += ' loading="lazy"';
+    if (!/\bdecoding\s*=/i.test(nextAttrs)) nextAttrs += ' decoding="async"';
+    return `<img${nextAttrs}>`;
+  });
+}
 
 interface StandardDetailSectionsProps {
   readonly catalogEntries: readonly AppEntry[];
@@ -284,7 +295,7 @@ export function StandardDetailSections({
                     <div
                       className="sc-body-inner"
                       dangerouslySetInnerHTML={{
-                        __html:
+                        __html: deferBelowFoldImages(
                           current.cat === "设计风格"
                             ? styleIconify(
                                 (isEn && current.sceneUI_en?.[index]) ||
@@ -292,8 +303,9 @@ export function StandardDetailSections({
                                   "",
                               )
                             : (isEn && current.sceneUI_en?.[index]) ||
-                              current.sceneUI?.[index] ||
-                              "",
+                                current.sceneUI?.[index] ||
+                                "",
+                        ),
                       }}
                     />
                   </div>
@@ -306,3 +318,5 @@ export function StandardDetailSections({
     </>
   );
 }
+
+export default StandardDetailSections;

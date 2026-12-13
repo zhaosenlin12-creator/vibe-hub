@@ -13,9 +13,13 @@ import { ResponsiveDetailDemo } from "../catalog/catalog-ui.tsx";
 import { FavoriteButton } from "../favorites/favorite-button.tsx";
 import { AgentPromptCard } from "./agent-prompt-card.tsx";
 import { CheckIcon, CopyIcon, isConceptEntry, isFlowEntry, ArrowLeftIcon } from "./detail-ui.tsx";
-import { FlowDetails, LessonExtras, SpecialDetails } from "./detail-resources.tsx";
+import {
+  FlowDetails,
+  LessonExtras,
+  SpecialDetails,
+  StandardDetailSections,
+} from "./detail-resources.tsx";
 import { renderDemo, richText } from "./detail-render-helpers.ts";
-import { StandardDetailSections } from "./standard-detail-sections.tsx";
 import { TermComparisonSection } from "./term-comparison-section.tsx";
 
 interface DetailPageProps {
@@ -26,6 +30,8 @@ interface DetailPageProps {
   readonly currentAliases: readonly string[];
   readonly currentDistinctions: readonly NonNullable<AppEntry["distinctions"]>[number][];
   readonly currentQuote: string | null;
+  readonly detailLoadError?: boolean;
+  readonly detailReady?: boolean;
   readonly detailReturnEntry: AppEntry | null | undefined;
   readonly detailTopbarRef: RefObject<HTMLDivElement | null>;
   readonly distinctionsLabel: string | undefined;
@@ -38,6 +44,8 @@ interface DetailPageProps {
   readonly markdownCopied: boolean;
   readonly next: AppEntry | null | undefined;
   readonly onCopyPrompt: () => void;
+  readonly onPrefetchEntry?: (entry: AppEntry) => void | Promise<unknown>;
+  readonly onRetryDetail?: () => void;
   readonly onToggleFavorite?: () => void;
   readonly prerequisiteEntries: readonly AppEntry[];
   readonly prev: AppEntry | null | undefined;
@@ -58,6 +66,8 @@ export const DetailPage = memo(function DetailPage({
   currentAliases,
   currentDistinctions,
   currentQuote,
+  detailLoadError = false,
+  detailReady = true,
   detailReturnEntry,
   detailTopbarRef,
   distinctionsLabel,
@@ -70,6 +80,8 @@ export const DetailPage = memo(function DetailPage({
   markdownCopied,
   next,
   onCopyPrompt,
+  onPrefetchEntry,
+  onRetryDetail,
   onToggleFavorite,
   prerequisiteEntries,
   prev,
@@ -153,6 +165,15 @@ export const DetailPage = memo(function DetailPage({
               data-goto={prev.id}
               aria-label={strings.prevEntry}
               title={entryName(prev).main}
+              onPointerEnter={() => {
+                void onPrefetchEntry?.(prev);
+              }}
+              onFocus={() => {
+                void onPrefetchEntry?.(prev);
+              }}
+              onPointerDown={() => {
+                void onPrefetchEntry?.(prev);
+              }}
             >
               <span className="fn-arrow">←</span>
               <span className="fn-text">{entryName(prev).main}</span>
@@ -164,6 +185,15 @@ export const DetailPage = memo(function DetailPage({
               data-goto={next.id}
               aria-label={strings.nextEntry}
               title={entryName(next).main}
+              onPointerEnter={() => {
+                void onPrefetchEntry?.(next);
+              }}
+              onFocus={() => {
+                void onPrefetchEntry?.(next);
+              }}
+              onPointerDown={() => {
+                void onPrefetchEntry?.(next);
+              }}
             >
               <span className="fn-text">{entryName(next).main}</span>
               <span className="fn-arrow">→</span>
@@ -207,6 +237,15 @@ export const DetailPage = memo(function DetailPage({
                         href={entryPath(entry.id, locale)}
                         data-ref={entry.id}
                         key={entry.id}
+                        onPointerEnter={() => {
+                          void onPrefetchEntry?.(entry);
+                        }}
+                        onFocus={() => {
+                          void onPrefetchEntry?.(entry);
+                        }}
+                        onPointerDown={() => {
+                          void onPrefetchEntry?.(entry);
+                        }}
                       >
                         {name.main}
                         {name.sub && (
@@ -258,97 +297,120 @@ export const DetailPage = memo(function DetailPage({
             ))}
         </section>
 
-        <AgentPromptCard
-          current={current}
-          embedded={embedded}
-          isEn={isEn}
-          locale={locale}
-          onCopyPrompt={onCopyPrompt}
-          translateItem={translateItem}
-        />
-
-        {isFlowEntry(current) ? (
-          <Suspense fallback={null}>
-            <FlowDetails
-              key={`${current.id}-${locale}`}
-              entry={current}
-              isEn={isEn}
-              showPractice={showLessonPractice}
-              showAgentPrompt={false}
-            />
-          </Suspense>
-        ) : isConceptEntry(current) ? (
-          <Suspense fallback={null}>
-            <SpecialDetails
-              key={`${current.id}-${locale}`}
-              entry={current}
-              components={catalogEntries as ResolvedCatalogEntry[]}
-              entryName={entryName}
-              richText={richText}
-              locale={locale}
-              showLessonPractice={showLessonPractice}
-            />
-          </Suspense>
+        {!detailReady ? (
+          detailLoadError ? (
+            <section className="detail-body-loading is-error" role="alert">
+              <p>{strings.detailLoadFailed}</p>
+              {onRetryDetail && (
+                <button type="button" className="detail-retry-btn" onClick={onRetryDetail}>
+                  {isEn ? "Try again" : "重新加载"}
+                </button>
+              )}
+            </section>
+          ) : (
+            <section
+              className="detail-body-loading"
+              aria-busy="true"
+              aria-label={isEn ? "Loading term details" : "正在加载详情内容"}
+            >
+              <span className="detail-loading-bar is-title" />
+              <span className="detail-loading-bar is-wide" />
+              <span className="detail-loading-bar is-mid" />
+            </section>
+          )
         ) : (
           <>
-            <StandardDetailSections
-              catalogEntries={catalogEntries}
+            <AgentPromptCard
               current={current}
-              currentDistinctions={currentDistinctions}
-              distinctionsLabel={distinctionsLabel}
-              entryName={entryName}
+              embedded={embedded}
               isEn={isEn}
               locale={locale}
               onCopyPrompt={onCopyPrompt}
-              showPromptSection={false}
-              strings={strings}
               translateItem={translateItem}
-              useBrowserSceneFrame={useBrowserSceneFrame}
             />
-            <Suspense fallback={null}>
-              <LessonExtras
-                key={`${current.id}-${locale}`}
-                entry={current as ResolvedCatalogEntry}
-                isEn={isEn}
-                showPractice={showLessonPractice}
-                showAgentPrompt={false}
+
+            {isFlowEntry(current) ? (
+              <Suspense fallback={null}>
+                <FlowDetails
+                  key={`${current.id}-${locale}`}
+                  entry={current}
+                  isEn={isEn}
+                  showPractice={showLessonPractice}
+                  showAgentPrompt={false}
+                />
+              </Suspense>
+            ) : isConceptEntry(current) ? (
+              <Suspense fallback={null}>
+                <SpecialDetails
+                  key={`${current.id}-${locale}`}
+                  entry={current}
+                  components={catalogEntries as ResolvedCatalogEntry[]}
+                  entryName={entryName}
+                  richText={richText}
+                  locale={locale}
+                  showLessonPractice={showLessonPractice}
+                />
+              </Suspense>
+            ) : (
+              <Suspense fallback={null}>
+                <StandardDetailSections
+                  catalogEntries={catalogEntries}
+                  current={current}
+                  currentDistinctions={currentDistinctions}
+                  distinctionsLabel={distinctionsLabel}
+                  entryName={entryName}
+                  isEn={isEn}
+                  locale={locale}
+                  onCopyPrompt={onCopyPrompt}
+                  showPromptSection={false}
+                  strings={strings}
+                  translateItem={translateItem}
+                  useBrowserSceneFrame={useBrowserSceneFrame}
+                />
+                <LessonExtras
+                  key={`${current.id}-${locale}`}
+                  entry={current as ResolvedCatalogEntry}
+                  isEn={isEn}
+                  showPractice={showLessonPractice}
+                  showAgentPrompt={false}
+                />
+              </Suspense>
+            )}
+
+            {comparison && (
+              <TermComparisonSection
+                catalogEntries={catalogEntries}
+                comparison={comparison}
+                entryName={entryName}
+                locale={locale}
               />
-            </Suspense>
+            )}
+
+            {current.references?.length > 0 && (
+              <section className="references-section">
+                <div className="section-title">{strings.references}</div>
+                <div className="reference-list">
+                  {current.references.map((reference) => (
+                    <a
+                      className="reference-link"
+                      href={reference.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      key={reference.url}
+                    >
+                      <span className="reference-title">
+                        {(isEn && reference.title_en) ||
+                          (isEn && /[\u3400-\u9fff]/u.test(reference.title)
+                            ? reference.source
+                            : reference.title)}
+                      </span>
+                      <span className="reference-source">{reference.source} ↗</span>
+                    </a>
+                  ))}
+                </div>
+              </section>
+            )}
           </>
-        )}
-
-        {comparison && (
-          <TermComparisonSection
-            catalogEntries={catalogEntries}
-            comparison={comparison}
-            entryName={entryName}
-            locale={locale}
-          />
-        )}
-
-        {current.references?.length > 0 && (
-          <section className="references-section">
-            <div className="section-title">{strings.references}</div>
-            <div className="reference-list">
-              {current.references.map((reference) => (
-                <a
-                  className="reference-link"
-                  href={reference.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  key={reference.url}
-                >
-                  <span className="reference-title">
-                    {(isEn && reference.title_en) ||
-                      (isEn && /[\u3400-\u9fff]/u.test(reference.title)
-                        ? reference.source
-                        : reference.title)}
-                  </span>
-                  <span className="reference-source">{reference.source} ↗</span>
-                </a>
-              ))}
-            </div>
-          </section>
         )}
       </div>
     </div>

@@ -1,8 +1,6 @@
 import type { AppEntry, AppLocale } from "../../app-types";
 import { getClientEntry, hasClientEntry } from "../../catalog/client-catalog.ts";
-import type { UsageItem } from "../../../src/content/model/types.ts";
-import { renderMockSource } from "../../catalog/render-mock-source.ts";
-import { entryPath, stripBasePath } from "../../routes";
+import { entryPath, stripBasePath } from "../../routes.ts";
 import { styleIconify } from "../../style-icons.ts";
 
 const DEMO_HTML_CACHE = new Map<string, string>();
@@ -44,40 +42,20 @@ export function richText(t: string, locale: AppLocale = "zh"): string {
   return linked.replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>');
 }
 
-function usageItem(
-  item: UsageItem,
-  locale: AppLocale,
-  useStyleIcons = false,
-  usageMocks?: Readonly<Record<string, string>>,
-): string {
-  const itemClass = item.m ? ' class="has-usage-mock"' : "";
-  const html = `<li${itemClass}><div class="usage-text">${richText(item.t, locale)}</div>${renderMockSource(item.m ? usageMocks?.[item.m] : undefined, item.bad, item.t, locale)}</li>`;
-  return useStyleIcons ? styleIconify(html) : html;
-}
-
-export function usageItems(
-  items: readonly UsageItem[],
-  locale: AppLocale,
-  useStyleIcons = false,
-  usageMocks?: Readonly<Record<string, string>>,
-): string {
-  const seenMocks = new Set<string>();
-  return items
-    .map((item) => {
-      const mock = item.m && !seenMocks.has(item.m) ? item.m : undefined;
-      if (item.m) seenMocks.add(item.m);
-      return usageItem(
-        { ...item, ...(mock ? { m: mock } : {}) },
-        locale,
-        useStyleIcons,
-        usageMocks,
-      );
-    })
-    .join("");
+function deferListPreviewImages(html: string): string {
+  if (!html.includes("<img")) return html;
+  return html.replace(/<img\b([^>]*)>/gi, (match, attrs: string) => {
+    let nextAttrs = attrs;
+    if (!/\bloading\s*=/i.test(nextAttrs)) nextAttrs += ' loading="lazy"';
+    if (!/\bdecoding\s*=/i.test(nextAttrs)) nextAttrs += ' decoding="async"';
+    if (!/\bfetchpriority\s*=/i.test(nextAttrs)) nextAttrs += ' fetchpriority="low"';
+    return `<img${nextAttrs}>`;
+  });
 }
 
 export function renderDemo(c: AppEntry, isDetail: boolean, isEn: boolean): string {
-  const cacheKey = `${c.id}|${isDetail ? "d" : "l"}|${isEn ? "en" : "zh"}`;
+  const hasDetailDemo = Boolean(isEn ? c.en?.demoDetail || c.demoDetail : c.demoDetail);
+  const cacheKey = `${c.id}|${isDetail ? (hasDetailDemo ? "d1" : "d0") : "l"}|${isEn ? "en" : "zh"}`;
   const cached = DEMO_HTML_CACHE.get(cacheKey);
   if (cached !== undefined) return cached;
 
@@ -88,7 +66,8 @@ export function renderDemo(c: AppEntry, isDetail: boolean, isEn: boolean): strin
   } else {
     html = (isDetail && c.demoDetail) || c.demo || "";
   }
-  const result = c.cat === "设计风格" ? styleIconify(html) : html;
+  const iconified = c.cat === "设计风格" ? styleIconify(html) : html;
+  const result = isDetail ? iconified : deferListPreviewImages(iconified);
   DEMO_HTML_CACHE.set(cacheKey, result);
   return result;
 }

@@ -16,6 +16,16 @@ export type WritingPreviewKind =
   | "conclusion"
   | "fragmented-bullets"
   | "invite"
+  | "plain-talk"
+  | "phantom-faq"
+  | "solemn-fillers"
+  | "filler-adverbs"
+  | "personification"
+  | "hype-buzzwords"
+  | "press-release"
+  | "translationese"
+  | "guarantees"
+  | "unnamed-authority"
   | "abstract"
   | "delve"
   | "landscape"
@@ -23,7 +33,13 @@ export type WritingPreviewKind =
   | "not-just-en"
   | "em-dash-triads"
   | "boosted-adjectives"
-  | "essay-transitions";
+  | "essay-transitions"
+  | "backtick-plurals"
+  | "hype-buzzwords-en"
+  | "press-release-en"
+  | "stacked-hedges-en"
+  | "unsourced-claims-en"
+  | "chat-pleasantries-en";
 
 export type MarketingPreviewKind = "centered" | "three-cards" | "glow" | "heavy-headline" | "emoji";
 

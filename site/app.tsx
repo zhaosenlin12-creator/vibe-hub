@@ -1,8 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
-import type { ClientCatalogEntry } from "./catalog/client-catalog.ts";
-import { useClientCatalog } from "./catalog/use-client-catalog.ts";
+import { CLIENT_ENTRIES, type ClientCatalogEntry } from "./catalog/client-catalog.ts";
 import { STR } from "./i18n.ts";
 import { loadPracticeQuestions } from "./features/practice/practice-resources.ts";
 import { SiteFooter, ToastHost } from "./features/shell/feedback.tsx";
@@ -35,9 +34,12 @@ import type { AppEntry, SiteAppProps, ToastApi } from "./app-types";
 import { useShellDetail } from "./features/detail/use-shell-detail.ts";
 import {
   loadAntiAiFlavorPage,
+  prefetchAntiAiFlavorPage,
   prefetchPracticePage,
   ShellSpecialPage,
 } from "./features/shell/shell-special-page.tsx";
+
+const STATIC_CATALOG_ENTRIES = CLIENT_ENTRIES as readonly (ClientCatalogEntry & AppEntry)[];
 
 export function SiteShellClient(props: SiteAppProps) {
   const {
@@ -47,8 +49,7 @@ export function SiteShellClient(props: SiteAppProps) {
     initialPracticeQuestions = [],
     initialStylePacks = ["frontend"],
   } = props;
-  const catalogSnapshot = useClientCatalog();
-  const catalogEntries = catalogSnapshot.entries as readonly (ClientCatalogEntry & AppEntry)[];
+  const catalogEntries = STATIC_CATALOG_ENTRIES;
   const { routeView, dispatchRoute, routeViewRef, initialQueryRef, initialSpecialPageRef } =
     useShellRoute(props);
   const {
@@ -110,10 +111,13 @@ export function SiteShellClient(props: SiteAppProps) {
   const {
     cancelPendingNavigation,
     detailIdRef,
+    detailLoadErrorId,
+    detailReadyTick,
     goDetail: navigateToDetail,
     goHome: navigateHome,
     openDetail: openCatalogDetail,
     prepareEntry,
+    retryCurrentDetail,
     transitionToCatalog,
   } = useDetailNavigation({
     activeMacroRef,
@@ -155,7 +159,9 @@ export function SiteShellClient(props: SiteAppProps) {
     copy: entryCopy,
     detailId,
     detailIdRef,
+    detailLoadErrorId,
     detailOrigin,
+    detailReadyTick,
     detailReturnId,
     embedded,
     favoriteIds,
@@ -163,6 +169,7 @@ export function SiteShellClient(props: SiteAppProps) {
     initialId,
     initialLocale,
     locale,
+    onRetryDetail: retryCurrentDetail,
     rootRef,
     showToast,
     strings: S,
@@ -220,6 +227,9 @@ export function SiteShellClient(props: SiteAppProps) {
   catalogEntriesRef.current = catalogEntries;
   const goDetailRef = useRef(goDetail);
   goDetailRef.current = goDetail;
+  const handleCatalogGoDetail = useCallback((id: string) => {
+    void goDetailRef.current(id, "next");
+  }, []);
 
   const { onRootClick, onRootKeyDown, onRootOver, onRootOut, onPointerDown } = createDemoDelegation(
     {
@@ -331,7 +341,7 @@ export function SiteShellClient(props: SiteAppProps) {
             else if (detailIdRef.current) goHome();
             else window.scrollTo({ top: 0, behavior: "smooth" });
           }}
-          onPrefetchAntiAiFlavor={() => prefetchStylePacks(["anti-ai-flavor"])}
+          onPrefetchAntiAiFlavor={prefetchAntiAiFlavorPage}
           onPrefetchPractice={prefetchPracticePage}
           onPrefetchSkill={() => prefetchStylePacks(["skill"])}
           onSearch={handleSearchSubmit}
@@ -404,13 +414,11 @@ export function SiteShellClient(props: SiteAppProps) {
             entryName={entryName}
             groups={groups}
             favoriteCount={favorites.length}
+            favoriteIds={favoriteIds}
             isEn={isEn}
-            isFavorite={(id) => favoriteIds.has(id)}
             macroCounts={macroCounts}
             onGoFavorites={goFavoritesPage}
-            onGoDetail={(id) => {
-              goDetail(id, "next");
-            }}
+            onGoDetail={handleCatalogGoDetail}
             onPrefetch={prefetchEntryNavigation}
             onSelectCategory={scrollToCategory}
             onSelectMacro={selectCatalogMacro}
