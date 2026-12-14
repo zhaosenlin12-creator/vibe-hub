@@ -1,7 +1,14 @@
 "use client";
 
 import type { AppLocale, SpecialPage, UiStrings } from "../../app-types";
-import { antiAiFlavorPath, changelogPath, practicePath, skillPath, withLocale } from "../../routes";
+import {
+  antiAiFlavorPath,
+  changelogPath,
+  practicePath,
+  projectsPath,
+  skillPath,
+  withLocale,
+} from "../../routes";
 import { THEMES } from "../../themes.ts";
 import { NavColorModeToggle } from "./nav-color-mode-toggle.tsx";
 import { NavLanguagePicker, NavSearch, NavThemePicker } from "./nav-controls.tsx";
@@ -92,6 +99,13 @@ export function SiteNavigation({
             }}
           >
             {isEn ? "Terms" : "术语"}
+          </a>
+          <a
+            className="nav-primary-item"
+            href={projectsPath(locale)}
+            data-vibehub-project-library-link=""
+          >
+            {isEn ? "Projects" : "项目库"}
           </a>
           <a
             className={`nav-primary-item${specialPage === "practice" ? " is-current" : ""}`}

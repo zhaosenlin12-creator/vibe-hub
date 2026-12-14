@@ -78,8 +78,9 @@ export function syncUrl(
   } else {
     pathname = listPathForMacro(macroToParam(view.activeMacro), view.locale);
   }
+  const canonicalPathname = pathname.endsWith("/") ? pathname : `${pathname}/`;
   const query = params.toString();
-  const url = query ? `${pathname}?${query}` : pathname;
+  const url = query ? `${canonicalPathname}?${query}` : canonicalPathname;
   if (`${window.location.pathname}${window.location.search}` !== url) {
     window.history[replace ? "replaceState" : "pushState"](
       {

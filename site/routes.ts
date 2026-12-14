@@ -123,6 +123,11 @@ export function changelogPath(locale: unknown = DEFAULT_LOCALE): string {
   return contentLocalePath("/changelog", locale);
 }
 
+/** Static project and resource atlas mounted next to the generated VibeHub app. */
+export function projectsPath(locale: unknown = DEFAULT_LOCALE): string {
+  return `${withLocale("/projects", locale).replace(/\/+$/, "")}/`;
+}
+
 /** Macro zh from pathname, or null if not a list URL. */
 export function macroZhFromPathname(pathname: string): string | null {
   const { pathname: unprefixed } = stripLocalePrefix(stripBasePath(pathname));

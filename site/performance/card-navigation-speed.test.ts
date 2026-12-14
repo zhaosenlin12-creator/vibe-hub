@@ -141,3 +141,28 @@ test("navigation performance guardrails remain intact across warmup, pointerdown
     "client-head observer must not watch subtree characterData on the entire documentElement",
   );
 });
+
+test("site navigation renders the project library link during the first React render", () => {
+  const navigation = readRepoFile("site/features/shell/site-navigation.tsx");
+  const termsIndex = navigation.indexOf("onGoTermsPage()");
+  const projectsIndex = navigation.indexOf("projectsPath(locale)");
+  const practiceIndex = navigation.indexOf("onGoPracticePage()");
+
+  assert.ok(termsIndex >= 0, "terms navigation item must exist");
+  assert.ok(projectsIndex > termsIndex, "projects must follow terms");
+  assert.ok(practiceIndex > projectsIndex, "practice must follow projects");
+  assert.match(
+    navigation,
+    /data-vibehub-project-library-link/,
+    "the projects link must remain stable across hydration",
+  );
+});
+
+test("client-side navigation writes canonical trailing-slash URLs", () => {
+  const navigationHelpers = readRepoFile("site/features/shell/navigation-helpers.ts");
+  assert.match(
+    navigationHelpers,
+    /const canonicalPathname = pathname\.endsWith\("\/"\) \? pathname : `\$\{pathname\}\/`;/,
+    "refreshing a client-side route must resolve to the same static directory URL",
+  );
+});
