@@ -2,6 +2,7 @@ import "../app/globals.css";
 import Image from "next/image";
 import Link from "next/link";
 import { catalog } from "../site/catalog/index.ts";
+import { entryPath } from "../site/routes.ts";
 
 import { buildNotFoundMetadata } from "../site/seo";
 
@@ -12,7 +13,7 @@ export default function NotFound() {
   return (
     <div className="nf-page">
       <nav className="nav">
-        <Link className="vh-logo" href="/">
+        <Link className="vh-logo" href="/" prefetch={false}>
           <Image
             className="vh-logo-mark"
             src="/assets/vh-logo-v4-tight.png"
@@ -33,10 +34,10 @@ export default function NotFound() {
           你要找的页面不存在,或者搬了家。别慌,回首页慢慢翻,{catalog.size} 个条目都在。
         </p>
         <div className="nf-actions">
-          <Link className="btn btn-primary" href="/">
+          <Link className="btn btn-primary" href="/" prefetch={false}>
             回到首页
           </Link>
-          <Link className="btn btn-outline" href="/button">
+          <Link className="btn btn-outline" href={entryPath("button", "zh")} prefetch={false}>
             先看看「按钮 Button」
           </Link>
         </div>

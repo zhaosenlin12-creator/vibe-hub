@@ -36,7 +36,7 @@ export default async function GlobalNotFound() {
       <body>
         <div className="nf-page">
           <nav className="nav">
-            <Link className="vh-logo" href={withLocale("/", locale)}>
+            <Link className="vh-logo" href={withLocale("/", locale)} prefetch={false}>
               <Image
                 className="vh-logo-mark"
                 src="/assets/vh-logo-v4-tight.png"
@@ -59,10 +59,10 @@ export default async function GlobalNotFound() {
                 : "你要找的页面不存在，或者搬了家。可以回到术语图鉴继续找。"}
             </p>
             <div className="nf-actions">
-              <Link className="btn btn-primary" href={withLocale("/", locale)}>
+              <Link className="btn btn-primary" href={withLocale("/", locale)} prefetch={false}>
                 {isEn ? "Back to the glossary" : "回到首页"}
               </Link>
-              <Link className="btn btn-outline" href={entryPath("button", locale)}>
+              <Link className="btn btn-outline" href={entryPath("button", locale)} prefetch={false}>
                 {isEn ? "Explore Button" : "先看看「按钮 Button」"}
               </Link>
             </div>

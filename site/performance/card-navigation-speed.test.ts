@@ -166,3 +166,17 @@ test("client-side navigation writes canonical trailing-slash URLs", () => {
     "refreshing a client-side route must resolve to the same static directory URL",
   );
 });
+
+test("404 sample links use locale-aware routes and disable speculative prefetch", () => {
+  const rootNotFound = readRepoFile("app/not-found.tsx");
+  assert.match(rootNotFound, /entryPath\("button", "zh"\)/);
+  assert.doesNotMatch(rootNotFound, /href="\/button"/);
+  for (const file of [
+    "app/not-found.tsx",
+    "app/[locale]/not-found.tsx",
+    "app/global-not-found.tsx",
+  ]) {
+    const source = readRepoFile(file);
+    assert.match(source, /prefetch=\{false\}/, `${file} must not prefetch from a 404 route`);
+  }
+});
