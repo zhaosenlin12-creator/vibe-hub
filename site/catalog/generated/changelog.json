@@ -1,9 +1,78 @@
 {
-  "generatedAt": "2026-12-08T04:51:23.594Z",
-  "totalDays": 26,
+  "generatedAt": "2026-12-20T07:55:02.468Z",
+  "totalDays": 28,
   "totalTermsTracked": 430,
-  "totalUpdatesTracked": 50,
+  "totalUpdatesTracked": 59,
   "days": [
+    {
+      "date": "2026-12-20",
+      "milestone": {
+        "title": "项目库扩充：完整 Skill、开源动效库与首次进入直达",
+        "titleEn": "Expanded Library: Complete Skills, Motion Libraries & Direct Entry",
+        "summary": "新增完整 Skill、开源动效与组件库、公开参考资源，并修复首次进入 Skill 页必须刷新的问题。",
+        "summaryEn": "Added complete Skills, open-source motion and component libraries, public references, and a direct-entry fix for the Skill page."
+      },
+      "items": [
+        {
+          "icon": "sparkles",
+          "text": "新增 Anatomy、SeeCode、Machine Skill、Factory Skill、Papercraft 等 11 个 Skill，均提供完整 SKILL.md、视觉预览与 Markdown 下载，不再发布 ZIP 压缩包。",
+          "textEn": "Added 11 Skills including Anatomy, SeeCode, Machine Skill, Factory Skill, and Papercraft, each with a complete SKILL.md, visual preview, and Markdown download instead of ZIP packages."
+        },
+        {
+          "icon": "check",
+          "text": "新增 Anime.js、Motion、Lottie Web、Rive Runtime、shadcn/ui、Magic UI 六个开源库，并增加“开源库”和“参考站点”筛选。",
+          "textEn": "Added six open-source libraries—Anime.js, Motion, Lottie Web, Rive Runtime, shadcn/ui, and Magic UI—with dedicated library and reference filters."
+        },
+        {
+          "icon": "bulb",
+          "text": "加入 React 官方文档、Recent Design、MotionSites.ai 等公开参考入口，明确区分开源源码、官方站点与外部资源边界。",
+          "textEn": "Added public references such as the official React documentation, Recent Design, and MotionSites.ai while distinguishing open source, official sites, and external resources."
+        },
+        {
+          "icon": "sparkles",
+          "text": "修复从站内首次进入 Skill 页面看不到“许愿式编程”的问题，现在无需刷新即可直接显示，并升级内容哈希路由资源。",
+          "textEn": "Fixed first-visit SPA navigation to the Skill page so Wish-Driven Refactoring appears immediately without a refresh, with content-hashed route assets."
+        },
+        {
+          "icon": "check",
+          "text": "外链检查现在区分 HTTP 404/410 与本地网络不可达；站外官方入口会保留并提示可能受网络环境影响，不再被误判为失效。",
+          "textEn": "Link checks now distinguish HTTP 404/410 from local network unreachability. Official external entries remain available and are not mislabeled as broken because of network conditions."
+        }
+      ],
+      "terms": []
+    },
+    {
+      "date": "2026-12-19",
+      "milestone": {
+        "title": "站内课程、完整 Skill 文档与桌面软件预览上线",
+        "titleEn": "In-Site Courses, Complete Skill Docs & Desktop Preview Rollout",
+        "summary": "把公开学习内容整理成站内可直接阅读的课程，并补齐社区 Skill 文档、预览图与桌面软件界面图。",
+        "summaryEn": "Turned public learning material into in-site reading courses and completed Skill documentation, previews, and desktop software screenshots."
+      },
+      "items": [
+        {
+          "icon": "sparkles",
+          "text": "将 111 门常用 AI、编程与全栈课程整理为 3,653 个可站内阅读的全文章节，移除页面广告、外链来源和原站入口。",
+          "textEn": "Prepared 111 AI, programming, and full-stack courses as 3,653 complete in-site chapters with ads, external sources, and legacy site entry points removed."
+        },
+        {
+          "icon": "check",
+          "text": "为炉子广场 28 个社区 Skill 补齐完整本地 SKILL.md、效果预览与 Markdown 下载，取消 ZIP 压缩包发布。",
+          "textEn": "Completed local SKILL.md files, visual previews, and Markdown downloads for 28 community Skills, replacing ZIP package downloads."
+        },
+        {
+          "icon": "bulb",
+          "text": "为 WinRust、Arke 等 14 款桌面软件补齐官方界面预览图，方便下载前判断用途与界面。",
+          "textEn": "Added official interface previews for 14 desktop applications such as WinRust and Arke so users can judge purpose and interface before downloading."
+        },
+        {
+          "icon": "check",
+          "text": "路由 chunk 改为内容哈希文件名，并拆分 VibeHub 缓存策略：哈希资源长期缓存，其余页面与稳定资源每次回源校验。",
+          "textEn": "Switched the shared route chunk to content-hashed filenames and split VibeHub caching: immutable hashed assets and revalidated pages and stable resources."
+        }
+      ],
+      "terms": []
+    },
     {
       "date": "2026-12-07",
       "items": [],
