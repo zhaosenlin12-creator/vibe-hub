@@ -3,12 +3,11 @@ import type { ChangelogItem, ChangelogMilestone } from "./changelog.ts";
 
 export const changelogReleases: Record<string, ChangelogMilestone & { items: ChangelogItem[] }> = {
   "2026-12-20": {
-    title: "项目库扩充：完整 Skill、开源动效库与首次进入直达",
-    titleEn: "Expanded Library: Complete Skills, Motion Libraries & Direct Entry",
-    summary:
-      "新增完整 Skill、开源动效与组件库、公开参考资源，并修复首次进入 Skill 页必须刷新的问题。",
+    title: "项目库扩充与导航优化：完整 Skill、游戏开发与动效资源",
+    titleEn: "Expanded Library & Easier Discovery: GameDev, Skills & Motion",
+    summary: "新增完整 Skill、游戏开发技能包、开源动效与组件库，并简化项目库筛选与搜索。",
     summaryEn:
-      "Added complete Skills, open-source motion and component libraries, public references, and a direct-entry fix for the Skill page.",
+      "Added complete Skills, a game-development pack, open-source motion and UI libraries, and simpler project discovery.",
     items: [
       {
         icon: "sparkles",
@@ -39,6 +38,18 @@ export const changelogReleases: Record<string, ChangelogMilestone & { items: Cha
         text: "外链检查现在区分 HTTP 404/410 与本地网络不可达；站外官方入口会保留并提示可能受网络环境影响，不再被误判为失效。",
         textEn:
           "Link checks now distinguish HTTP 404/410 from local network unreachability. Official external entries remain available and are not mislabeled as broken because of network conditions.",
+      },
+      {
+        icon: "sparkles",
+        text: "新增 awesome-gamedev-agent-skills 游戏开发技能包，包含 router 与 82 个覆盖引擎、玩法、美术、音频和发布的专项 Skill。",
+        textEn:
+          "Added awesome-gamedev-agent-skills with a router and 82 specialist Skills spanning engines, genres, visuals, audio, and publishing.",
+      },
+      {
+        icon: "check",
+        text: "项目库改为 6 个快速入口、可折叠的更多筛选、细分类别下拉和卡片式搜索提示，并支持多关键词与“游戏、动效、课程”等任务别名。",
+        textEn:
+          "Simplified the library into six quick entries, collapsed advanced filters, a compact subject selector, and suggestion chips, with multi-keyword and task-alias search.",
       },
     ],
   },
